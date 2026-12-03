@@ -1,0 +1,549 @@
+{
+  "title": "USMLE Step 2 CK Practice paper",
+  "questions": [
+    {
+      "q": "A 64-year-old man presents with sudden tearing chest pain radiating to his back. Blood pressure differs significantly between his arms. CT angiography demonstrates an intimal flap involving the ascending aorta. What is the most appropriate initial management?",
+      "options": ["IV nitroprusside alone", "IV esmolol", "IV heparin", "Thrombolysis", "Oral amlodipine"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Stanford type A aortic dissection requires immediate IV beta-blockade to reduce heart rate and aortic shear stress, followed by urgent surgical repair. Davidson's Principles and Practice of Medicine; 2022 ACC/AHA Aortic Disease Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DissectionCT.png"
+    },
+    {
+      "q": "A 67-year-old man presents with palpitations and fatigue. ECG demonstrates an irregularly irregular rhythm without discernible P waves. His ventricular rate is 132/min. He is hemodynamically stable. What is the most likely diagnosis?",
+      "options": ["Atrial flutter", "Ventricular tachycardia", "Atrial fibrillation", "AV nodal reentrant tachycardia", "Multifocal atrial tachycardia"],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "An irregularly irregular rhythm without discrete P waves is characteristic of atrial fibrillation. Management includes rate or rhythm control and assessment for anticoagulation using thromboembolic risk. Davidson's; 2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ECG_Atrial_Fibrillation.jpg"
+    },
+    {
+      "q": "A 58-year-old woman presents with sudden severe dyspnea and pleuritic chest pain. CT pulmonary angiography demonstrates filling defects in the main pulmonary arteries. She is hypotensive with evidence of right ventricular dysfunction. What is the most appropriate treatment?",
+      "options": ["Oral aspirin", "Observation", "IV unfractionated heparin alone regardless of instability", "Systemic thrombolysis if no contraindication", "Oral warfarin alone"],
+      "answer": "D",
+      "subject": "Medicine",
+      "explanation": "This is high-risk pulmonary embolism with hemodynamic instability. Systemic thrombolysis is indicated when appropriate, with catheter-directed or surgical reperfusion considered when thrombolysis is contraindicated or unsuccessful. Davidson's; 2019 ESC Pulmonary Embolism Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pulmonary_embolism.jpg"
+    },
+    {
+      "q": "A 25-year-old woman presents with recurrent palpitations. ECG shows a regular narrow-complex tachycardia at 190/min. She is hemodynamically stable. Vagal maneuvers have failed. What is the next best treatment?",
+      "options": ["IV adenosine", "IV lidocaine", "IV atropine", "Immediate defibrillation", "Oral digoxin"],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Stable paroxysmal supraventricular tachycardia that persists despite vagal maneuvers should be treated with IV adenosine. Synchronized cardioversion is indicated for hemodynamic instability. Davidson's; ACC/AHA/HRS SVT Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ECG_Atrial_Fibrillation_90_bpm.jpg"
+    },
+    {
+      "q": "A 58-year-old man presents with severe retrosternal chest pain. ECG shows ST-segment elevation in leads II, III, and aVF. Which coronary artery is most commonly responsible?",
+      "options": ["Left anterior descending artery", "Right coronary artery", "Left main coronary artery", "Diagonal branch", "Obtuse marginal artery"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "ST elevation in II, III, and aVF indicates an inferior STEMI, most commonly caused by right coronary artery occlusion. Immediate reperfusion is required. Davidson's; 2025 ACC/AHA Acute Coronary Syndromes Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/12_lead_generated_inferior_MI.JPG"
+    },
+    {
+      "q": "A 71-year-old man develops sudden right-sided weakness and expressive aphasia 90 minutes ago. CT brain shows no hemorrhage. CT angiography demonstrates a proximal left middle cerebral artery occlusion. He has no contraindication to reperfusion therapy. What is the most appropriate management?",
+      "options": ["Aspirin only", "Warfarin", "IV alteplase or tenecteplase when eligible and urgent mechanical thrombectomy assessment", "IV heparin alone", "Observation for 24 hours"],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Acute ischemic stroke within the treatment window requires rapid assessment for IV thrombolysis and mechanical thrombectomy for eligible large-vessel occlusion. AHA/ASA Acute Ischemic Stroke Guidelines; Davidson's.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_CT_stroke.jpg"
+    },
+    {
+      "q": "A 32-year-old woman presents with fever, cough, and pleuritic chest pain. Chest radiograph shows a right upper-lobe consolidation. Sputum microscopy demonstrates gram-positive lancet-shaped diplococci. What is the most likely organism?",
+      "options": ["Staphylococcus aureus", "Klebsiella pneumoniae", "Haemophilus influenzae", "Streptococcus pneumoniae", "Pseudomonas aeruginosa"],
+      "answer": "D",
+      "subject": "Medicine",
+      "explanation": "Streptococcus pneumoniae is a gram-positive encapsulated lancet-shaped diplococcus and a leading cause of community-acquired pneumonia. Davidson's; Mandell's Principles and Practice of Infectious Diseases.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pneumonia_x_ray.jpg"
+    },
+    {
+      "q": "A 27-year-old man presents after a road traffic accident with respiratory distress. Chest radiograph demonstrates a right-sided pneumothorax with mediastinal shift to the left. Blood pressure is 75/45 mmHg. What is the immediate intervention?",
+      "options": ["CT thorax", "Needle or finger thoracostomy followed by chest tube insertion", "Bronchoscopy", "IV antibiotics", "Observation"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Tension pneumothorax is a clinical diagnosis requiring immediate decompression without waiting for imaging, followed by tube thoracostomy. Bailey & Love; ATLS 11th edition.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pneumothorax_CXR.jpg"
+    },
+    {
+      "q": "A 19-year-old man presents following head trauma with a lucid interval followed by deterioration in consciousness. CT brain demonstrates a biconvex hyperdense extra-axial collection that does not cross suture lines. What is the diagnosis?",
+      "options": ["Subdural hematoma", "Subarachnoid hemorrhage", "Epidural hematoma", "Intracerebral hemorrhage", "Diffuse axonal injury"],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "A biconvex or lentiform extra-axial hematoma that does not cross suture lines is characteristic of epidural hematoma, often due to middle meningeal artery injury. Bailey & Love; ATLS.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epidural_hematoma.png"
+    },
+    {
+      "q": "A 74-year-old woman presents after a fall with progressive confusion. CT brain shows a crescent-shaped extra-axial collection crossing suture lines. What is the most likely diagnosis?",
+      "options": ["Epidural hematoma", "Subdural hematoma", "Subarachnoid hemorrhage", "Pituitary hemorrhage", "Hydrocephalus"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "A crescent-shaped collection crossing suture lines is characteristic of subdural hematoma, usually caused by rupture of bridging veins. Bailey & Love; ATLS.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ct-scan_of_the_brain_with_an_subdural_hematoma.jpg"
+    },
+    {
+      "q": "A 42-year-old man presents with severe epigastric pain radiating to his back. Serum lipase is markedly elevated. CT demonstrates pancreatic enlargement and peripancreatic fat stranding without necrosis. What is the most appropriate initial management?",
+      "options": ["Prophylactic antibiotics", "Immediate pancreatic surgery", "Monitored IV crystalloid resuscitation, analgesia, and early enteral feeding", "Total parenteral nutrition", "Routine emergency ERCP"],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "This is acute interstitial pancreatitis. Initial management involves appropriately monitored fluid resuscitation, analgesia, and early oral or enteral nutrition. Antibiotics are not indicated for sterile pancreatitis. Davidson's; ACG Acute Pancreatitis Guideline 2024.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CT_pancreatitis.jpg"
+    },
+    {
+      "q": "A 54-year-old man presents with progressive dysphagia, initially to solids and subsequently to liquids. Barium swallow demonstrates an irregular shouldered narrowing of the distal esophagus. What is the most likely diagnosis?",
+      "options": ["Achalasia", "Diffuse esophageal spasm", "Esophageal adenocarcinoma", "Esophageal web", "Zenker diverticulum"],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "Progressive dysphagia and irregular shouldered narrowing suggest esophageal malignancy. Upper gastrointestinal endoscopy with biopsy is required. Bailey & Love; NCCN Esophageal Cancer Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Esophageal_cancer.jpg"
+    },
+    {
+      "q": "A 46-year-old man presents with fever and right upper quadrant pain. Ultrasound shows gallbladder wall thickening, pericholecystic fluid, and an impacted gallstone. Murphy sign is positive. What is the preferred definitive management in a suitable surgical candidate?",
+      "options": ["Early laparoscopic cholecystectomy", "Long-term antibiotics", "Elective surgery after one year", "ERCP in every patient", "Oral ursodeoxycholic acid alone"],
+      "answer": "A",
+      "subject": "Surgery",
+      "explanation": "Acute calculous cholecystitis is treated with early laparoscopic cholecystectomy during the index admission in suitable patients. Bailey & Love; Tokyo Guidelines 2018.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cholelithiasis_ultrasound.jpg"
+    },
+    {
+      "q": "A 41-year-old woman presents with fever, jaundice, and right upper quadrant pain. She becomes hypotensive and confused. Ultrasound demonstrates a dilated common bile duct with an obstructing stone. What is the definitive intervention after initial resuscitation?",
+      "options": ["Elective cholecystectomy in six months", "Urgent ERCP with biliary drainage", "Oral ursodeoxycholic acid", "Liver biopsy", "Colonoscopy"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Severe ascending cholangitis requires urgent biliary decompression, usually through ERCP, alongside IV fluids and broad-spectrum antibiotics. Bailey & Love; Tokyo Guidelines 2018.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Choledocholithiasis_ultrasound.jpg"
+    },
+    {
+      "q": "A 23-year-old woman presents with sudden unilateral pelvic pain and vomiting. Ultrasound demonstrates an enlarged ovary with peripheral follicles and a twisted vascular pedicle. What is the next best step?",
+      "options": ["Methotrexate", "Repeat ultrasound after 48 hours", "Immediate laparoscopy and ovarian detorsion", "Oral contraceptives", "Observation"],
+      "answer": "C",
+      "subject": "Gynaecology",
+      "explanation": "These findings indicate ovarian torsion, a surgical emergency requiring urgent detorsion and ovarian preservation when feasible. Williams Gynecology; ACOG Adnexal Torsion guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ovarian_torsion_ultrasound.jpg"
+    },
+    {
+      "q": "A 28-year-old woman presents with amenorrhea, abdominal pain, and vaginal bleeding. Transvaginal ultrasound demonstrates an extrauterine gestational sac and free intraperitoneal fluid. She is hypotensive. What is the most appropriate management?",
+      "options": ["Methotrexate", "Repeat beta-hCG after 48 hours", "Expectant management", "Emergency operative management", "Progesterone supplementation"],
+      "answer": "D",
+      "subject": "Gynaecology",
+      "explanation": "This is ruptured ectopic pregnancy with hemodynamic instability. Immediate resuscitation and emergency surgery are required. Williams Obstetrics; ACOG Tubal Ectopic Pregnancy Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ectopic_pregnancy_ultrasound.jpg"
+    },
+    {
+      "q": "A 29-year-old primigravida at 34 weeks presents with headache and visual disturbances. Blood pressure is 175/115 mmHg, platelets are 80,000/mm3, and urine protein is 3+. What is the most appropriate management?",
+      "options": ["Expectant management until 40 weeks", "Oral methyldopa alone", "Magnesium sulfate, acute blood pressure control, and delivery after stabilization", "Low-dose aspirin", "Immediate induction without stabilization"],
+      "answer": "C",
+      "subject": "Obstetrics",
+      "explanation": "Preeclampsia with severe features requires magnesium sulfate seizure prophylaxis, urgent treatment of severe hypertension, and delivery after maternal stabilization. Williams Obstetrics; ACOG Preeclampsia Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Placenta_previa_ultrasound.jpg"
+    },
+    {
+      "q": "A 30-year-old pregnant woman at 28 weeks presents with painless vaginal bleeding. Ultrasound demonstrates placenta covering the internal cervical os. Which examination should be avoided?",
+      "options": ["Abdominal examination", "Digital vaginal examination", "Ultrasound examination", "Maternal blood pressure measurement", "Fetal heart rate monitoring"],
+      "answer": "B",
+      "subject": "Obstetrics",
+      "explanation": "Digital vaginal examination is contraindicated in placenta previa because it can provoke severe hemorrhage. Williams Obstetrics; ACOG Placenta Previa guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Placenta_previa_ultrasound.jpg"
+    },
+    {
+      "q": "A 3-year-old child presents with fever, drooling, dysphagia, and respiratory distress. Lateral neck radiograph demonstrates enlargement of the epiglottis. What is the most appropriate next step?",
+      "options": ["Throat examination using a tongue depressor", "Oral amoxicillin", "Secure the airway in a controlled setting", "Discharge with antipyretics", "Immediate blind nasotracheal intubation"],
+      "answer": "C",
+      "subject": "Paediatrics",
+      "explanation": "Acute epiglottitis can cause rapid airway obstruction. Airway management by experienced personnel is the priority; avoid agitating the child or unnecessary pharyngeal examination. Nelson Textbook of Pediatrics.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epiglottitis_lateral_neck_xray.jpg"
+    },
+    {
+      "q": "A 4-year-old boy presents with generalized edema and frothy urine. Urinalysis demonstrates heavy proteinuria without hematuria. Electron microscopy reveals diffuse podocyte foot-process effacement. What is the most likely diagnosis?",
+      "options": ["IgA nephropathy", "Minimal change disease", "Alport syndrome", "Poststreptococcal glomerulonephritis", "Membranoproliferative glomerulonephritis"],
+      "answer": "B",
+      "subject": "Paediatrics",
+      "explanation": "Minimal change disease is the commonest cause of childhood nephrotic syndrome and demonstrates diffuse podocyte foot-process effacement. Nelson Textbook of Pediatrics; KDIGO Nephrotic Syndrome Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minimal_change_disease_electron_microscopy.jpg"
+    },
+    {
+      "q": "A 52-year-old woman presents with generalized lymphadenopathy and fever. Lymph node histology demonstrates large binucleated cells with prominent nucleoli in an inflammatory background. What is the most likely diagnosis?",
+      "options": ["Non-Hodgkin lymphoma", "Classical Hodgkin lymphoma", "Multiple myeloma", "Acute lymphoblastic leukemia", "Metastatic adenocarcinoma"],
+      "answer": "B",
+      "subject": "Pathology",
+      "explanation": "Reed-Sternberg cells in an inflammatory background are characteristic of classical Hodgkin lymphoma, typically expressing CD15 and CD30. Robbins & Cotran Pathologic Basis of Disease.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Reed-Sternberg_cell.jpg"
+    },
+    {
+      "q": "A 35-year-old woman presents with fatigue and jaundice. Peripheral smear demonstrates macro-ovalocytes and hypersegmented neutrophils. Serum vitamin B12 is low. Which neurological finding is expected?",
+      "options": ["Loss of vibration and proprioception", "Resting tremor", "Isolated facial palsy", "Hemiballismus", "Pure lower motor neuron paralysis"],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Vitamin B12 deficiency causes subacute combined degeneration involving dorsal columns and corticospinal tracts, producing loss of proprioception and vibration. Davidson's; Harrison's.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypersegmented_PMN.JPG"
+    },
+    {
+      "q": "A 23-year-old woman presents with fever, sore throat, lymphadenopathy, and fatigue. Blood smear shows atypical lymphocytes with abundant basophilic cytoplasm. Heterophile antibody testing is positive. What is the most likely organism?",
+      "options": ["CMV", "Epstein-Barr virus", "Parvovirus B19", "Adenovirus", "HHV-6"],
+      "answer": "B",
+      "subject": "Microbiology",
+      "explanation": "Infectious mononucleosis is caused by EBV and produces atypical reactive CD8-positive lymphocytes. Jawetz Medical Microbiology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peripheral_blood_smear.jpg"
+    },
+    {
+      "q": "A 26-year-old man presents with fever and chills. Peripheral blood smear demonstrates delicate ring forms inside erythrocytes, including multiple rings within individual cells. Which organism is most likely?",
+      "options": ["Plasmodium vivax", "Plasmodium malariae", "Plasmodium falciparum", "Babesia microti", "Leishmania donovani"],
+      "answer": "C",
+      "subject": "Microbiology",
+      "explanation": "Multiple delicate ring forms and possible appliqué forms are characteristic of P. falciparum. CDC Malaria Diagnostic Guidance; Jawetz Medical Microbiology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Micrograph-thin-blood-smear-with-parasites.jpg"
+    },
+    {
+      "q": "A 25-year-old woman presents with fever, headache, and vomiting after returning from a malaria-endemic region. Blood smear demonstrates enlarged erythrocytes containing amoeboid trophozoites. Which organism is most likely?",
+      "options": ["Plasmodium falciparum", "Plasmodium vivax", "Plasmodium malariae", "Babesia microti", "Trypanosoma cruzi"],
+      "answer": "B",
+      "subject": "Microbiology",
+      "explanation": "P. vivax infects reticulocytes and produces enlarged erythrocytes with amoeboid trophozoites. CDC Malaria Diagnostic Guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Plasmodium_vivax_malaria.jpg"
+    },
+    {
+      "q": "A 45-year-old woman presents with fatigue, weight loss, and chronic diarrhea. Colon biopsy demonstrates noncaseating granulomas. Which diagnosis is most likely?",
+      "options": ["Ulcerative colitis", "Crohn disease", "Celiac disease", "Whipple disease", "Ischemic colitis"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Noncaseating granulomas are a characteristic histological finding in Crohn disease, although they are not present in every case. Davidson's; ACG Crohn Disease Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CD_Granuloma.jpg"
+    },
+    {
+      "q": "A 44-year-old woman presents with fatigue and hypothyroid symptoms. Thyroid biopsy shows lymphocytic infiltration, germinal centers, and Hürthle cells. Which is the most likely diagnosis?",
+      "options": ["Graves disease", "Hashimoto thyroiditis", "Subacute thyroiditis", "Medullary thyroid carcinoma", "Riedel thyroiditis"],
+      "answer": "B",
+      "subject": "Pathology",
+      "explanation": "Hashimoto thyroiditis demonstrates lymphoid follicles with germinal centers and Hürthle cell metaplasia. Robbins & Cotran.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hashimoto_thyroiditis_histology.jpg"
+    },
+    {
+      "q": "A 42-year-old man presents with chronic plaque-like lesions involving the elbows and knees. Skin biopsy demonstrates confluent parakeratosis, regular epidermal hyperplasia, and neutrophils in the stratum corneum. What is the diagnosis?",
+      "options": ["Atopic dermatitis", "Psoriasis", "Lichen planus", "Pemphigus vulgaris", "Bullous pemphigoid"],
+      "answer": "B",
+      "subject": "Dermatology",
+      "explanation": "Regular psoriasiform epidermal hyperplasia, confluent parakeratosis, and neutrophils are characteristic of psoriasis. Rook's Textbook of Dermatology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Micrograph_of_psoriasis_vulgaris.jpg"
+    },
+    {
+      "q": "A 70-year-old woman presents with sudden painless monocular vision loss. Fundoscopy demonstrates a pale retina with a cherry-red spot at the macula. What is the diagnosis?",
+      "options": ["Central retinal vein occlusion", "Central retinal artery occlusion", "Retinal detachment", "Optic neuritis", "Acute angle-closure glaucoma"],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "A cherry-red spot surrounded by a pale ischemic retina is characteristic of central retinal artery occlusion. This is an ophthalmic and vascular emergency. Kanski's Clinical Ophthalmology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cherry_red_spot_in_patient_with_central_retinal_artery_occlusion_%28CRAO%29.jpg"
+    },
+    {
+      "q": "A 63-year-old man with diabetes presents with blurred vision. Fundoscopy demonstrates microaneurysms, dot-blot hemorrhages, and hard exudates. What is the most likely diagnosis?",
+      "options": ["Hypertensive retinopathy", "Diabetic retinopathy", "Retinitis pigmentosa", "Central retinal artery occlusion", "Optic neuritis"],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Microaneurysms, intraretinal hemorrhages, and hard exudates are characteristic of nonproliferative diabetic retinopathy. Kanski's; American Academy of Ophthalmology guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundus_-_diabetic_retinopathy.png"
+    },
+    {
+      "q": "A 48-year-old man presents with progressive headache and vomiting. Fundoscopy demonstrates bilateral swollen optic discs with blurred margins and venous congestion. What is the most likely finding?",
+      "options": ["Optic atrophy", "Papilledema", "Retinal detachment", "Macular degeneration", "Glaucomatous cupping"],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Bilateral optic disc swelling associated with raised intracranial pressure is papilledema. Kanski's Clinical Ophthalmology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Papilledema.jpg"
+    },
+    {
+      "q": "A 60-year-old man presents with sudden painless visual loss. Fundoscopy shows widespread retinal hemorrhages, dilated tortuous veins, and optic disc edema. What is the most likely diagnosis?",
+      "options": ["Central retinal artery occlusion", "Central retinal vein occlusion", "Retinal detachment", "Optic neuritis", "Macular degeneration"],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "The blood-and-thunder fundus appearance with diffuse retinal hemorrhages and venous tortuosity is characteristic of central retinal vein occlusion. Kanski's.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundus_photo_Retina_OD.jpg"
+    },
+    {
+      "q": "A 35-year-old man presents with recurrent episodes of abdominal pain, constipation, confusion, and seizures. Urine becomes reddish-brown after standing. Which substance is increased in urine?",
+      "options": ["Homogentisic acid", "Porphobilinogen", "Methylmalonic acid", "5-HIAA", "Vanillylmandelic acid"],
+      "answer": "B",
+      "subject": "Biochemistry",
+      "explanation": "Acute intermittent porphyria causes neurovisceral attacks with increased urinary porphobilinogen and ALA. Harper's Illustrated Biochemistry; GeneReviews.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Urine_porhyria.jpg"
+    },
+    {
+      "q": "A 7-year-old boy presents with recurrent infections, eczema, and bleeding episodes. Platelet count is markedly reduced. Blood smear demonstrates unusually small platelets. Which protein is defective?",
+      "options": ["Dystrophin", "Wiskott-Aldrich syndrome protein", "CD40 ligand", "Bruton tyrosine kinase", "NADPH oxidase"],
+      "answer": "B",
+      "subject": "Paediatrics",
+      "explanation": "Wiskott-Aldrich syndrome is an X-linked disorder characterized by eczema, recurrent infections, and thrombocytopenia with small platelets. Nelson Textbook of Pediatrics.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peripheral_blood_smear_-_stained_and_unstained.jpg"
+    },
+    {
+      "q": "A 56-year-old man presents with hemoptysis, fever, and weight loss. Chest radiograph shows an upper-lobe cavitary lesion. Sputum microscopy demonstrates acid-fast bacilli. Which test rapidly confirms tuberculosis and detects rifampicin resistance?",
+      "options": ["Widal test", "Mantoux test", "GeneXpert MTB/RIF", "Weil-Felix test", "ASO titre"],
+      "answer": "C",
+      "subject": "Microbiology",
+      "explanation": "Xpert MTB/RIF is a rapid molecular test detecting M. tuberculosis and rifampicin resistance. WHO Consolidated Tuberculosis Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuberculosis_x-ray.jpg"
+    },
+    {
+      "q": "A 54-year-old man presents with progressive hoarseness. Laryngoscopy demonstrates an ulceroproliferative true vocal cord lesion. Biopsy shows keratin pearls and intercellular bridges. What is the diagnosis?",
+      "options": ["Adenocarcinoma", "Squamous cell carcinoma", "Small-cell carcinoma", "Lymphoma", "Basal cell carcinoma"],
+      "answer": "B",
+      "subject": "ENT",
+      "explanation": "Keratin pearls and intercellular bridges indicate squamous cell carcinoma. Tobacco and alcohol are major risk factors. Scott-Brown's Otorhinolaryngology; Robbins & Cotran.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laryngeal_cancer.jpg"
+    },
+    {
+      "q": "A 16-year-old boy presents with recurrent epistaxis and unilateral nasal obstruction. CT shows a highly vascular nasopharyngeal mass extending into the pterygopalatine fossa. What is the most appropriate management?",
+      "options": ["Outpatient punch biopsy", "Oral antibiotics", "Angiographic assessment and possible embolization followed by surgical excision", "Antihistamines", "Observation"],
+      "answer": "C",
+      "subject": "ENT",
+      "explanation": "Juvenile nasopharyngeal angiofibroma is a vascular tumor affecting adolescent males. Biopsy is avoided because of hemorrhage risk. Scott-Brown's Otorhinolaryngology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Juvenile_nasopharyngeal_angiofibroma.jpg"
+    },
+    {
+      "q": "A 67-year-old man presents with progressive knee pain. Radiograph demonstrates medial compartment joint-space narrowing, osteophytes, and subchondral sclerosis. What is the most likely diagnosis?",
+      "options": ["Rheumatoid arthritis", "Osteoarthritis", "Septic arthritis", "Gout", "Osteomyelitis"],
+      "answer": "B",
+      "subject": "Orthopaedics",
+      "explanation": "Joint-space narrowing with osteophytes and subchondral sclerosis is characteristic of osteoarthritis. Campbell's Operative Orthopaedics; NICE NG226.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Knee_osteoarthritis_xray.jpg"
+    },
+    {
+      "q": "A 15-year-old boy presents with pain and swelling around the knee. Radiograph demonstrates a metaphyseal destructive lesion with a sunburst periosteal reaction and Codman triangle. What is the diagnosis?",
+      "options": ["Ewing sarcoma", "Osteosarcoma", "Chondroma", "Osteoid osteoma", "Giant cell tumor"],
+      "answer": "B",
+      "subject": "Orthopaedics",
+      "explanation": "Osteosarcoma commonly arises in the metaphysis around the knee and may demonstrate sunburst periosteal reaction and Codman triangle. Robbins & Cotran; Campbell's.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Osteosarcoma_xray.jpg"
+    },
+    {
+      "q": "A 14-year-old boy presents with fever and pain in the thigh. Radiograph demonstrates a diaphyseal destructive bone lesion with an onion-skin periosteal reaction. What is the most likely diagnosis?",
+      "options": ["Osteosarcoma", "Ewing sarcoma", "Chondrosarcoma", "Osteochondroma", "Giant cell tumor"],
+      "answer": "B",
+      "subject": "Orthopaedics",
+      "explanation": "Ewing sarcoma typically affects the diaphysis of long bones and produces a laminated onion-skin periosteal reaction. Campbell's Operative Orthopaedics.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ewing_sarcoma_xray.jpg"
+    },
+    {
+      "q": "A 35-year-old man presents with fever, hemoptysis, and hematuria. Chest CT demonstrates multiple cavitating pulmonary nodules. Renal biopsy demonstrates pauci-immune crescentic glomerulonephritis. PR3-ANCA is positive. What is the most likely diagnosis?",
+      "options": ["Goodpasture syndrome", "Granulomatosis with polyangiitis", "Microscopic polyangiitis", "Polyarteritis nodosa", "IgA vasculitis"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Granulomatosis with polyangiitis commonly causes cavitating pulmonary nodules, upper airway involvement, and pauci-immune glomerulonephritis with PR3-ANCA positivity. Davidson's; EULAR ANCA Vasculitis Recommendations.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Granulomatosis_with_polyangiitis_lung.jpg"
+    },
+    {
+      "q": "A 62-year-old man presents with progressive weakness and back pain. CT skeletal imaging demonstrates multiple punched-out lytic lesions. Serum studies show an M spike. Bone marrow biopsy reveals CD138-positive plasma cells. What is the diagnosis?",
+      "options": ["Chronic lymphocytic leukemia", "Multiple myeloma", "Hodgkin lymphoma", "Metastatic prostate cancer", "Acute myeloid leukemia"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Multiple myeloma is characterized by clonal plasma cells, monoclonal protein, and CRAB features including lytic bone lesions. Davidson's; International Myeloma Working Group Criteria.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Multiple_myeloma_punched_out_lesions.jpg"
+    },
+    {
+      "q": "A 58-year-old man presents with abdominal pain and hypotension. CT angiography demonstrates an infrarenal abdominal aortic aneurysm measuring 7.2 cm with evidence of rupture. What is the appropriate management?",
+      "options": ["Annual ultrasound", "Immediate vascular surgical repair", "Oral antihypertensive therapy alone", "Observation", "Elective repair after six months"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "A ruptured abdominal aortic aneurysm is a life-threatening surgical emergency requiring immediate resuscitation and urgent open or endovascular repair as appropriate. Bailey & Love; ESVS Aortic Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdominal_aortic_aneurysm_CT.jpg"
+    },
+    {
+      "q": "A 40-year-old man presents with severe epigastric pain, hypotension, and guarding. CT demonstrates free intraperitoneal air and a perforated duodenal ulcer. What is the most appropriate management?",
+      "options": ["Oral proton pump inhibitor", "Immediate resuscitation, antibiotics, and urgent operative management", "Colonoscopy", "Observation", "Oral antacids"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Perforated peptic ulcer with generalized peritonitis requires resuscitation, broad-spectrum antibiotics, and urgent surgical management, commonly omental patch repair. Bailey & Love.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pneumoperitoneum_xray.jpg"
+    },
+    {
+      "q": "A 55-year-old man presents with progressive dysphagia and weight loss. Endoscopic biopsy demonstrates malignant glandular cells arising in the distal esophagus. Which risk factor is strongly associated with this malignancy?",
+      "options": ["Achalasia", "Barrett esophagus", "Celiac disease", "H. pylori infection alone", "Crohn disease"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Barrett esophagus is a major precursor of distal esophageal adenocarcinoma, commonly associated with chronic gastroesophageal reflux. Bailey & Love; Robbins & Cotran.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Esophageal_adenocarcinoma_histology.jpg"
+    },
+    {
+      "q": "A 31-year-old woman presents with fever, pelvic pain, and purulent cervical discharge. Ultrasound shows a complex tubo-ovarian mass. What is the most appropriate initial management?",
+      "options": ["Methotrexate", "Inpatient broad-spectrum IV antibiotics", "Oral fluconazole", "Immediate hysterectomy", "Observation"],
+      "answer": "B",
+      "subject": "Gynaecology",
+      "explanation": "Tubo-ovarian abscess is a severe complication of pelvic inflammatory disease requiring inpatient broad-spectrum antibiotics. Drainage or surgery may be needed for rupture or failure to respond. Berek & Novak's; CDC STI Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tubo_ovarian_abscess_ultrasound.jpg"
+    },
+    {
+      "q": "A 35-year-old woman presents with a painless thyroid nodule. Ultrasound demonstrates a solid hypoechoic lesion with irregular margins, microcalcifications, and a taller-than-wide shape. What is the most appropriate next diagnostic step?",
+      "options": ["Observation for five years", "Fine-needle aspiration according to ultrasound risk and size criteria", "Thyroid scintigraphy in every patient", "Immediate radioactive iodine", "Empirical levothyroxine"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "These are suspicious ultrasound features for thyroid malignancy. Ultrasound-guided FNA is indicated according to size and risk criteria. Davidson's; 2015 ATA Thyroid Nodule Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Papillary_thyroid_carcinoma_ultrasound.jpg"
+    },
+    {
+      "q": "A 54-year-old man with diabetes presents with a foot ulcer. MRI demonstrates marrow edema and cortical destruction in the adjacent metatarsal bone. What is the most likely diagnosis?",
+      "options": ["Cellulitis alone", "Osteomyelitis", "Gout", "Osteoarthritis", "Charcot arthropathy alone"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Marrow edema and cortical destruction adjacent to a diabetic foot ulcer strongly suggest osteomyelitis. MRI is sensitive for early bone involvement. Davidson's; IWGDF/IDSA Diabetic Foot Infection Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diabetic_foot_osteomyelitis_MRI.jpg"
+    },
+    {
+      "q": "A 48-year-old woman presents with progressive weakness, fatigability, and ptosis that worsens toward the evening. CT chest demonstrates an anterior mediastinal mass. Which antibody is most commonly associated with the condition?",
+      "options": ["Anti-centromere", "Anti-acetylcholine receptor", "Anti-mitochondrial", "Anti-dsDNA", "Anti-Jo-1"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Myasthenia gravis is commonly associated with anti-acetylcholine receptor antibodies and thymic pathology. Harrison's; International Consensus Guidance for Myasthenia Gravis.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thymoma_CT.jpg"
+    },
+    {
+      "q": "A 42-year-old woman develops sudden hypotension, bronchospasm, and generalized erythema shortly after IV antibiotic administration during surgery. What is the immediate treatment?",
+      "options": ["IV hydrocortisone alone", "IV antihistamine alone", "Epinephrine with appropriate resuscitation", "IV furosemide", "Oral cetirizine"],
+      "answer": "C",
+      "subject": "Anaesthesia",
+      "explanation": "This is perioperative anaphylaxis. Epinephrine, oxygen, IV fluids, and airway support are the priorities. Corticosteroids and antihistamines are adjuncts. Miller's Anesthesia; Resuscitation Council UK Anaphylaxis Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anaphylaxis_clinical_rash.jpg"
+    },
+    {
+      "q": "A 29-year-old woman presents with a painful vesicular eruption over the forehead and tip of the nose. Which complication is particularly concerning?",
+      "options": ["Otitis media", "Ocular involvement", "Acute appendicitis", "Pericarditis", "Peripheral arterial disease"],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Herpes zoster ophthalmicus involves the ophthalmic division of the trigeminal nerve. Nasal tip involvement indicates nasociliary involvement and increased ocular risk. Kanski's Clinical Ophthalmology.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Herpes_zoster_ophthalmicus.jpg"
+    },
+    {
+      "q": "A 58-year-old man presents with progressive jaundice, weight loss, and painless enlargement of the gallbladder. CT demonstrates a mass in the pancreatic head with dilation of both the common bile duct and pancreatic duct. What is the most likely diagnosis?",
+      "options": ["Chronic pancreatitis", "Carcinoma of pancreatic head", "Acute cholecystitis", "Hepatocellular carcinoma", "Gastric ulcer"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "A pancreatic head mass causing simultaneous dilation of the common bile duct and pancreatic duct produces the double-duct sign and strongly suggests pancreatic adenocarcinoma. Bailey & Love; NCCN Pancreatic Adenocarcinoma Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pancreatic_cancer_CT.jpg"
+    },
+    {
+      "q": "A 35-year-old woman presents with fatigue, weight gain, and cold intolerance. ECG shows sinus bradycardia with low-voltage complexes. Laboratory investigations demonstrate elevated TSH and low free T4. What is the diagnosis?",
+      "options": ["Graves disease", "Primary hypothyroidism", "Secondary hyperthyroidism", "Thyroid storm", "Subclinical hyperthyroidism"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Elevated TSH with reduced free T4 indicates primary hypothyroidism. Davidson's; NICE Thyroid Disease Guideline NG145.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypothyroidism_ECG.jpg"
+    },
+    {
+      "q": "A 58-year-old woman presents with episodic headache, sweating, palpitations, and severe hypertension. CT demonstrates an adrenal mass. Plasma metanephrines are markedly elevated. Which preoperative strategy is appropriate?",
+      "options": ["Beta-blockade before alpha-blockade", "Alpha-blockade followed by beta-blockade if necessary", "ACE inhibitor alone", "Immediate surgery without preparation", "Diuretic monotherapy"],
+      "answer": "B",
+      "subject": "Pharmacology",
+      "explanation": "Pheochromocytoma requires preoperative alpha-adrenergic blockade before beta-blockade to prevent unopposed alpha-adrenergic stimulation. Endocrine Society Pheochromocytoma Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pheochromocytoma_CT.jpg"
+    },
+    {
+      "q": "A 38-year-old man presents with severe headache, neck stiffness, and photophobia. CSF demonstrates neutrophilic pleocytosis, elevated protein, and low glucose. Gram stain shows gram-positive diplococci. What is the most appropriate empirical treatment?",
+      "options": ["IV ceftriaxone plus vancomycin with dexamethasone when indicated", "Oral amoxicillin", "IV acyclovir alone", "Metronidazole alone", "Oral azithromycin"],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "The findings suggest pneumococcal meningitis. Empirical ceftriaxone plus vancomycin provides coverage for resistant pneumococci; dexamethasone should be given before or with the first antibiotic dose when indicated. Davidson's; IDSA guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CSF_gram_positive_diplococci.jpg"
+    },
+    {
+      "q": "A 56-year-old woman presents with fever and altered mental status. MRI brain demonstrates asymmetric medial temporal lobe hyperintensity on T2/FLAIR sequences. What treatment should be started immediately?",
+      "options": ["IV cefazolin", "IV acyclovir", "Oral oseltamivir", "IV amphotericin B", "Oral valacyclovir only"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Temporal lobe involvement suggests HSV encephalitis. Empirical IV acyclovir should be started immediately without waiting for CSF PCR results. Harrison's; IDSA Encephalitis Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Herpes_simplex_encephalitis_MRI.jpg"
+    },
+    {
+      "q": "A 54-year-old man with chronic alcohol use presents with abdominal distension and confusion. Ascitic fluid neutrophil count is 480 cells/mm3. What is the most appropriate treatment?",
+      "options": ["Oral diuretics alone", "IV cefotaxime or ceftriaxone with albumin when indicated", "Therapeutic paracentesis alone", "Immediate liver transplantation", "Oral lactulose alone"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "An ascitic neutrophil count of at least 250 cells/mm3 establishes spontaneous bacterial peritonitis. Start a third-generation cephalosporin and consider IV albumin in appropriate high-risk patients. Davidson's; AASLD guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ascitic_fluid_microscopy.jpg"
+    },
+    {
+      "q": "A 24-year-old woman presents with progressive memory loss, impaired daily functioning, and hippocampal atrophy on MRI. Which pathological changes are characteristic of Alzheimer disease?",
+      "options": ["Alpha-synuclein only", "Beta-amyloid plaques and tau neurofibrillary tangles", "Prion protein deposition", "Huntingtin inclusions", "TDP-43 alone"],
+      "answer": "B",
+      "subject": "Psychiatry",
+      "explanation": "Alzheimer disease is characterized by extracellular beta-amyloid plaques and intracellular hyperphosphorylated tau neurofibrillary tangles. Kaplan & Sadock's; Robbins & Cotran.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alzheimer_neuropathology.jpg"
+    },
+    {
+      "q": "A 35-year-old man presents with progressive memory loss, personality changes, and involuntary choreiform movements. MRI demonstrates caudate nucleus atrophy. What is the most likely diagnosis?",
+      "options": ["Parkinson disease", "Huntington disease", "Alzheimer disease", "Wilson disease", "Frontotemporal dementia"],
+      "answer": "B",
+      "subject": "Psychiatry",
+      "explanation": "Huntington disease is an autosomal dominant CAG repeat expansion disorder characterized by chorea, psychiatric changes, and caudate atrophy. Kaplan & Sadock's; Robbins & Cotran.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Huntington_disease_MRI.jpg"
+    },
+    {
+      "q": "A 40-year-old woman presents with a painful swollen left calf. Doppler ultrasound demonstrates a noncompressible popliteal vein with absent normal venous flow. What is the most appropriate treatment?",
+      "options": ["Aspirin alone", "Therapeutic anticoagulation", "Routine IVC filter", "Observation for six months", "Immediate thrombolysis in every patient"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "A noncompressible proximal deep vein confirms DVT. Therapeutic anticoagulation with a DOAC or an appropriate alternative is indicated in eligible patients. Davidson's; CHEST VTE Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_vein_thrombosis_ultrasound.jpg"
+    },
+    {
+      "q": "A 35-year-old woman presents with fever, abdominal pain, and diarrhea. Colonoscopy demonstrates continuous inflammation beginning at the rectum and extending proximally. Biopsy shows crypt abscesses without granulomas. What is the most likely diagnosis?",
+      "options": ["Crohn disease", "Ulcerative colitis", "Intestinal tuberculosis", "Celiac disease", "Ischemic colitis"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Continuous mucosal inflammation beginning in the rectum with crypt abscesses is characteristic of ulcerative colitis. Davidson's; ACG Ulcerative Colitis Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulcerative_colitis_colonoscopy.jpg"
+    },
+    {
+      "q": "A 65-year-old man presents with acute severe abdominal pain disproportionate to physical examination findings. CT angiography demonstrates an embolus in the superior mesenteric artery. What is the appropriate management?",
+      "options": ["Oral antibiotics", "Urgent revascularization and assessment of bowel viability", "Colonoscopy", "Observation", "High-fiber diet"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Acute mesenteric ischemia is a surgical emergency requiring resuscitation, anticoagulation when appropriate, and urgent revascularization with bowel viability assessment. Bailey & Love; WSES Acute Mesenteric Ischemia Guidelines.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesenteric_ischemia_CT.jpg"
+    },
+    {
+      "q": "A 28-year-old man presents after trauma with hypotension, distended neck veins, and muffled heart sounds. Ultrasound demonstrates a large pericardial effusion with right ventricular diastolic collapse. What is the most likely diagnosis?",
+      "options": ["Tension pneumothorax", "Cardiac tamponade", "Acute myocardial infarction", "Aortic stenosis", "Pulmonary edema"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Beck triad and right ventricular diastolic collapse indicate cardiac tamponade. Immediate drainage is required in unstable patients. Bailey & Love; ATLS.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cardiac_tamponade_echocardiography.jpg"
+    },
+    {
+      "q": "A 48-year-old woman presents with progressive dysphagia to both solids and liquids. Barium swallow demonstrates a dilated esophagus with smooth tapering at the gastroesophageal junction, producing a bird-beak appearance. What is the diagnosis?",
+      "options": ["Esophageal carcinoma", "Achalasia", "Diffuse esophageal spasm", "Esophageal web", "Gastroesophageal reflux disease"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Bird-beak narrowing with esophageal dilation is characteristic of achalasia, caused by impaired lower esophageal sphincter relaxation. Bailey & Love; Sleisenger and Fordtran.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Achalasia_barium_swallow.jpg"
+    },
+    {
+      "q": "A 62-year-old man presents with painless gross hematuria. Cystoscopy demonstrates a papillary bladder lesion. Biopsy reveals urothelial carcinoma invading the lamina propria but not muscularis propria. What is the appropriate management?",
+      "options": ["Immediate radical cystectomy in every patient", "TURBT followed by risk-stratified intravesical treatment", "Radiotherapy alone", "Observation", "Nephrectomy"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "This is non-muscle-invasive bladder cancer. Complete transurethral resection followed by risk-stratified intravesical therapy is appropriate. Bailey & Love; AUA/SUO NMIBC Guideline.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bladder_cancer_cystoscopy.jpg"
+    },
+    {
+      "q": "A 58-year-old man presents with progressive jaundice and weight loss. Imaging demonstrates a solitary hepatic mass with arterial enhancement and portal venous washout in a cirrhotic liver. What is the most likely diagnosis?",
+      "options": ["Hepatic hemangioma", "Hepatocellular carcinoma", "Simple hepatic cyst", "Focal nodular hyperplasia", "Hydatid cyst"],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Arterial phase hyperenhancement followed by portal venous or delayed washout in a high-risk cirrhotic patient is characteristic of HCC. Davidson's; AASLD HCC Practice Guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hepatocellular_carcinoma_CT.jpg"
+    },
+    {
+      "q": "A 50-year-old man presents with recurrent episodes of severe abdominal pain and vomiting. Abdominal radiograph demonstrates multiple centrally located dilated small bowel loops with valvulae conniventes extending across the full lumen. What is the diagnosis?",
+      "options": ["Large bowel obstruction", "Small bowel obstruction", "Paralytic ileus", "Acute pancreatitis", "Toxic megacolon"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Central dilated small bowel loops with valvulae conniventes traversing the entire lumen are characteristic of small bowel obstruction. Bailey & Love.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Small_bowel_obstruction_xray.jpg"
+    },
+    {
+      "q": "A 29-year-old woman presents with a unilateral breast lump. Ultrasound demonstrates a well-defined oval, homogeneous hypoechoic lesion with parallel orientation and posterior acoustic enhancement. What is the most likely diagnosis?",
+      "options": ["Invasive ductal carcinoma", "Fibroadenoma", "Breast abscess", "Fat necrosis", "Inflammatory breast cancer"],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "A well-circumscribed oval parallel hypoechoic mass is characteristic of fibroadenoma in a young woman. Bailey & Love; ACR Breast Imaging Guidance.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fibroadenoma_breast_ultrasound.jpg"
+    }
+  ]
+}

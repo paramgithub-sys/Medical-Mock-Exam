@@ -1,0 +1,1579 @@
+{
+  "title": "INI-CET Mock 03 - 120 Questions",
+  "questions": [
+    {
+      "q": "Which is the only intrinsic laryngeal muscle that abducts the vocal cords?",
+      "options": [
+        "Posterior cricoarytenoid",
+        "Lateral cricoarytenoid",
+        "Cricothyroid",
+        "Thyroarytenoid"
+      ],
+      "answer": "A",
+      "subject": "Anatomy",
+      "explanation": "The posterior cricoarytenoid, supplied by the recurrent laryngeal nerve, rotates the arytenoid cartilages laterally and opens the glottis. All other intrinsic muscles adduct or tense the cords (BD Chaurasia's Human Anatomy).",
+      "explanationImage": null
+    },
+    {
+      "q": "The middle meningeal artery enters the cranial cavity through which foramen?",
+      "options": [
+        "Foramen ovale",
+        "Foramen lacerum",
+        "Foramen rotundum",
+        "Foramen spinosum"
+      ],
+      "answer": "D",
+      "subject": "Anatomy",
+      "explanation": "The middle meningeal artery, a branch of the maxillary artery, passes through the foramen spinosum with the meningeal branch of the mandibular nerve. Foramen ovale transmits the mandibular nerve and accessory meningeal artery (BD Chaurasia's Human Anatomy).",
+      "explanationImage": null
+    },
+    {
+      "q": "After axillary lymph node clearance for breast cancer, a woman develops winging of the scapula on pushing against a wall. Which nerve is injured?",
+      "options": [
+        "Spinal accessory nerve",
+        "Long thoracic nerve",
+        "Thoracodorsal nerve",
+        "Dorsal scapular nerve"
+      ],
+      "answer": "B",
+      "subject": "Anatomy",
+      "explanation": "The long thoracic nerve (C5-C7) supplies serratus anterior, which holds the medial scapular border against the chest wall. Its injury causes medial winging that worsens on forward push (Snell's Clinical Anatomy).",
+      "explanationImage": null
+    },
+    {
+      "q": "The dermatome at the level of the umbilicus is:",
+      "options": [
+        "T12",
+        "T8",
+        "L1",
+        "T10"
+      ],
+      "answer": "D",
+      "subject": "Anatomy",
+      "explanation": "The umbilicus lies at T10, the xiphoid at T7 or T8 and the inguinal region at L1. This is useful for localising spinal sensory levels (BD Chaurasia's Human Anatomy).",
+      "explanationImage": null
+    },
+    {
+      "q": "In most individuals, the sinoatrial node is supplied by a branch of which artery?",
+      "options": [
+        "Posterior descending artery",
+        "Left circumflex artery",
+        "Right coronary artery",
+        "Left anterior descending artery"
+      ],
+      "answer": "C",
+      "subject": "Anatomy",
+      "explanation": "The SA nodal artery arises from the right coronary artery in about 60% of people and from the left circumflex in about 40% (Gray's Anatomy).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the first-echelon lymphatic drainage of the testis?",
+      "options": [
+        "External iliac nodes",
+        "Deep inguinal nodes",
+        "Para-aortic (lumbar) lymph nodes",
+        "Superficial inguinal nodes"
+      ],
+      "answer": "C",
+      "subject": "Anatomy",
+      "explanation": "The testis descends from the abdomen, so its lymph follows the testicular vessels to para-aortic nodes at L1-L2. Scrotal skin drains to the superficial inguinal nodes, which is why scrotal and testicular cancers spread differently (BD Chaurasia's Human Anatomy).",
+      "explanationImage": null
+    },
+    {
+      "q": "The stapes is derived from which pharyngeal arch?",
+      "options": [
+        "Third arch",
+        "First arch",
+        "Second arch",
+        "Fourth arch"
+      ],
+      "answer": "C",
+      "subject": "Anatomy",
+      "explanation": "Reichert's cartilage (second arch) gives rise to the stapes, styloid process, lesser horn and upper body of the hyoid. Meckel's cartilage (first arch) gives the malleus and incus (Langman's Medical Embryology).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which hormone causes contraction of the gallbladder after a fatty meal?",
+      "options": [
+        "Cholecystokinin",
+        "Somatostatin",
+        "Gastrin",
+        "Secretin"
+      ],
+      "answer": "A",
+      "subject": "Physiology",
+      "explanation": "Cholecystokinin, released from I cells of the duodenum in response to fat and amino acids, contracts the gallbladder, relaxes the sphincter of Oddi and stimulates pancreatic enzyme secretion (Guyton and Hall Textbook of Medical Physiology).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which segment of the nephron reabsorbs the largest fraction of filtered sodium?",
+      "options": [
+        "Distal convoluted tubule",
+        "Proximal convoluted tubule",
+        "Thick ascending limb of the loop of Henle",
+        "Collecting duct"
+      ],
+      "answer": "B",
+      "subject": "Physiology",
+      "explanation": "About 65% of filtered sodium and water is reabsorbed in the proximal tubule. The thick ascending limb handles about 25%, the DCT about 5% and the collecting duct about 3-5% (Ganong's Review of Medical Physiology).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which cells generate the slow waves (pacemaker activity) of the gastrointestinal tract?",
+      "options": [
+        "Parietal cells",
+        "Myenteric ganglion cells",
+        "Enterochromaffin cells",
+        "Interstitial cells of Cajal"
+      ],
+      "answer": "D",
+      "subject": "Physiology",
+      "explanation": "Interstitial cells of Cajal in the muscularis propria generate rhythmic slow waves that set the basic electrical rhythm of GI smooth muscle (Guyton and Hall).",
+      "explanationImage": null
+    },
+    {
+      "q": "The principal surface-active component of lung surfactant is:",
+      "options": [
+        "Sphingomyelin",
+        "Cholesterol",
+        "Dipalmitoylphosphatidylcholine",
+        "Phosphatidylinositol"
+      ],
+      "answer": "C",
+      "subject": "Physiology",
+      "explanation": "Type II pneumocytes secrete surfactant, in which dipalmitoylphosphatidylcholine (lecithin) lowers alveolar surface tension. The lecithin:sphingomyelin ratio above 2 indicates foetal lung maturity (Ganong).",
+      "explanationImage": null
+    },
+    {
+      "q": "The mid-cycle LH surge is triggered by:",
+      "options": [
+        "Sustained high estradiol levels (positive feedback)",
+        "Falling inhibin B levels",
+        "Rising progesterone levels",
+        "Rising FSH alone"
+      ],
+      "answer": "A",
+      "subject": "Physiology",
+      "explanation": "When estradiol stays above about 200 pg/mL for roughly 48 hours, the feedback on the pituitary switches from negative to positive, causing the LH surge and ovulation about 34-36 hours later (Guyton and Hall).",
+      "explanationImage": null
+    },
+    {
+      "q": "The plateau (phase 2) of the ventricular myocyte action potential is mainly due to:",
+      "options": [
+        "Calcium influx through L-type channels",
+        "Potassium influx through inward rectifier channels",
+        "Sodium influx through fast channels",
+        "Chloride efflux"
+      ],
+      "answer": "A",
+      "subject": "Physiology",
+      "explanation": "During phase 2, inward L-type Ca2+ current balances outward K+ current, producing a plateau that prolongs the refractory period and permits excitation-contraction coupling (Ganong).",
+      "explanationImage": null
+    },
+    {
+      "q": "High-frequency sounds cause maximal displacement of the basilar membrane at which region?",
+      "options": [
+        "Helicotrema",
+        "Middle of the cochlea",
+        "Apex of the cochlea",
+        "Base of the cochlea"
+      ],
+      "answer": "D",
+      "subject": "Physiology",
+      "explanation": "The basilar membrane is narrow and stiff at the base, resonating to high frequencies, and wide and floppy at the apex, resonating to low frequencies. This place principle explains the high-frequency loss in early noise-induced deafness (Guyton and Hall).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which is the rate-limiting enzyme of glycolysis?",
+      "options": [
+        "Glyceraldehyde-3-phosphate dehydrogenase",
+        "Pyruvate kinase",
+        "Hexokinase",
+        "Phosphofructokinase-1"
+      ],
+      "answer": "D",
+      "subject": "Biochemistry",
+      "explanation": "Phosphofructokinase-1 catalyses the committed step, fructose-6-phosphate to fructose-1,6-bisphosphate, and is activated by fructose-2,6-bisphosphate and AMP and inhibited by ATP and citrate (Harper's Illustrated Biochemistry).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which is the rate-limiting enzyme of cholesterol synthesis?",
+      "options": [
+        "HMG-CoA reductase",
+        "Squalene synthase",
+        "HMG-CoA synthase",
+        "Acetyl-CoA carboxylase"
+      ],
+      "answer": "A",
+      "subject": "Biochemistry",
+      "explanation": "HMG-CoA reductase converts HMG-CoA to mevalonate and is the target of statins. It is regulated by SREBP-2, feedback inhibition and phosphorylation by AMP-activated kinase (Harper's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A chronic alcoholic presents with confusion, ophthalmoplegia and ataxia. Deficiency of which vitamin is responsible?",
+      "options": [
+        "Pyridoxine (vitamin B6)",
+        "Cobalamin (vitamin B12)",
+        "Niacin (vitamin B3)",
+        "Thiamine (vitamin B1)"
+      ],
+      "answer": "D",
+      "subject": "Biochemistry",
+      "explanation": "The triad of confusion, ophthalmoplegia and ataxia is Wernicke encephalopathy from thiamine deficiency. Thiamine is a cofactor of pyruvate dehydrogenase and transketolase, and it must be given before glucose (Harper's; Davidson's Principles and Practice of Medicine).",
+      "explanationImage": null
+    },
+    {
+      "q": "Poor wound healing and perifollicular haemorrhages in scurvy result from defective:",
+      "options": [
+        "Transcription of procollagen mRNA",
+        "Hydroxylation of proline and lysine in collagen",
+        "Glycosylation of hydroxylysine in collagen",
+        "Cross-linking of tropocollagen by lysyl oxidase only"
+      ],
+      "answer": "B",
+      "subject": "Biochemistry",
+      "explanation": "Vitamin C is a cofactor for prolyl and lysyl hydroxylases. Without it, collagen cannot form stable triple helices, producing fragile vessels and impaired healing (Harper's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A child has hepatomegaly, severe fasting hypoglycaemia, lactic acidosis and hyperuricaemia. Which enzyme is deficient?",
+      "options": [
+        "Lysosomal acid alpha-glucosidase",
+        "Debranching enzyme",
+        "Muscle glycogen phosphorylase",
+        "Glucose-6-phosphatase"
+      ],
+      "answer": "D",
+      "subject": "Biochemistry",
+      "explanation": "This is von Gierke disease (type I glycogen storage disease), in which glycogenolysis and gluconeogenesis cannot release free glucose. Lactate and uric acid rise and triglycerides increase (Harper's).",
+      "explanationImage": null
+    },
+    {
+      "q": "Classic phenylketonuria is caused by deficiency of:",
+      "options": [
+        "Tyrosinase",
+        "Fumarylacetoacetate hydrolase",
+        "Homogentisate oxidase",
+        "Phenylalanine hydroxylase"
+      ],
+      "answer": "D",
+      "subject": "Biochemistry",
+      "explanation": "Phenylalanine hydroxylase converts phenylalanine to tyrosine using tetrahydrobiopterin. Untreated PKU causes intellectual disability, a musty odour and hypopigmentation, prevented by a low-phenylalanine diet (Harper's).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which blot technique is used to detect specific RNA sequences?",
+      "options": [
+        "Western blot",
+        "Northern blot",
+        "Southern blot",
+        "ELISA"
+      ],
+      "answer": "B",
+      "subject": "Biochemistry",
+      "explanation": "Southern blot detects DNA, Northern blot detects RNA and Western blot detects proteins, all using hybridisation or antibody probes after gel electrophoresis (Harper's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 30-year-old woman has bleeding gums, petechiae and fever. PT and aPTT are prolonged and fibrinogen is low. The peripheral smear is shown. Which translocation is associated with this disease?",
+      "image": "q_path_auer_rods.jpg",
+      "options": [
+        "t(8;14)",
+        "t(15;17)",
+        "t(8;21)",
+        "t(9;22)"
+      ],
+      "answer": "B",
+      "subject": "Pathology",
+      "explanation": "Abnormal promyelocytes with multiple Auer rods and DIC indicate acute promyelocytic leukaemia (AML-M3), with the PML-RARA fusion from t(15;17). All-trans retinoic acid induces differentiation (Robbins and Cotran Pathologic Basis of Disease).",
+      "explanationImage": "q_path_auer_rods_labelled.jpg",
+      "_imageNote": "Peripheral smear or marrow showing abnormal promyelocytes with bundles of Auer rods (faggot cells)"
+    },
+    {
+      "q": "A 55-year-old man has pancytopenia, massive splenomegaly and a dry tap on marrow aspiration. Cells have hair-like cytoplasmic projections. Which stain is characteristically positive?",
+      "options": [
+        "Periodic acid-Schiff in block pattern",
+        "Sudan black B",
+        "Myeloperoxidase",
+        "Tartrate-resistant acid phosphatase"
+      ],
+      "answer": "D",
+      "subject": "Pathology",
+      "explanation": "These findings indicate hairy cell leukaemia, a B-cell neoplasm with BRAF V600E mutation. The cells are TRAP positive and express CD11c, CD25 and CD103; cladribine is first-line therapy (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the most common type of renal calculus?",
+      "options": [
+        "Cystine",
+        "Calcium oxalate",
+        "Uric acid",
+        "Struvite"
+      ],
+      "answer": "B",
+      "subject": "Pathology",
+      "explanation": "Calcium oxalate (with or without calcium phosphate) accounts for about 70-80% of renal stones. Struvite stones are associated with urease-producing organisms such as Proteus (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "The 'nutmeg' appearance of the liver is a feature of:",
+      "options": [
+        "Chronic passive venous congestion",
+        "Fatty change of the liver",
+        "Acute viral hepatitis",
+        "Biliary cirrhosis"
+      ],
+      "answer": "A",
+      "subject": "Pathology",
+      "explanation": "Right-sided heart failure causes centrilobular congestion and hypoxic necrosis alternating with pale periportal areas, giving a nutmeg pattern (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "Apple-green birefringence under polarised light after Congo red staining is characteristic of:",
+      "options": [
+        "Hyalin",
+        "Amyloid",
+        "Glycogen",
+        "Fibrinoid"
+      ],
+      "answer": "B",
+      "subject": "Pathology",
+      "explanation": "Amyloid fibrils in a beta-pleated sheet configuration bind Congo red and show apple-green birefringence under polarised light (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 45-year-old man has massive splenomegaly, WBC count of 200,000/uL with left shift, basophilia and a low leukocyte alkaline phosphatase score. Which genetic abnormality is expected?",
+      "options": [
+        "BCR-ABL fusion from t(9;22)",
+        "PML-RARA fusion from t(15;17)",
+        "JAK2 V617F mutation",
+        "IGH-MYC fusion from t(8;14)"
+      ],
+      "answer": "A",
+      "subject": "Pathology",
+      "explanation": "This is chronic myeloid leukaemia, defined by the Philadelphia chromosome and the BCR-ABL1 tyrosine kinase fusion, treated with imatinib or other TKIs (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which gene is mutated in Wilms tumour associated with WAGR syndrome?",
+      "options": [
+        "NF2 on chromosome 22q12",
+        "RB1 on chromosome 13q14",
+        "WT1 on chromosome 11p13",
+        "TP53 on chromosome 17p13"
+      ],
+      "answer": "C",
+      "subject": "Pathology",
+      "explanation": "WAGR syndrome (Wilms tumour, aniridia, genitourinary anomalies, retardation) results from deletion of 11p13, which includes WT1 and PAX6 (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which immunohistochemical marker is characteristically positive in Ewing sarcoma?",
+      "options": [
+        "Desmin",
+        "CD99",
+        "Cytokeratin",
+        "S-100"
+      ],
+      "answer": "B",
+      "subject": "Pathology",
+      "explanation": "Ewing sarcoma is a small round blue cell tumour with t(11;22) EWSR1-FLI1 fusion and strong membranous CD99 expression. Desmin suggests rhabdomyosarcoma (Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the antidote for paracetamol poisoning?",
+      "options": [
+        "Flumazenil",
+        "Fomepizole",
+        "Naloxone",
+        "N-acetylcysteine"
+      ],
+      "answer": "D",
+      "subject": "Pharmacology",
+      "explanation": "N-acetylcysteine replenishes glutathione and binds the toxic metabolite NAPQI. It is most effective within 8-10 hours of ingestion and is guided by the Rumack-Matthew nomogram (KD Tripathi's Essentials of Medical Pharmacology).",
+      "explanationImage": null
+    },
+    {
+      "q": "The antidote for unfractionated heparin overdose is:",
+      "options": [
+        "Tranexamic acid",
+        "Idarucizumab",
+        "Protamine sulphate",
+        "Vitamin K"
+      ],
+      "answer": "C",
+      "subject": "Pharmacology",
+      "explanation": "Protamine, a positively charged protein, neutralises heparin by ionic binding. Vitamin K reverses warfarin, and idarucizumab reverses dabigatran (KD Tripathi).",
+      "explanationImage": null
+    },
+    {
+      "q": "Gingival hyperplasia is a characteristic adverse effect of:",
+      "options": [
+        "Carbamazepine",
+        "Phenytoin",
+        "Levetiracetam",
+        "Lamotrigine"
+      ],
+      "answer": "B",
+      "subject": "Pharmacology",
+      "explanation": "Phenytoin causes gingival overgrowth in about 20-50% of long-term users, along with hirsutism, coarse facies and folate-deficient megaloblastic anaemia. Nifedipine and cyclosporine also cause gingival hyperplasia (KD Tripathi).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the drug of choice and preferred route for anaphylaxis?",
+      "options": [
+        "Chlorpheniramine intravenously",
+        "Adrenaline intramuscularly",
+        "Salbutamol nebulisation",
+        "Hydrocortisone intravenously"
+      ],
+      "answer": "B",
+      "subject": "Pharmacology",
+      "explanation": "Intramuscular adrenaline into the anterolateral thigh is first-line because it reverses bronchospasm, vasodilatation and mucosal oedema. Antihistamines and steroids are adjuncts only (WAO and Resuscitation Council anaphylaxis guidelines; KD Tripathi).",
+      "explanationImage": null
+    },
+    {
+      "q": "Flushing of the face, neck and upper trunk during rapid intravenous infusion is typical of which antibiotic?",
+      "options": [
+        "Teicoplanin",
+        "Daptomycin",
+        "Linezolid",
+        "Vancomycin"
+      ],
+      "answer": "D",
+      "subject": "Pharmacology",
+      "explanation": "Red man (vancomycin infusion) syndrome is a histamine-mediated, non-IgE reaction prevented by slowing the infusion to 1 hour or more and giving antihistamines (KD Tripathi).",
+      "explanationImage": null
+    },
+    {
+      "q": "Dry cough with ACE inhibitors is caused by accumulation of:",
+      "options": [
+        "Aldosterone",
+        "Renin",
+        "Angiotensin II",
+        "Bradykinin"
+      ],
+      "answer": "D",
+      "subject": "Pharmacology",
+      "explanation": "ACE (kininase II) degrades bradykinin, so inhibition raises bradykinin and substance P levels in the airway. ARBs do not cause this cough (KD Tripathi).",
+      "explanationImage": null
+    },
+    {
+      "q": "The principal glucose-lowering mechanism of metformin is:",
+      "options": [
+        "Decreased hepatic gluconeogenesis",
+        "Increased urinary glucose excretion",
+        "Delayed intestinal glucose absorption",
+        "Stimulation of pancreatic insulin release"
+      ],
+      "answer": "A",
+      "subject": "Pharmacology",
+      "explanation": "Metformin activates AMPK and inhibits mitochondrial complex I, mainly suppressing hepatic glucose output and improving insulin sensitivity without causing hypoglycaemia (KD Tripathi; ADA Standards of Care).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which drug should be given first in organophosphate poisoning with bradycardia and bronchorrhoea?",
+      "options": [
+        "Atropine",
+        "Physostigmine",
+        "Pralidoxime",
+        "Neostigmine"
+      ],
+      "answer": "A",
+      "subject": "Pharmacology",
+      "explanation": "Atropine blocks muscarinic effects and is titrated until secretions dry. Pralidoxime reactivates cholinesterase before enzyme ageing, but atropine is the life-saving first step (KD Tripathi; Reddy's Forensic Medicine and Toxicology).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which organism shows tumbling motility at 25 degrees C and is a cause of meningitis in neonates and the immunocompromised?",
+      "options": [
+        "Listeria monocytogenes",
+        "Clostridium perfringens",
+        "Bacillus cereus",
+        "Corynebacterium diphtheriae"
+      ],
+      "answer": "A",
+      "subject": "Microbiology",
+      "explanation": "Listeria is a motile, Gram-positive, beta-haemolytic bacillus that shows tumbling motility at room temperature and umbrella-shaped growth in semisolid agar. It grows at 4 degrees C (cold enrichment) (Ananthanarayan and Paniker's Textbook of Microbiology).",
+      "explanationImage": null
+    },
+    {
+      "q": "Albert stain demonstrates which feature of Corynebacterium diphtheriae?",
+      "options": [
+        "Capsule",
+        "Acid-fast cell wall",
+        "Endospores",
+        "Metachromatic granules"
+      ],
+      "answer": "D",
+      "subject": "Microbiology",
+      "explanation": "Volutin (Babes-Ernst) granules stain bluish-black with Albert's or Neisser's stain, while the bacillus stains green. Loeffler's serum slope enhances their formation (Ananthanarayan).",
+      "explanationImage": null
+    },
+    {
+      "q": "Negri bodies are seen in neurons in:",
+      "options": [
+        "Subacute sclerosing panencephalitis",
+        "Herpes simplex encephalitis",
+        "Rabies",
+        "Japanese encephalitis"
+      ],
+      "answer": "C",
+      "subject": "Microbiology",
+      "explanation": "Negri bodies are eosinophilic cytoplasmic inclusions in neurons, classically in Purkinje cells of the cerebellum and Ammon's horn pyramidal cells, in rabies (Ananthanarayan).",
+      "explanationImage": null
+    },
+    {
+      "q": "The vector of visceral leishmaniasis (kala-azar) in India is:",
+      "options": [
+        "Phlebotomus argentipes",
+        "Anopheles stephensi",
+        "Aedes aegypti",
+        "Culex quinquefasciatus"
+      ],
+      "answer": "A",
+      "subject": "Microbiology",
+      "explanation": "Phlebotomus argentipes (sandfly) transmits Leishmania donovani in the Indian subcontinent. Liposomal amphotericin B is the drug of choice under India's elimination programme (Park's Textbook of Preventive and Social Medicine).",
+      "explanationImage": null
+    },
+    {
+      "q": "A young adult has a dry cough, mild constitutional symptoms and chest X-ray changes out of proportion to clinical signs. Cold agglutinins are positive. Which organism is most likely?",
+      "options": [
+        "Streptococcus pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Klebsiella pneumoniae",
+        "Legionella pneumophila"
+      ],
+      "answer": "B",
+      "subject": "Microbiology",
+      "explanation": "Mycoplasma has no cell wall (so beta-lactams fail) and induces anti-I cold agglutinins. Macrolides or doxycycline are the treatment (Ananthanarayan).",
+      "explanationImage": null
+    },
+    {
+      "q": "In the window period of acute hepatitis B, which is the only serological marker detectable?",
+      "options": [
+        "Anti-HBs",
+        "HBeAg",
+        "IgM anti-HBc",
+        "HBsAg"
+      ],
+      "answer": "C",
+      "subject": "Microbiology",
+      "explanation": "After HBsAg clears and before anti-HBs appears, IgM anti-HBc is the sole marker of recent infection (Ananthanarayan; Harrison's Principles of Internal Medicine).",
+      "explanationImage": null
+    },
+    {
+      "q": "A Gram-positive spore-forming bacillus forms 'medusa head' colonies on agar and shows a 'string of pearls' reaction with penicillin. What is the organism?",
+      "options": [
+        "Clostridium tetani",
+        "Clostridium botulinum",
+        "Bacillus cereus",
+        "Bacillus anthracis"
+      ],
+      "answer": "D",
+      "subject": "Microbiology",
+      "explanation": "B. anthracis is non-motile and capsulated, with the polypeptide capsule of D-glutamic acid. It causes cutaneous (malignant pustule), inhalational and gastrointestinal anthrax (Ananthanarayan).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 26-year-old man returning from a forest area in Odisha has fever with chills for 3 days. His blood smear is shown. What is the most likely diagnosis?",
+      "image": "q_micro_pf_smear.jpg",
+      "options": [
+        "Babesiosis",
+        "Trypanosomiasis",
+        "Plasmodium falciparum malaria",
+        "Plasmodium vivax malaria"
+      ],
+      "answer": "C",
+      "subject": "Microbiology",
+      "explanation": "Banana- or crescent-shaped gametocytes with multiple ring forms in one RBC are characteristic of P. falciparum, the most dangerous species and the commonest cause of severe malaria in forested areas of India (Park's; WHO Malaria Guidelines).",
+      "explanationImage": "q_micro_pf_smear_labelled.jpg",
+      "_imageNote": "Giemsa-stained thin blood film showing multiple ring trophozoites and banana-shaped gametocytes of Plasmodium falciparum"
+    },
+    {
+      "q": "Which is the most sensitive indicator of the health status and socioeconomic development of a community?",
+      "options": [
+        "Life expectancy at birth",
+        "Crude birth rate",
+        "Maternal mortality ratio",
+        "Infant mortality rate"
+      ],
+      "answer": "D",
+      "subject": "Community Medicine",
+      "explanation": "The infant mortality rate reflects maternal health, nutrition, sanitation, immunisation and healthcare access, and is regarded as the most sensitive single index of community health and development (Park's Textbook of Preventive and Social Medicine).",
+      "explanationImage": null
+    },
+    {
+      "q": "An epidemic curve rises sharply, peaks once, and falls within a single incubation period. What type of epidemic does this suggest?",
+      "options": [
+        "Endemic pattern",
+        "Point-source epidemic",
+        "Propagated epidemic",
+        "Continuous common-source epidemic"
+      ],
+      "answer": "B",
+      "subject": "Community Medicine",
+      "explanation": "Exposure to a common source at one time produces a single peak, with the range of onset times roughly equal to the range of incubation periods. Propagated epidemics show successive waves separated by one serial interval (Park).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which study design is most suitable for investigating the aetiology of a rare disease?",
+      "options": [
+        "Cross-sectional study",
+        "Randomised controlled trial",
+        "Cohort study",
+        "Case-control study"
+      ],
+      "answer": "D",
+      "subject": "Community Medicine",
+      "explanation": "A case-control study starts with the outcome and compares past exposures, so it is efficient for rare diseases with long latency and yields the odds ratio. Cohort studies suit rare exposures (Park).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which of the following vaccines is freeze-sensitive and must never be frozen?",
+      "options": [
+        "Oral polio vaccine",
+        "Measles-rubella vaccine (lyophilised)",
+        "Hepatitis B vaccine",
+        "BCG vaccine"
+      ],
+      "answer": "C",
+      "subject": "Community Medicine",
+      "explanation": "Adsorbed vaccines (hepatitis B, DPT, pentavalent, Td, TT) lose potency when frozen because the aluminium adjuvant aggregates. OPV is stored in the freezer, and lyophilised vaccines tolerate freezing (Park; India UIP Cold Chain Handbook).",
+      "explanationImage": null
+    },
+    {
+      "q": "Horrocks apparatus is used to determine which of the following?",
+      "options": [
+        "Bacterial count of water",
+        "Residual free chlorine",
+        "Total hardness of water",
+        "Chlorine demand of water"
+      ],
+      "answer": "D",
+      "subject": "Community Medicine",
+      "explanation": "Horrocks apparatus is a set of cups with bleaching powder doses used to find the amount of chlorine needed to leave 0.5 mg/L free chlorine after 1 hour of contact, i.e. chlorine demand plus free residual (Park).",
+      "explanationImage": null
+    },
+    {
+      "q": "Under India's prophylaxis programme, what dose of vitamin A is given at 9 months of age with the measles-rubella vaccine?",
+      "options": [
+        "50,000 IU orally",
+        "2 lakh IU intramuscularly",
+        "1 lakh IU orally",
+        "2 lakh IU orally"
+      ],
+      "answer": "C",
+      "subject": "Community Medicine",
+      "explanation": "The first dose of 1 lakh IU is given at 9 months, followed by 2 lakh IU every 6 months until 5 years of age (Park; MoHFW guidelines).",
+      "explanationImage": null
+    },
+    {
+      "q": "The probability of rejecting a null hypothesis that is actually true is termed:",
+      "options": [
+        "Type I error (alpha)",
+        "Type II error (beta)",
+        "Power of the study",
+        "Confidence level"
+      ],
+      "answer": "A",
+      "subject": "Community Medicine",
+      "explanation": "Alpha is the chance of a false-positive conclusion, conventionally set at 0.05. Beta is the chance of a false-negative result, and power equals 1 minus beta (Park; Biostatistics texts).",
+      "explanationImage": null
+    },
+    {
+      "q": "According to WHO criteria, a mid-upper arm circumference below which value indicates severe acute malnutrition in a child aged 6-59 months?",
+      "options": [
+        "Below 135 mm",
+        "Below 100 mm",
+        "Below 125 mm",
+        "Below 115 mm"
+      ],
+      "answer": "D",
+      "subject": "Community Medicine",
+      "explanation": "SAM is defined as weight-for-height below -3 SD, MUAC below 115 mm or bilateral pitting oedema. MUAC of 115-125 mm indicates moderate acute malnutrition (WHO; Park).",
+      "explanationImage": null
+    },
+    {
+      "q": "According to Nysten's rule, rigor mortis first appears in and then proceeds to:",
+      "options": [
+        "The lower limbs, then ascends to the face",
+        "The face and jaw, then descends to the lower limbs",
+        "The hands and feet, then spreads proximally",
+        "The trunk, then spreads to the limbs"
+      ],
+      "answer": "B",
+      "subject": "Forensic Medicine",
+      "explanation": "Rigor mortis appears first in the eyelids and the muscles of the jaw and neck 1-2 hours after death, then spreads downward, and passes off in the same order (Reddy's Essentials of Forensic Medicine and Toxicology).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which finding best differentiates a hanging ligature mark from strangulation?",
+      "options": [
+        "Oblique, incomplete mark above the thyroid cartilage",
+        "Horizontal, complete mark below the thyroid cartilage",
+        "Petechiae confined to the lower limbs",
+        "Multiple abrasions with a fractured hyoid bone only"
+      ],
+      "answer": "A",
+      "subject": "Forensic Medicine",
+      "explanation": "In hanging, the ligature mark is oblique, non-continuous, placed high on the neck above the thyroid cartilage, and pale with a parchmented base. In strangulation it is horizontal, complete and at or below the thyroid level (Reddy).",
+      "explanationImage": null
+    },
+    {
+      "q": "Mees' lines in the nails are characteristic of poisoning with:",
+      "options": [
+        "Thallium",
+        "Mercury",
+        "Arsenic",
+        "Lead"
+      ],
+      "answer": "C",
+      "subject": "Forensic Medicine",
+      "explanation": "Arsenic produces transverse white bands (Mees' lines) on the nails, along with hyperkeratosis of palms and soles and garlic-smelling breath. Lead causes Burton's blue line on the gums (Reddy).",
+      "explanationImage": null
+    },
+    {
+      "q": "A youth presents with dilated pupils, dry flushed skin, tachycardia, delirium and urinary retention after eating seeds of a plant. Which poison is most likely?",
+      "options": [
+        "Cannabis",
+        "Organophosphate",
+        "Datura",
+        "Opium"
+      ],
+      "answer": "C",
+      "subject": "Forensic Medicine",
+      "explanation": "Datura contains atropine, hyoscyamine and hyoscine, causing the anticholinergic toxidrome ('mad as a hatter, dry as a bone, red as a beet'). Physostigmine is the specific antidote in severe cases (Reddy).",
+      "explanationImage": null
+    },
+    {
+      "q": "Bleeding gums, non-clotting blood and acute kidney injury after a snakebite are most characteristic of envenomation by:",
+      "options": [
+        "Russell's viper",
+        "Common krait",
+        "Common cobra",
+        "Sea snake"
+      ],
+      "answer": "A",
+      "subject": "Forensic Medicine",
+      "explanation": "Russell's viper venom is haemotoxic and nephrotoxic, causing consumption coagulopathy (the 20-minute whole blood clotting test is abnormal) and AKI. Cobra and krait venoms are mainly neurotoxic (Reddy; National Snakebite Management Protocol, India).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which is the first-line pharmacological treatment for generalised convulsive status epilepticus?",
+      "options": [
+        "Intravenous lorazepam",
+        "Intravenous levetiracetam",
+        "Intravenous phenytoin loading",
+        "Oral clobazam"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Benzodiazepines (IV lorazepam 0.1 mg/kg, IM midazolam, or IV diazepam) are the initial therapy and are followed by a second-line agent such as levetiracetam, valproate or fosphenytoin if seizures persist (AES Guideline 2016; Davidson's Principles and Practice of Medicine).",
+      "explanationImage": null
+    },
+    {
+      "q": "A dialysis patient has serum potassium of 7.2 mEq/L with peaked T waves and a widened QRS. What is the first step in management?",
+      "options": [
+        "Nebulised salbutamol",
+        "Intravenous calcium gluconate",
+        "Intravenous insulin with dextrose",
+        "Oral sodium polystyrene sulfonate"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Calcium stabilises the myocardial membrane within minutes and should be given first when ECG changes are present. Insulin with glucose, salbutamol and then dialysis lower serum potassium (UK Kidney Association Hyperkalaemia Guideline; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A patient with cirrhosis develops confusion, asterixis and a flapping tremor after a gastrointestinal bleed. Which drug is the mainstay of treatment?",
+      "options": [
+        "Oral branched-chain amino acids alone",
+        "Lactulose",
+        "Intravenous mannitol",
+        "Neomycin alone"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Lactulose acidifies the colon, trapping ammonia as ammonium and speeding its elimination. Rifaximin is added to prevent recurrence, and precipitants such as bleeding are corrected (AASLD/EASL Hepatic Encephalopathy Guideline; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 70-year-old man has syncope and a pulse of 36/min. His ECG is shown. What is the most appropriate definitive treatment?",
+      "image": "q_med_chb_ecg.jpg",
+      "options": [
+        "Digoxin",
+        "Synchronised cardioversion",
+        "Permanent pacemaker implantation",
+        "Long-term oral beta-blocker therapy"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Independent P waves and QRS complexes (AV dissociation) with a slow ventricular escape rhythm indicate complete heart block. Symptomatic third-degree AV block needs a permanent pacemaker, with atropine or temporary pacing as a bridge (2018 ACC/AHA/HRS Bradycardia Guideline; Davidson's).",
+      "explanationImage": "q_med_chb_ecg_labelled.jpg",
+      "_imageNote": "12-lead ECG or rhythm strip showing complete AV block: regular P waves and regular slow wide QRS complexes with no relationship"
+    },
+    {
+      "q": "A hemodynamically stable woman on postoperative day 5 develops sudden dyspnoea and tachycardia, with a high clinical probability of pulmonary embolism. What is the investigation of choice?",
+      "options": [
+        "Chest X-ray",
+        "Pulmonary function tests",
+        "CT pulmonary angiography",
+        "D-dimer alone"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "CTPA is the first-line imaging test in a stable patient with a high pre-test probability; D-dimer is useful only when probability is low or intermediate. V/Q scanning is an alternative when contrast is contraindicated (ESC 2019 PE Guideline; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "Diffuse goitre, ophthalmopathy and pretibial myxoedema in a thyrotoxic patient are mediated by antibodies against:",
+      "options": [
+        "The TSH receptor",
+        "Thyroglobulin only",
+        "Thyroid peroxidase only",
+        "The sodium-iodide symporter only"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Graves disease is caused by TSH receptor-stimulating antibodies, which also act on orbital and dermal fibroblasts expressing TSH receptors (Davidson's; ATA Hyperthyroidism Guideline).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which autoantibody is associated with primary (idiopathic) membranous nephropathy?",
+      "options": [
+        "Anti-double-stranded DNA antibody",
+        "Anti-neutrophil cytoplasmic antibody",
+        "Anti-phospholipase A2 receptor antibody",
+        "Anti-glomerular basement membrane antibody"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "About 70% of primary membranous nephropathy cases have circulating anti-PLA2R antibodies. The biopsy shows subepithelial immune deposits with spikes on silver stain (KDIGO 2021 Glomerular Diseases Guideline; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A patient with small-cell lung cancer has serum sodium of 120 mEq/L, serum osmolality of 255 mOsm/kg, urine osmolality of 450 mOsm/kg and urine sodium of 45 mEq/L, with euvolaemia. What is the initial management?",
+      "options": [
+        "Normal saline infusion",
+        "Fluid restriction",
+        "Demeclocycline as the only treatment",
+        "Hypertonic saline infusion in all cases"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "This is SIADH. Mild to moderate asymptomatic cases are treated with fluid restriction, and hypertonic saline is reserved for severe symptoms; tolvaptan or urea are alternatives (European Hyponatraemia Guideline 2014; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which antibody is the most specific for rheumatoid arthritis?",
+      "options": [
+        "Anti-cyclic citrullinated peptide antibody",
+        "Antinuclear antibody",
+        "Anti-histone antibody",
+        "Rheumatoid factor"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Anti-CCP is about 95% specific and predicts erosive disease, whereas rheumatoid factor is also found in infections, Sjogren's syndrome and healthy elderly people (ACR/EULAR 2010 criteria; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which test is the preferred initial serological investigation for coeliac disease?",
+      "options": [
+        "IgA anti-tissue transglutaminase antibody",
+        "Anti-gliadin IgG",
+        "Anti-mitochondrial antibody",
+        "Anti-smooth muscle antibody"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "IgA anti-tTG with total IgA measurement is the recommended first test, performed while the patient is on a gluten-containing diet, and confirmed by duodenal biopsy in adults (ACG 2023 Coeliac Disease Guideline; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "Before surgery for pheochromocytoma, which drug should be started first?",
+      "options": [
+        "Verapamil as monotherapy",
+        "Hydrochlorothiazide",
+        "Phenoxybenzamine (an alpha blocker)",
+        "Propranolol"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Alpha blockade must precede beta blockade, since unopposed alpha stimulation from a beta blocker can precipitate a hypertensive crisis (Endocrine Society Phaeochromocytoma Guideline 2014; Davidson's).",
+      "explanationImage": null
+    },
+    {
+      "q": "A patient with squamous cell lung cancer has corrected calcium of 14 mg/dL, polyuria and confusion. What is the first treatment step?",
+      "options": [
+        "Oral cinacalcet",
+        "Intravenous furosemide first",
+        "Intravenous isotonic saline",
+        "Oral calcium restriction only"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Volume depletion is corrected with IV normal saline first, followed by an IV bisphosphonate such as zoledronic acid. Loop diuretics are used only after rehydration if fluid overload occurs (Davidson's; Endocrine Society).",
+      "explanationImage": null
+    },
+    {
+      "q": "Enlargement of a left supraclavicular lymph node in a patient with carcinoma stomach is known as:",
+      "options": [
+        "Virchow's node (Troisier's sign)",
+        "Irish node",
+        "Delphian node",
+        "Sister Mary Joseph nodule"
+      ],
+      "answer": "A",
+      "subject": "Surgery",
+      "explanation": "Virchow's node results from spread through the thoracic duct to the left supraclavicular fossa. The Irish node is left axillary, and Sister Mary Joseph nodule is periumbilical (Bailey and Love's Short Practice of Surgery).",
+      "explanationImage": null
+    },
+    {
+      "q": "McBurney's point lies at:",
+      "options": [
+        "The midpoint of the line from the anterior superior iliac spine to the umbilicus",
+        "The junction of the lateral one-third and medial two-thirds of the line from the anterior superior iliac spine to the umbilicus",
+        "The junction of the middle and lateral thirds of the inguinal ligament",
+        "The midpoint of the inguinal ligament"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "It marks the surface anatomy of the appendix base, and maximal tenderness here is the classical sign of acute appendicitis (Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "In relation to the inferior epigastric vessels, a direct inguinal hernia emerges:",
+      "options": [
+        "Medial to them, through Hesselbach's triangle",
+        "Superior to them through the linea semilunaris",
+        "Lateral to them, through the deep inguinal ring",
+        "Behind them through the femoral canal"
+      ],
+      "answer": "A",
+      "subject": "Surgery",
+      "explanation": "Direct hernias protrude through the posterior wall medial to the inferior epigastric artery, within the triangle bounded by the inferior epigastric vessels, the rectus sheath and the inguinal ligament. Indirect hernias pass through the deep ring lateral to the vessels (Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 72-year-old institutionalised man has chronic constipation, abdominal distension and obstipation. His abdominal X-ray is shown. What is the most appropriate initial management of this non-strangulated condition?",
+      "image": "q_surg_sigmoid_volvulus_xray.jpg",
+      "options": [
+        "High-dose oral laxatives",
+        "Barium enema followed by observation",
+        "Immediate sigmoid colectomy with end colostomy",
+        "Endoscopic (sigmoidoscopic) detorsion with a rectal tube"
+      ],
+      "answer": "D",
+      "subject": "Surgery",
+      "explanation": "The coffee-bean sign indicates sigmoid volvulus. Flexible sigmoidoscopic decompression is first-line when there is no peritonitis or ischaemia, followed by elective sigmoid colectomy because recurrence is common (Bailey and Love).",
+      "explanationImage": "q_surg_sigmoid_volvulus_xray_labelled.jpg",
+      "_imageNote": "Supine abdominal X-ray showing a massively dilated sigmoid loop with the coffee-bean sign and absent rectal gas"
+    },
+    {
+      "q": "What is the most common histological type of breast cancer?",
+      "options": [
+        "Medullary carcinoma",
+        "Invasive ductal carcinoma of no special type",
+        "Mucinous carcinoma",
+        "Invasive lobular carcinoma"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Invasive carcinoma of no special type (ductal) accounts for about 70-80% of invasive breast cancers, while invasive lobular carcinoma makes up about 10% (Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which tumour marker is characteristically raised in medullary carcinoma of the thyroid?",
+      "options": [
+        "Alpha-fetoprotein",
+        "Calcitonin",
+        "Thyroglobulin",
+        "CA 19-9"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Medullary carcinoma arises from parafollicular C cells and secretes calcitonin and CEA. It may be sporadic or part of MEN 2 with RET mutations (Bailey and Love; ATA Medullary Thyroid Cancer Guideline).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 70-kg man has lost 1,600 mL of blood and has a heart rate of 125/min, a respiratory rate of 32/min, reduced blood pressure and confusion. Which ATLS class of haemorrhage is this?",
+      "options": [
+        "Class I",
+        "Class III",
+        "Class IV",
+        "Class II"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "Class III is a loss of 31-40% of blood volume (1,500-2,000 mL), with tachycardia of 120-140, hypotension and anxiety or confusion, and it usually needs blood transfusion (ATLS 10th/11th edition; Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which investigation is preferred for diagnosing acute pancreatitis in a patient with epigastric pain radiating to the back?",
+      "options": [
+        "Urinary diastase",
+        "Serum alkaline phosphatase",
+        "Serum lipase",
+        "Serum amylase"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "Lipase is more sensitive and specific and stays elevated longer than amylase. Diagnosis requires two of three: characteristic pain, enzymes above three times the upper limit, and imaging findings (ACG 2024 and Revised Atlanta Classification; Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which investigation is the gold standard for diagnosing Hirschsprung disease?",
+      "options": [
+        "Anorectal manometry",
+        "Plain abdominal X-ray",
+        "Rectal biopsy showing absent ganglion cells",
+        "Barium enema"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "Suction rectal biopsy showing aganglionosis with hypertrophic nerve trunks and raised acetylcholinesterase staining is diagnostic. Barium enema shows a transition zone but is not definitive (Bailey and Love; Nelson Textbook of Pediatrics).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which clinical test assesses saphenofemoral junction incompetence in varicose veins?",
+      "options": [
+        "Perthes test",
+        "Allen test",
+        "Trendelenburg test",
+        "Buerger test"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "The Trendelenburg test checks whether varicosities fill on standing after the leg is elevated and the saphenofemoral junction is occluded; Perthes test assesses deep vein patency (Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 30-year-old male heavy smoker has rest pain, ischaemic ulcers on the toes and superficial thrombophlebitis. What is the most important treatment?",
+      "options": [
+        "Complete smoking cessation",
+        "Lumbar sympathectomy for all patients",
+        "Long-term oral anticoagulation",
+        "Femoropopliteal bypass in all cases"
+      ],
+      "answer": "A",
+      "subject": "Surgery",
+      "explanation": "The condition is Buerger's disease (thromboangiitis obliterans), a segmental inflammatory vasculopathy strongly tied to tobacco use. Complete cessation is the only treatment that alters the course and prevents amputation (Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the most common cause of spontaneous first-trimester abortion?",
+      "options": [
+        "Luteal phase defect",
+        "Cervical incompetence",
+        "Chromosomal abnormalities of the embryo",
+        "Uterine septum"
+      ],
+      "answer": "C",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "About 50% of early pregnancy losses have a chromosomal abnormality, most often autosomal trisomy, followed by monosomy X and triploidy (DC Dutta's Textbook of Obstetrics; Williams Obstetrics).",
+      "explanationImage": null
+    },
+    {
+      "q": "As part of active management of the third stage of labour, which uterotonic is recommended by the WHO and when is it given?",
+      "options": [
+        "Oxytocin 10 IU intramuscularly within 1 minute of delivery of the baby",
+        "Ergometrine 0.2 mg intramuscularly after placental delivery",
+        "Misoprostol 800 microgram sublingually as the preferred agent",
+        "Carboprost 250 microgram intramuscularly routinely"
+      ],
+      "answer": "A",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "Oxytocin is the uterotonic of choice for prevention of postpartum haemorrhage, with controlled cord traction and uterine massage as per assessment (WHO 2018 PPH Recommendations; Dutta).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the most common site of ectopic pregnancy?",
+      "options": [
+        "Ovary",
+        "Ampulla of the fallopian tube",
+        "Interstitial part of the tube",
+        "Isthmus of the fallopian tube"
+      ],
+      "answer": "B",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "About 70% of tubal pregnancies implant in the ampulla, followed by the isthmus and fimbria. The interstitial and cornual sites are rarer but cause more dangerous haemorrhage (Dutta; Williams Obstetrics).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which feature is the most important prerequisite for medical management of ectopic pregnancy with methotrexate?",
+      "options": [
+        "Presence of foetal cardiac activity",
+        "Patient living far from hospital",
+        "Gestational sac larger than 5 cm",
+        "Haemodynamic stability with an unruptured ectopic"
+      ],
+      "answer": "D",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "Methotrexate suits stable, unruptured ectopics with low beta-hCG (generally below 5,000 mIU/mL) and no foetal cardiac activity, with reliable follow-up (ACOG Practice Bulletin 193; Dutta).",
+      "explanationImage": null
+    },
+    {
+      "q": "Under the DIPSI single-step approach used in India, gestational diabetes is diagnosed by which test?",
+      "options": [
+        "100 g glucose load with fasting value above 95 mg/dL",
+        "75 g oral glucose load irrespective of fasting, with 2-hour plasma glucose of 140 mg/dL or more",
+        "Random blood sugar above 200 mg/dL",
+        "50 g glucose challenge test with 1-hour value of 100 mg/dL"
+      ],
+      "answer": "B",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "DIPSI uses a non-fasting 75 g OGTT with a 2-hour value of 140 mg/dL or more as diagnostic. It is endorsed in Indian national guidelines for simplicity (MoHFW and DIPSI Guidelines; Dutta).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which drug is first-line for ovulation induction in an infertile woman with PCOS?",
+      "options": [
+        "Letrozole",
+        "Bromocriptine",
+        "Clomiphene citrate with metformin only",
+        "Gonadotropin-releasing hormone agonist"
+      ],
+      "answer": "A",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "Letrozole gives higher live-birth rates than clomiphene in PCOS and is first-line in current guidelines (International PCOS Guideline 2023; Dutta).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which human papillomavirus types are responsible for most cervical cancers?",
+      "options": [
+        "HPV 16 and 18",
+        "HPV 31 and 33 only",
+        "HPV 6 and 11",
+        "HPV 1 and 2"
+      ],
+      "answer": "A",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "HPV 16 and 18 cause about 70% of cervical cancers, while HPV 6 and 11 cause anogenital warts. Vaccination and HPV-DNA screening are core prevention strategies (WHO Cervical Cancer Elimination Strategy; Dutta).",
+      "explanationImage": null
+    },
+    {
+      "q": "A woman at 34 weeks of gestation has sudden painless, bright red vaginal bleeding. What should be done before any per vaginal examination?",
+      "options": [
+        "Transabdominal ultrasound to localise the placenta",
+        "Digital examination to assess cervical dilatation",
+        "Amniotomy",
+        "Cervical cerclage"
+      ],
+      "answer": "A",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "Painless bleeding in the third trimester suggests placenta previa, and digital examination can provoke torrential haemorrhage. Ultrasound localises the placenta first (Dutta; RCOG Green-top Guideline 27).",
+      "explanationImage": null
+    },
+    {
+      "q": "A cardiotocograph during labour shows decelerations beginning after the peak of each contraction and returning to baseline after it ends. What does this pattern indicate?",
+      "image": "q_obg_ctg_late_decels.jpg",
+      "options": [
+        "Maternal fever",
+        "Head compression",
+        "Uteroplacental insufficiency",
+        "Umbilical cord compression"
+      ],
+      "answer": "C",
+      "subject": "Obstetrics and Gynecology",
+      "explanation": "Late decelerations reflect foetal hypoxaemia from reduced uteroplacental perfusion. Management includes left lateral position, oxygen, stopping oxytocin and considering expedited delivery (FIGO Intrapartum Fetal Monitoring Guidelines; Dutta).",
+      "explanationImage": "q_obg_ctg_late_decels_labelled.jpg",
+      "_imageNote": "Cardiotocograph trace showing repetitive late decelerations with the nadir after the peak of contractions"
+    },
+    {
+      "q": "Which factor primarily determines the severity of cyanosis in tetralogy of Fallot?",
+      "options": [
+        "Degree of right ventricular outflow tract obstruction",
+        "Position of the aorta",
+        "Degree of right ventricular hypertrophy",
+        "Size of the ventricular septal defect"
+      ],
+      "answer": "A",
+      "subject": "Pediatrics",
+      "explanation": "The VSD in TOF is non-restrictive, so the severity of right ventricular outflow obstruction decides how much blood shunts right-to-left and how severe the cyanosis is (Nelson Textbook of Pediatrics; OP Ghai's Essential Pediatrics).",
+      "explanationImage": null
+    },
+    {
+      "q": "An 8-month-old infant has cyanotic spells and a systolic ejection murmur at the left upper sternal border. The chest radiograph is shown. What is the most likely diagnosis?",
+      "image": "q_peds_tof_cxr.jpg",
+      "options": [
+        "Total anomalous pulmonary venous return",
+        "Ebstein anomaly",
+        "Transposition of the great arteries",
+        "Tetralogy of Fallot"
+      ],
+      "answer": "D",
+      "subject": "Pediatrics",
+      "explanation": "A boot-shaped heart (coeur en sabot) with oligaemic lung fields and a concave pulmonary bay is classical for TOF. The infant squats or has hypercyanotic spells relieved by knee-chest position (Nelson; Ghai).",
+      "explanationImage": "q_peds_tof_cxr_labelled.jpg",
+      "_imageNote": "Frontal chest radiograph showing a boot-shaped cardiac silhouette with upturned apex, concave main pulmonary segment and oligaemic lungs"
+    },
+    {
+      "q": "At what age does the social smile normally appear in an infant?",
+      "options": [
+        "3 months",
+        "6 months",
+        "4 months",
+        "6 to 8 weeks"
+      ],
+      "answer": "D",
+      "subject": "Pediatrics",
+      "explanation": "The social (responsive) smile appears at about 6-8 weeks (2 months), head control at 3 months and sitting with support at about 6 months (Ghai; Nelson).",
+      "explanationImage": null
+    },
+    {
+      "q": "Jaundice appearing within the first 24 hours of life in a term neonate should be considered:",
+      "options": [
+        "Physiological jaundice",
+        "Breast milk jaundice",
+        "Pathological until proven otherwise",
+        "Normal if the baby feeds well"
+      ],
+      "answer": "C",
+      "subject": "Pediatrics",
+      "explanation": "Jaundice in the first 24 hours suggests haemolysis (Rh or ABO incompatibility, G6PD deficiency) or sepsis. Physiological jaundice appears after 24 hours and peaks by day 3-5 (AAP 2022 Hyperbilirubinemia Guideline; Ghai).",
+      "explanationImage": null
+    },
+    {
+      "q": "To reduce coronary artery aneurysm risk in Kawasaki disease, intravenous immunoglobulin should ideally be given within:",
+      "options": [
+        "6 weeks of fever onset",
+        "24 hours of fever onset",
+        "21 days of fever onset",
+        "10 days of fever onset"
+      ],
+      "answer": "D",
+      "subject": "Pediatrics",
+      "explanation": "IVIG 2 g/kg as a single infusion, with aspirin, lowers the incidence of coronary aneurysms from about 25% to under 5% when given in the first 10 days (AHA 2017 Kawasaki Disease Statement; Nelson).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which biochemical finding is characteristic of nutritional rickets?",
+      "options": [
+        "Normal alkaline phosphatase and raised PTH only",
+        "Low alkaline phosphatase with raised phosphate",
+        "Raised alkaline phosphatase with low or normal calcium and low phosphate",
+        "Raised calcium with low alkaline phosphatase"
+      ],
+      "answer": "C",
+      "subject": "Pediatrics",
+      "explanation": "Vitamin D deficiency raises PTH, causing phosphaturia, low phosphate and increased osteoblastic alkaline phosphatase. Calcium may be normal or low (Global Consensus on Rickets 2016; Ghai).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the sodium concentration of the WHO low-osmolarity oral rehydration solution?",
+      "options": [
+        "60 mmol/L",
+        "75 mmol/L",
+        "90 mmol/L",
+        "130 mmol/L"
+      ],
+      "answer": "B",
+      "subject": "Pediatrics",
+      "explanation": "Low-osmolarity ORS has a total osmolarity of 245 mOsm/L, with sodium 75, glucose 75, chloride 65, potassium 20 and citrate 10 mmol/L, and it reduces stool output and vomiting (WHO; Ghai).",
+      "explanationImage": null
+    },
+    {
+      "q": "In post-streptococcal glomerulonephritis, serum C3 levels characteristically:",
+      "options": [
+        "Stay normal throughout",
+        "Rise above normal during the acute phase",
+        "Fall and normalise within 8 weeks",
+        "Remain low permanently"
+      ],
+      "answer": "C",
+      "subject": "Pediatrics",
+      "explanation": "PSGN is a hypocomplementaemic disease because of alternative pathway activation, and C3 returns to normal within about 6-8 weeks. Persistently low C3 suggests C3 glomerulopathy or lupus nephritis (Nelson; Ghai).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which nerve is most commonly injured in an extension-type supracondylar fracture of the humerus in children?",
+      "options": [
+        "Radial nerve",
+        "Ulnar nerve",
+        "Axillary nerve",
+        "Anterior interosseous nerve"
+      ],
+      "answer": "D",
+      "subject": "Orthopedics",
+      "explanation": "The anterior interosseous branch of the median nerve is the most common nerve injury, presenting with inability to flex the interphalangeal joint of the thumb and distal phalanx of the index finger (OK sign lost). The brachial artery and compartment syndrome also need to be monitored (Maheshwari's Essential Orthopaedics; Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "Dinner-fork deformity of the wrist is seen in:",
+      "options": [
+        "Barton fracture",
+        "Colles fracture",
+        "Scaphoid fracture",
+        "Smith fracture"
+      ],
+      "answer": "B",
+      "subject": "Orthopedics",
+      "explanation": "Colles fracture is a transverse fracture of the distal radius within 2.5 cm of the joint with dorsal displacement and angulation of the distal fragment. Smith fracture is the reverse, with volar displacement (Maheshwari).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the most common site of osteosarcoma?",
+      "options": [
+        "Diaphysis of the tibia",
+        "Vertebral body",
+        "Epiphysis of the humerus",
+        "Metaphysis of the distal femur"
+      ],
+      "answer": "D",
+      "subject": "Orthopedics",
+      "explanation": "Osteosarcoma most often arises in the metaphysis of long bones around the knee in adolescents, with Codman's triangle and sunburst periosteal reaction on X-ray (Maheshwari; Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the most common cause of blindness in India?",
+      "options": [
+        "Diabetic retinopathy",
+        "Cataract",
+        "Refractive error",
+        "Glaucoma"
+      ],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Cataract accounts for the majority of blindness in India according to national blindness surveys under the National Programme for Control of Blindness (Park; AK Khurana's Comprehensive Ophthalmology).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the definitive treatment of primary angle-closure after the acute attack is controlled medically?",
+      "options": [
+        "Laser peripheral iridotomy",
+        "Long-term topical pilocarpine only",
+        "Trabeculectomy as first choice",
+        "Cyclocryotherapy"
+      ],
+      "answer": "A",
+      "subject": "Ophthalmology",
+      "explanation": "Laser peripheral iridotomy creates an alternative aqueous pathway and relieves pupillary block; prophylactic iridotomy is also done in the fellow eye (AAO Primary Angle Closure PPP; Khurana).",
+      "explanationImage": null
+    },
+    {
+      "q": "Leukocoria in a 2-year-old child is a presenting sign of retinoblastoma. Which gene is involved?",
+      "options": [
+        "WT1 on chromosome 11p13",
+        "RB1 on chromosome 13q14",
+        "NF1 on chromosome 17q11",
+        "TP53 on chromosome 17p13"
+      ],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Retinoblastoma follows Knudson's two-hit hypothesis, with biallelic inactivation of RB1. Germline mutations predispose to bilateral disease and second cancers such as osteosarcoma (Khurana; Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "Long-term systemic corticosteroid use is classically associated with which type of cataract?",
+      "options": [
+        "Posterior subcapsular cataract",
+        "Nuclear sclerosis",
+        "Cortical spokes",
+        "Sunflower cataract"
+      ],
+      "answer": "A",
+      "subject": "Ophthalmology",
+      "explanation": "Steroids produce posterior subcapsular opacities, as do ionising radiation and diabetes. Sunflower cataract is seen in Wilson's disease and chalcosis (Khurana).",
+      "explanationImage": null
+    },
+    {
+      "q": "A dendritic ulcer of the cornea that stains with fluorescein is most likely caused by:",
+      "options": [
+        "Varicella zoster virus alone",
+        "Herpes simplex virus",
+        "Pseudomonas aeruginosa",
+        "Acanthamoeba"
+      ],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Herpes simplex keratitis produces branching dendritic ulcers with terminal bulbs, treated with topical antivirals (acyclovir or ganciclovir). Topical steroids alone are contraindicated (Khurana; AAO guidelines).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the most common site of anterior epistaxis?",
+      "options": [
+        "Posterior ethmoidal artery",
+        "Inferior turbinate head",
+        "Little's area (Kiesselbach's plexus)",
+        "Woodruff's plexus"
+      ],
+      "answer": "C",
+      "subject": "ENT",
+      "explanation": "Little's area, on the anteroinferior nasal septum, is where branches of the anterior ethmoidal, sphenopalatine, greater palatine and superior labial arteries anastomose (PL Dhingra's Diseases of Ear, Nose and Throat).",
+      "explanationImage": null
+    },
+    {
+      "q": "A 14-year-old boy has recurrent profuse unilateral epistaxis and nasal obstruction, with a vascular mass in the nasopharynx. Which procedure is contraindicated?",
+      "options": [
+        "Biopsy of the mass",
+        "Contrast-enhanced CT",
+        "Angiography",
+        "Preoperative embolisation"
+      ],
+      "answer": "A",
+      "subject": "ENT",
+      "explanation": "This is juvenile nasopharyngeal angiofibroma, which occurs exclusively in adolescent males. Biopsy risks torrential bleeding, so diagnosis is by imaging and treatment is endoscopic excision after embolisation (Dhingra).",
+      "explanationImage": null
+    },
+    {
+      "q": "A tracheostomy is ideally performed at the level of which tracheal rings?",
+      "options": [
+        "Second to fourth rings",
+        "Fourth to sixth rings",
+        "First to second rings",
+        "Fifth to sixth rings"
+      ],
+      "answer": "A",
+      "subject": "ENT",
+      "explanation": "The second to fourth rings are used, avoiding the first ring (risk of subglottic stenosis) and lower rings near the innominate artery (Dhingra; Bailey and Love).",
+      "explanationImage": null
+    },
+    {
+      "q": "A patient has brief episodes of vertigo on turning in bed, and the Dix-Hallpike test is positive. What is the best treatment?",
+      "options": [
+        "Long-term vestibular suppressants",
+        "Epley (canalith repositioning) manoeuvre",
+        "Intratympanic gentamicin as first-line",
+        "Labyrinthectomy"
+      ],
+      "answer": "B",
+      "subject": "ENT",
+      "explanation": "This is benign paroxysmal positional vertigo, most often from posterior semicircular canal canalithiasis. Particle-repositioning manoeuvres cure most patients (AAO-HNS BPPV Guideline; Dhingra).",
+      "explanationImage": null
+    },
+    {
+      "q": "Pinpoint bleeding on gentle removal of scales is called which sign, seen in psoriasis?",
+      "options": [
+        "Koebner phenomenon",
+        "Darier sign",
+        "Auspitz sign",
+        "Nikolsky sign"
+      ],
+      "answer": "C",
+      "subject": "Dermatology",
+      "explanation": "Auspitz sign results from thinning of the suprapapillary epidermis with dilated dermal capillaries. Koebner phenomenon (isomorphic response) is also seen in psoriasis but is a different sign (IADVL Textbook of Dermatology).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the duration of the standard multidrug therapy for multibacillary leprosy under the Indian programme?",
+      "options": [
+        "3 months of rifampicin only",
+        "6 months of rifampicin and dapsone",
+        "24 months of dapsone alone",
+        "12 months of rifampicin, dapsone and clofazimine"
+      ],
+      "answer": "D",
+      "subject": "Dermatology",
+      "explanation": "Multibacillary leprosy is treated with a 12-month regimen of rifampicin, dapsone and clofazimine, and paucibacillary leprosy with 6 months of rifampicin and dapsone under NLEP (Park; National Leprosy Eradication Programme).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which antigen is the target of autoantibodies in bullous pemphigoid?",
+      "options": [
+        "Desmoglein 3",
+        "Desmoglein 1 only",
+        "BP180 (collagen XVII) in the hemidesmosome",
+        "Tissue transglutaminase"
+      ],
+      "answer": "C",
+      "subject": "Dermatology",
+      "explanation": "Bullous pemphigoid produces tense subepidermal blisters with linear IgG and C3 along the basement membrane. Pemphigus vulgaris targets desmoglein 3, giving suprabasal acantholysis (IADVL Textbook; Robbins).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the usual therapeutic serum level of lithium for maintenance treatment of bipolar disorder?",
+      "options": [
+        "1.5 to 2.5 mEq/L",
+        "0.1 to 0.3 mEq/L",
+        "2.0 to 3.0 mEq/L",
+        "0.6 to 1.2 mEq/L"
+      ],
+      "answer": "D",
+      "subject": "Psychiatry",
+      "explanation": "Maintenance levels are 0.6-0.8 mEq/L in most patients, and acute mania may need up to 1.2 mEq/L. Levels above 1.5 mEq/L cause toxicity, and monitoring of renal and thyroid function is needed (Kaplan and Sadock's Synopsis of Psychiatry; NICE bipolar guideline).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the first-line treatment for obsessive-compulsive disorder?",
+      "options": [
+        "Electroconvulsive therapy as first-line",
+        "Typical antipsychotics alone",
+        "Benzodiazepines",
+        "SSRI with exposure and response prevention therapy"
+      ],
+      "answer": "D",
+      "subject": "Psychiatry",
+      "explanation": "SSRIs (often at higher doses) and CBT with exposure and response prevention are first-line. Clomipramine is a second-line alternative (APA OCD Guideline; Kaplan and Sadock).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which antipsychotic requires regular absolute neutrophil count monitoring because of the risk of agranulocytosis?",
+      "options": [
+        "Risperidone",
+        "Clozapine",
+        "Haloperidol",
+        "Aripiprazole"
+      ],
+      "answer": "B",
+      "subject": "Psychiatry",
+      "explanation": "Clozapine causes severe neutropenia in about 1%, with the highest risk in the first 18 weeks, so ANC is monitored weekly initially. It is reserved for treatment-resistant schizophrenia and reduces suicide risk (Kaplan and Sadock; Maudsley Prescribing Guidelines).",
+      "explanationImage": null
+    },
+    {
+      "q": "What is the imaging investigation of choice for suspected acute intracerebral haemorrhage?",
+      "options": [
+        "Skull X-ray",
+        "MRI with gadolinium",
+        "Cerebral angiography",
+        "Non-contrast CT head"
+      ],
+      "answer": "D",
+      "subject": "Radiology",
+      "explanation": "Non-contrast CT is rapid, widely available and highly sensitive for acute blood, which appears hyperdense (AHA/ASA 2022 Intracerebral Haemorrhage Guideline; Grainger and Allison's Diagnostic Radiology).",
+      "explanationImage": null
+    },
+    {
+      "q": "A newborn has bilious vomiting on day 1. An abdominal X-ray shows a 'double bubble' sign with no distal gas. What is the most likely diagnosis?",
+      "image": "q_rad_double_bubble.jpg",
+      "options": [
+        "Jejunal atresia",
+        "Duodenal atresia",
+        "Hypertrophic pyloric stenosis",
+        "Hirschsprung disease"
+      ],
+      "answer": "B",
+      "subject": "Radiology",
+      "explanation": "The double bubble is air in the stomach and the proximal duodenum, with a gasless distal bowel in complete duodenal atresia. It is associated with Down syndrome and annular pancreas (Nelson; Bailey and Love).",
+      "explanationImage": "q_rad_double_bubble_labelled.jpg",
+      "_imageNote": "Neonatal supine abdominal radiograph showing a dilated stomach and duodenal bulb (double bubble) with no distal bowel gas"
+    },
+    {
+      "q": "Which is the drug of choice for malignant hyperthermia?",
+      "options": [
+        "Bromocriptine",
+        "Diazepam",
+        "Dantrolene",
+        "Paracetamol"
+      ],
+      "answer": "C",
+      "subject": "Anaesthesia",
+      "explanation": "Dantrolene blocks calcium release from the sarcoplasmic reticulum through the ryanodine receptor. Triggers such as suxamethonium and volatile agents must be stopped, and cooling and supportive care are given (MHAUS and AAGBI guidelines; Miller's Anesthesia).",
+      "explanationImage": null
+    },
+    {
+      "q": "Which local anaesthetic has the greatest cardiotoxicity?",
+      "options": [
+        "Lignocaine",
+        "Chloroprocaine",
+        "Procaine",
+        "Bupivacaine"
+      ],
+      "answer": "D",
+      "subject": "Anaesthesia",
+      "explanation": "Bupivacaine binds strongly to cardiac sodium channels and dissociates slowly, causing refractory arrhythmias. Intravenous lipid emulsion is used for local anaesthetic systemic toxicity (ASRA LAST checklist; Miller's Anesthesia).",
+      "explanationImage": null
+    }
+  ]
+}

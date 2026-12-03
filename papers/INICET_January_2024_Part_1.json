@@ -1,0 +1,201 @@
+{
+  "title": "INI-CET January 2024 - Part 1",
+  "questions": [
+    {
+      "q": "Xanthelasma is commonly associated with which condition?",
+      "options": [
+        "Hyperlipidaemia",
+        "Hyperthyroidism",
+        "Chronic renal failure",
+        "Iron deficiency anaemia"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Xanthelasma consists of yellowish cholesterol-rich plaques, usually around the eyelids. It is associated with dyslipidaemia, particularly elevated LDL cholesterol, although it can occur with normal lipid levels. Reference: Davidson's Principles and Practice of Medicine.",
+      "_status": "reconstructed",
+      "_note": "The stem was reported in the earlier recall summary. Options and answer position were reconstructed; original options were unavailable."
+    },
+    {
+      "q": "Which of the following correctly describes the composition and dimensions of a PerioChip?",
+      "options": [
+        "Chlorhexidine gluconate 2.5 mg; approximately 4 × 5 × 0.35 mm",
+        "Metronidazole 2.5 mg; approximately 5 × 5 × 1 mm",
+        "Doxycycline 10 mg; approximately 4 × 4 × 0.5 mm",
+        "Minocycline 2.5 mg; approximately 5 × 10 × 1 mm"
+      ],
+      "answer": "A",
+      "subject": "Microbiology",
+      "explanation": "PerioChip is a biodegradable gelatin-based local drug delivery system containing 2.5 mg chlorhexidine gluconate. Its approximate dimensions are 4 × 5 × 0.35 mm. Reference: Carranza's Clinical Periodontology.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed from standard periodontal references; original options were not verified."
+    },
+    {
+      "q": "The triad of micrognathia, glossoptosis and upper airway obstruction is characteristic of which condition?",
+      "options": [
+        "Treacher Collins syndrome",
+        "Pierre Robin sequence",
+        "Crouzon syndrome",
+        "Apert syndrome"
+      ],
+      "answer": "B",
+      "subject": "Paediatrics",
+      "explanation": "Pierre Robin sequence classically presents with micrognathia, posterior displacement of the tongue (glossoptosis) and upper airway obstruction. Cleft palate is frequently associated. Reference: Nelson Textbook of Pediatrics.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed because the original options were not available."
+    },
+    {
+      "q": "Which drug is commonly used to reduce bone loss in periodontitis?",
+      "options": [
+        "Subantimicrobial-dose doxycycline",
+        "Amoxicillin",
+        "Metronidazole",
+        "Azithromycin"
+      ],
+      "answer": "A",
+      "subject": "Pharmacology",
+      "explanation": "Subantimicrobial-dose doxycycline inhibits matrix metalloproteinases, particularly collagenases, and can reduce periodontal tissue destruction as a host-modulating agent. Reference: Goodman & Gilman's The Pharmacological Basis of Therapeutics.",
+      "_status": "reconstructed",
+      "_note": "The original options and answer key were not independently verified."
+    },
+    {
+      "q": "Pernicious anaemia is commonly linked to a deficiency of which vitamin?",
+      "options": [
+        "Vitamin B6",
+        "Vitamin B9",
+        "Vitamin B12",
+        "Vitamin B1"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Pernicious anaemia results from autoimmune destruction of gastric parietal cells and intrinsic-factor deficiency, causing impaired vitamin B12 absorption. It produces megaloblastic anaemia and may cause neurological manifestations. Reference: Davidson's Principles and Practice of Medicine.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed around the reported stem."
+    },
+    {
+      "q": "What is the composition of KRI paste used in endodontics?",
+      "options": [
+        "Iodoform, camphor, parachlorophenol and menthol",
+        "Calcium hydroxide, glycerine and barium sulphate",
+        "Zinc oxide, eugenol and formaldehyde",
+        "Calcium hydroxide, iodoform and saline"
+      ],
+      "answer": "A",
+      "subject": "Microbiology",
+      "explanation": "KRI paste is an iodoform-based root canal medicament containing iodoform, camphor, parachlorophenol and menthol. It has antimicrobial properties and has historically been used in primary tooth endodontic treatment. Reference: standard paediatric dentistry and endodontics texts.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed from the conventional KRI paste formulation."
+    },
+    {
+      "q": "The nasal cartilage continues to grow until approximately what age?",
+      "options": [
+        "5 years",
+        "10 years",
+        "15 years",
+        "18 years"
+      ],
+      "answer": "D",
+      "subject": "ENT",
+      "explanation": "Nasal growth continues through adolescence, with completion varying by sex and individual. Nasal septal growth is clinically important in rhinoplasty and paediatric nasal surgery. Reference: Scott-Brown's Otorhinolaryngology.",
+      "_status": "reconstructed",
+      "_note": "Age options and expected answer were reconstructed. Exact original wording and key require verification."
+    },
+    {
+      "q": "The mean of a distribution is 63 and its standard deviation is 9. What is the coefficient of variation?",
+      "options": [
+        "7.14%",
+        "14.29%",
+        "16.67%",
+        "21.43%"
+      ],
+      "answer": "B",
+      "subject": "PSM",
+      "explanation": "Coefficient of variation = (standard deviation / mean) × 100. Therefore, (9/63) × 100 = 14.29%. Reference: Park's Textbook of Preventive and Social Medicine.",
+      "_status": "reconstructed",
+      "_note": "Numerical stem reported in the earlier recall summary; options reconstructed."
+    },
+    {
+      "q": "Which measures are used to assess the diagnostic validity of a new test against an established reference standard?",
+      "options": [
+        "Pearson correlation coefficient alone",
+        "Sensitivity and specificity",
+        "Paired t-test",
+        "Chi-square goodness-of-fit test"
+      ],
+      "answer": "B",
+      "subject": "PSM",
+      "explanation": "Diagnostic validity is assessed by comparing the new test with an accepted reference standard. Sensitivity and specificity measure its ability to identify individuals with and without the disease, respectively. Reference: Park's Textbook of Preventive and Social Medicine.",
+      "_status": "reconstructed",
+      "_note": "The precise original statistical terminology and options were unavailable."
+    },
+    {
+      "q": "Fatty stools (steatorrhoea) are typically observed in which of the following conditions?",
+      "options": [
+        "Chronic pancreatitis",
+        "Acute appendicitis",
+        "Irritable bowel syndrome",
+        "Acute gastritis"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Steatorrhoea occurs due to impaired digestion or absorption of dietary fat. Chronic pancreatitis can cause pancreatic exocrine insufficiency and reduced pancreatic lipase, resulting in fatty stools. Reference: Davidson's Principles and Practice of Medicine.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed; chronic pancreatitis was selected as a representative cause."
+    },
+    {
+      "q": "What is the term for the membrane potential at which the net ionic current reverses direction?",
+      "options": [
+        "Resting membrane potential",
+        "Threshold potential",
+        "Reversal potential",
+        "Equilibrium resting potential"
+      ],
+      "answer": "C",
+      "subject": "Physiology",
+      "explanation": "The reversal potential is the membrane potential at which the net current carried by a particular ion channel changes direction. It is determined by the electrochemical gradients of the permeant ions. Reference: Guyton and Hall Textbook of Medical Physiology.",
+      "_status": "reconstructed",
+      "_note": "The reported stem is ambiguous about whether it refers to a specific ion channel or total membrane current; options reconstructed."
+    },
+    {
+      "q": "Which guideline is used for reporting randomised controlled clinical trials?",
+      "options": [
+        "PRISMA",
+        "CONSORT",
+        "STROBE",
+        "CARE"
+      ],
+      "answer": "B",
+      "subject": "PSM",
+      "explanation": "CONSORT (Consolidated Standards of Reporting Trials) provides recommendations for transparent reporting of randomised controlled trials. PRISMA is used for systematic reviews, STROBE for observational studies and CARE for case reports. Reference: CONSORT Statement.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed; the appropriate reporting framework is CONSORT."
+    },
+    {
+      "q": "Which of the following cannot be measured directly by conventional spirometry?",
+      "options": [
+        "Tidal volume",
+        "Inspiratory reserve volume",
+        "Expiratory reserve volume",
+        "Residual volume"
+      ],
+      "answer": "D",
+      "subject": "Physiology",
+      "explanation": "Residual volume is the air remaining in the lungs after maximal forced expiration. Conventional spirometry cannot measure residual volume or lung capacities containing it, such as functional residual capacity and total lung capacity. Reference: Guyton and Hall Textbook of Medical Physiology.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed around the reported question."
+    },
+    {
+      "q": "COX-2 inhibitors primarily block the production of which substances?",
+      "options": [
+        "Leukotrienes",
+        "Prostaglandins",
+        "Histamine",
+        "Bradykinin"
+      ],
+      "answer": "B",
+      "subject": "Pharmacology",
+      "explanation": "Cyclooxygenase-2 converts arachidonic acid into prostaglandin precursors. Selective COX-2 inhibitors reduce prostaglandin synthesis, producing anti-inflammatory and analgesic effects. Reference: Goodman & Gilman's The Pharmacological Basis of Therapeutics.",
+      "_status": "reconstructed",
+      "_note": "Options reconstructed; the pharmacological mechanism is established."
+    }
+  ]
+}

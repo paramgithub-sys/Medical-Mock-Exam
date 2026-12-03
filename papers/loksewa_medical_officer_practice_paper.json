@@ -1,0 +1,1310 @@
+{
+ "exam": "Loksewa Aayog (PSC Nepal) - Medical Officer Level - Model Practice Paper",
+ "note": "Original practice questions written in PSC MCQ style. This is NOT an official past paper. Verify against Davidson, Bailey & Love, Park, Harrison, KD Tripathi, and current Nepal MoHP / WHO guidelines.",
+ "total_questions": 100,
+ "marks_per_question": 1,
+ "negative_marking": "0.2 per wrong answer (verify with current PSC notice)",
+ "time_minutes": 100,
+ "questions": [
+  {
+   "id": 1,
+   "subject": "Medicine",
+   "question": "Most common causative organism of community-acquired pneumonia is:",
+   "options": {
+    "A": "Streptococcus pneumoniae",
+    "B": "Klebsiella pneumoniae",
+    "C": "Staphylococcus aureus",
+    "D": "Mycoplasma pneumoniae"
+   },
+   "answer": "A",
+   "explanation": "S. pneumoniae is the commonest cause of CAP worldwide."
+  },
+  {
+   "id": 2,
+   "subject": "Medicine",
+   "question": "First-line drug in anaphylaxis is:",
+   "options": {
+    "A": "IV hydrocortisone",
+    "B": "IM adrenaline",
+    "C": "IV chlorpheniramine",
+    "D": "Nebulised salbutamol"
+   },
+   "answer": "B",
+   "explanation": "IM adrenaline (0.5 mg of 1:1000 in adults, anterolateral thigh) is first-line."
+  },
+  {
+   "id": 3,
+   "subject": "Medicine",
+   "question": "Reed-Sternberg cells are characteristic of:",
+   "options": {
+    "A": "Non-Hodgkin lymphoma",
+    "B": "Multiple myeloma",
+    "C": "Hodgkin lymphoma",
+    "D": "Chronic lymphocytic leukaemia"
+   },
+   "answer": "C",
+   "explanation": "Binucleate owl-eye RS cells (CD15+, CD30+) define Hodgkin lymphoma."
+  },
+  {
+   "id": 4,
+   "subject": "Medicine",
+   "question": "Kussmaul breathing is classically seen in:",
+   "options": {
+    "A": "Diabetic ketoacidosis",
+    "B": "Pulmonary embolism",
+    "C": "Cheyne-Stokes states",
+    "D": "Respiratory alkalosis"
+   },
+   "answer": "A",
+   "explanation": "Deep, rapid respiration compensating for metabolic acidosis."
+  },
+  {
+   "id": 5,
+   "subject": "Pharmacology",
+   "question": "Antidote for paracetamol poisoning is:",
+   "options": {
+    "A": "Flumazenil",
+    "B": "Naloxone",
+    "C": "Atropine",
+    "D": "N-acetylcysteine"
+   },
+   "answer": "D",
+   "explanation": "NAC replenishes glutathione and prevents hepatotoxicity."
+  },
+  {
+   "id": 6,
+   "subject": "Surgery",
+   "question": "Charcot's triad consists of:",
+   "options": {
+    "A": "Fever, jaundice, right upper quadrant pain",
+    "B": "Pain, vomiting, distension",
+    "C": "Fever, hypotension, confusion",
+    "D": "Jaundice, pruritus, pale stools"
+   },
+   "answer": "A",
+   "explanation": "Triad of acute cholangitis; Reynolds' pentad adds hypotension and altered mentation."
+  },
+  {
+   "id": 7,
+   "subject": "Surgery",
+   "question": "Murphy's sign is positive in:",
+   "options": {
+    "A": "Acute appendicitis",
+    "B": "Acute pancreatitis",
+    "C": "Acute cholecystitis",
+    "D": "Perforated peptic ulcer"
+   },
+   "answer": "C",
+   "explanation": "Inspiratory arrest on palpation of the right subcostal area."
+  },
+  {
+   "id": 8,
+   "subject": "Surgery",
+   "question": "Most common cause of small bowel obstruction in adults in developed countries is:",
+   "options": {
+    "A": "Hernia",
+    "B": "Adhesions",
+    "C": "Malignancy",
+    "D": "Volvulus"
+   },
+   "answer": "B",
+   "explanation": "Post-operative adhesions are the commonest cause (Bailey & Love)."
+  },
+  {
+   "id": 9,
+   "subject": "Surgery",
+   "question": "Parkland formula for fluid resuscitation in burns is:",
+   "options": {
+    "A": "2 mL x kg x %TBSA",
+    "B": "3 mL x kg x %TBSA",
+    "C": "4 mL x kg x %TBSA",
+    "D": "5 mL x kg x %TBSA"
+   },
+   "answer": "C",
+   "explanation": "4 mL Ringer's lactate; half in first 8 h, half in next 16 h from time of burn."
+  },
+  {
+   "id": 10,
+   "subject": "Surgery",
+   "question": "The minimum and maximum Glasgow Coma Scale scores are:",
+   "options": {
+    "A": "0 and 15",
+    "B": "3 and 15",
+    "C": "1 and 14",
+    "D": "3 and 14"
+   },
+   "answer": "B",
+   "explanation": "E1-4, V1-5, M1-6: range 3-15."
+  },
+  {
+   "id": 11,
+   "subject": "OBG",
+   "question": "Drug of choice for seizure prophylaxis/treatment in eclampsia is:",
+   "options": {
+    "A": "Diazepam",
+    "B": "Phenytoin",
+    "C": "Magnesium sulphate",
+    "D": "Levetiracetam"
+   },
+   "answer": "C",
+   "explanation": "MgSO4 is superior to diazepam/phenytoin (Magpie trial)."
+  },
+  {
+   "id": 12,
+   "subject": "OBG",
+   "question": "Antidote for magnesium sulphate toxicity is:",
+   "options": {
+    "A": "Calcium gluconate",
+    "B": "Naloxone",
+    "C": "Protamine sulphate",
+    "D": "Sodium bicarbonate"
+   },
+   "answer": "A",
+   "explanation": "10 mL of 10% calcium gluconate IV; first sign of toxicity is loss of patellar reflex."
+  },
+  {
+   "id": 13,
+   "subject": "OBG",
+   "question": "Most common cause of postpartum haemorrhage is:",
+   "options": {
+    "A": "Retained placenta",
+    "B": "Genital tract trauma",
+    "C": "Coagulopathy",
+    "D": "Uterine atony"
+   },
+   "answer": "D",
+   "explanation": "Atony accounts for about 70-80% (the 4 Ts: Tone, Trauma, Tissue, Thrombin)."
+  },
+  {
+   "id": 14,
+   "subject": "OBG",
+   "question": "WHO-recommended uterotonic for prevention of PPH in active management of third stage of labour is:",
+   "options": {
+    "A": "Oxytocin 10 IU IM",
+    "B": "Ergometrine 0.2 mg IM",
+    "C": "Carboprost 250 mcg IM",
+    "D": "Misoprostol 400 mcg PR"
+   },
+   "answer": "A",
+   "explanation": "Oxytocin 10 IU IM/IV is the drug of choice."
+  },
+  {
+   "id": 15,
+   "subject": "OBG",
+   "question": "Normal baseline fetal heart rate is:",
+   "options": {
+    "A": "90-120 bpm",
+    "B": "100-140 bpm",
+    "C": "110-160 bpm",
+    "D": "140-180 bpm"
+   },
+   "answer": "C",
+   "explanation": "Normal baseline FHR is 110-160 bpm."
+  },
+  {
+   "id": 16,
+   "subject": "Paediatrics",
+   "question": "Fast breathing in a child aged 2 to 12 months (IMNCI/WHO) is a respiratory rate of at least:",
+   "options": {
+    "A": "40/min",
+    "B": "50/min",
+    "C": "60/min",
+    "D": "30/min"
+   },
+   "answer": "B",
+   "explanation": "Infants <2 months: >=60; 2-12 months: >=50; 1-5 years: >=40."
+  },
+  {
+   "id": 17,
+   "subject": "Paediatrics",
+   "question": "Koplik spots are pathognomonic of:",
+   "options": {
+    "A": "Rubella",
+    "B": "Measles",
+    "C": "Mumps",
+    "D": "Scarlet fever"
+   },
+   "answer": "B",
+   "explanation": "Bluish-white spots on buccal mucosa opposite molars in the prodrome of measles."
+  },
+  {
+   "id": 18,
+   "subject": "Paediatrics",
+   "question": "Earliest clinical feature of vitamin A deficiency is:",
+   "options": {
+    "A": "Bitot's spots",
+    "B": "Keratomalacia",
+    "C": "Night blindness",
+    "D": "Corneal xerosis"
+   },
+   "answer": "C",
+   "explanation": "Nyctalopia precedes conjunctival xerosis and Bitot's spots."
+  },
+  {
+   "id": 19,
+   "subject": "Community Medicine",
+   "question": "Vaccine given at birth under Nepal's National Immunization Programme is:",
+   "options": {
+    "A": "BCG",
+    "B": "Measles-Rubella",
+    "C": "Pentavalent",
+    "D": "Japanese encephalitis"
+   },
+   "answer": "A",
+   "explanation": "BCG is given at birth (or earliest contact)."
+  },
+  {
+   "id": 20,
+   "subject": "Community Medicine",
+   "question": "Prevalence is equal to:",
+   "options": {
+    "A": "Incidence / duration",
+    "B": "Incidence x duration",
+    "C": "Incidence + duration",
+    "D": "Incidence - duration"
+   },
+   "answer": "B",
+   "explanation": "P = I x D (Park's Textbook of Preventive and Social Medicine)."
+  },
+  {
+   "id": 21,
+   "subject": "Community Medicine",
+   "question": "Sensitivity of a screening test is calculated as:",
+   "options": {
+    "A": "TN/(TN+FP)",
+    "B": "TP/(TP+FP)",
+    "C": "TP/(TP+FN)",
+    "D": "TN/(TN+FN)"
+   },
+   "answer": "C",
+   "explanation": "Sensitivity = true positives / all diseased."
+  },
+  {
+   "id": 22,
+   "subject": "Community Medicine",
+   "question": "Test used to assess association between two categorical variables is:",
+   "options": {
+    "A": "Student's t-test",
+    "B": "Chi-square test",
+    "C": "ANOVA",
+    "D": "Pearson correlation"
+   },
+   "answer": "B",
+   "explanation": "Chi-square tests association/proportions in categorical data."
+  },
+  {
+   "id": 23,
+   "subject": "Pharmacology",
+   "question": "Antidote for warfarin overdose with bleeding (reversal) includes:",
+   "options": {
+    "A": "Protamine",
+    "B": "Vitamin K",
+    "C": "Idarucizumab",
+    "D": "Flumazenil"
+   },
+   "answer": "B",
+   "explanation": "Vitamin K (with PCC/FFP in major bleeding)."
+  },
+  {
+   "id": 24,
+   "subject": "Pharmacology",
+   "question": "Grey baby syndrome is caused by:",
+   "options": {
+    "A": "Tetracycline",
+    "B": "Gentamicin",
+    "C": "Chloramphenicol",
+    "D": "Sulfonamides"
+   },
+   "answer": "C",
+   "explanation": "Neonates lack glucuronyl transferase to conjugate chloramphenicol."
+  },
+  {
+   "id": 25,
+   "subject": "Pharmacology",
+   "question": "Therapeutic serum level of lithium is approximately:",
+   "options": {
+    "A": "0.6-1.2 mEq/L",
+    "B": "1.5-2.5 mEq/L",
+    "C": "0.1-0.3 mEq/L",
+    "D": "2.0-3.0 mEq/L"
+   },
+   "answer": "A",
+   "explanation": "Narrow therapeutic index; toxicity above 1.5 mEq/L."
+  },
+  {
+   "id": 26,
+   "subject": "Pharmacology",
+   "question": "Ethambutol is associated with which adverse effect?",
+   "options": {
+    "A": "Hepatitis",
+    "B": "Peripheral neuropathy",
+    "C": "Hyperuricaemia only",
+    "D": "Optic neuritis"
+   },
+   "answer": "D",
+   "explanation": "Dose-related retrobulbar neuritis; monitor colour vision/acuity."
+  },
+  {
+   "id": 27,
+   "subject": "Forensic Medicine",
+   "question": "Locard's principle states that:",
+   "options": {
+    "A": "Every contact leaves a trace",
+    "B": "Death occurs in stages",
+    "C": "Rigor mortis starts in the eyelids",
+    "D": "Poisons accumulate in hair"
+   },
+   "answer": "A",
+   "explanation": "Basis of trace evidence in forensic science."
+  },
+  {
+   "id": 28,
+   "subject": "Medicine",
+   "question": "Most common cause of chronic kidney disease worldwide is:",
+   "options": {
+    "A": "Glomerulonephritis",
+    "B": "Hypertension",
+    "C": "Polycystic kidney disease",
+    "D": "Diabetes mellitus"
+   },
+   "answer": "D",
+   "explanation": "Diabetic nephropathy leads, followed by hypertension."
+  },
+  {
+   "id": 29,
+   "subject": "Medicine",
+   "question": "Earliest ECG change in hyperkalaemia is:",
+   "options": {
+    "A": "Peaked (tented) T waves",
+    "B": "Prolonged PR interval",
+    "C": "Widened QRS",
+    "D": "Sine wave pattern"
+   },
+   "answer": "A",
+   "explanation": "Progresses to loss of P waves, wide QRS, sine wave."
+  },
+  {
+   "id": 30,
+   "subject": "Medicine",
+   "question": "First step in treating hyperkalaemia with ECG changes is:",
+   "options": {
+    "A": "Oral calcium resonium",
+    "B": "IV calcium gluconate",
+    "C": "Haemodialysis",
+    "D": "IV furosemide"
+   },
+   "answer": "B",
+   "explanation": "Calcium stabilises the cardiac membrane, followed by insulin-dextrose and salbutamol."
+  },
+  {
+   "id": 31,
+   "subject": "Medicine",
+   "question": "Fasting plasma glucose diagnostic of diabetes mellitus is:",
+   "options": {
+    "A": ">=100 mg/dL",
+    "B": ">=110 mg/dL",
+    "C": ">=126 mg/dL",
+    "D": ">=200 mg/dL"
+   },
+   "answer": "C",
+   "explanation": "FPG >=126 mg/dL (7.0 mmol/L); 2-h OGTT >=200; HbA1c >=6.5%."
+  },
+  {
+   "id": 32,
+   "subject": "Medicine",
+   "question": "Which of the following is a MINOR criterion in the revised Jones criteria (moderate/high-risk populations)?",
+   "options": {
+    "A": "Carditis",
+    "B": "Sydenham chorea",
+    "C": "Fever",
+    "D": "Erythema marginatum"
+   },
+   "answer": "C",
+   "explanation": "Carditis, polyarthritis, chorea, erythema marginatum, subcutaneous nodules are major; fever is minor."
+  },
+  {
+   "id": 33,
+   "subject": "Medicine",
+   "question": "Standard regimen for new drug-susceptible pulmonary TB in adults is:",
+   "options": {
+    "A": "2HRZE/4HR",
+    "B": "2HRZE/7HR",
+    "C": "6HRZE",
+    "D": "2HR/4HR"
+   },
+   "answer": "A",
+   "explanation": "Two months of isoniazid, rifampicin, pyrazinamide, ethambutol, then four months of isoniazid and rifampicin."
+  },
+  {
+   "id": 34,
+   "subject": "Medicine",
+   "question": "Relapse in Plasmodium vivax malaria is due to:",
+   "options": {
+    "A": "Hypnozoites in the liver",
+    "B": "Gametocytes in blood",
+    "C": "Sporozoites in saliva",
+    "D": "Merozoites in RBCs"
+   },
+   "answer": "A",
+   "explanation": "Radical cure requires an 8-aminoquinoline (primaquine/tafenoquine) after G6PD testing."
+  },
+  {
+   "id": 35,
+   "subject": "Medicine",
+   "question": "Drug of choice for scrub typhus is:",
+   "options": {
+    "A": "Ciprofloxacin",
+    "B": "Ceftriaxone",
+    "C": "Chloramphenicol",
+    "D": "Doxycycline"
+   },
+   "answer": "D",
+   "explanation": "Doxycycline 100 mg BD for 7 days (Orientia tsutsugamushi)."
+  },
+  {
+   "id": 36,
+   "subject": "Medicine",
+   "question": "Site of intestinal perforation in typhoid fever is typically:",
+   "options": {
+    "A": "Terminal ileum",
+    "B": "Jejunum",
+    "C": "Caecum",
+    "D": "Sigmoid colon"
+   },
+   "answer": "A",
+   "explanation": "Peyer's patches of the terminal ileum, usually in the 3rd week."
+  },
+  {
+   "id": 37,
+   "subject": "Medicine",
+   "question": "Immunoglobulin marker indicating acute hepatitis B infection is:",
+   "options": {
+    "A": "Anti-HBs",
+    "B": "IgG anti-HBc",
+    "C": "IgM anti-HBc",
+    "D": "Anti-HBe"
+   },
+   "answer": "C",
+   "explanation": "IgM anti-HBc is positive in acute infection, including the window period."
+  },
+  {
+   "id": 38,
+   "subject": "Medicine",
+   "question": "First-line drug for status epilepticus is:",
+   "options": {
+    "A": "IV phenytoin",
+    "B": "IV lorazepam",
+    "C": "IV levetiracetam",
+    "D": "IV phenobarbitone"
+   },
+   "answer": "B",
+   "explanation": "IV benzodiazepine (lorazepam 4 mg; diazepam or IM midazolam alternatives)."
+  },
+  {
+   "id": 39,
+   "subject": "Medicine",
+   "question": "Commonest cause of death in the first hour after myocardial infarction is:",
+   "options": {
+    "A": "Cardiogenic shock",
+    "B": "Ventricular fibrillation",
+    "C": "Ventricular septal rupture",
+    "D": "Heart block"
+   },
+   "answer": "B",
+   "explanation": "Ventricular arrhythmias account for most early deaths."
+  },
+  {
+   "id": 40,
+   "subject": "Community Medicine",
+   "question": "Category III animal bite (e.g., bleeding bite) requires:",
+   "options": {
+    "A": "Wound wash only",
+    "B": "Vaccine only",
+    "C": "Observation of the animal only",
+    "D": "Wound wash, rabies vaccine and rabies immunoglobulin"
+   },
+   "answer": "D",
+   "explanation": "WHO: Category III exposure needs RIG plus vaccine."
+  },
+  {
+   "id": 41,
+   "subject": "Medicine",
+   "question": "Neuroparalytic envenomation with minimal local signs in Nepal is most typical of bite by:",
+   "options": {
+    "A": "Russell's viper",
+    "B": "Common krait",
+    "C": "Pit viper",
+    "D": "Rat snake"
+   },
+   "answer": "B",
+   "explanation": "Krait venom is presynaptic neurotoxic; give polyvalent antivenom and ventilatory support."
+  },
+  {
+   "id": 42,
+   "subject": "Surgery",
+   "question": "The classical boundaries of the triangle of Calot include:",
+   "options": {
+    "A": "Cystic duct, common hepatic duct, inferior surface of liver",
+    "B": "Cystic duct, common bile duct, duodenum",
+    "C": "Hepatic artery, portal vein, bile duct",
+    "D": "Cystic artery, cystic duct, gallbladder"
+   },
+   "answer": "A",
+   "explanation": "Classical definition; the cystic artery usually lies within the triangle."
+  },
+  {
+   "id": 43,
+   "subject": "Surgery",
+   "question": "McBurney's point lies at:",
+   "options": {
+    "A": "Midpoint of ASIS and umbilicus",
+    "B": "Junction of lateral one-third and medial two-thirds of line from ASIS to umbilicus",
+    "C": "Junction of medial one-third and lateral two-thirds of line from ASIS to umbilicus",
+    "D": "Midpoint of the inguinal ligament"
+   },
+   "answer": "C",
+   "explanation": "One-third of the way from the right ASIS to the umbilicus."
+  },
+  {
+   "id": 44,
+   "subject": "Surgery",
+   "question": "Most common histological type of breast cancer is:",
+   "options": {
+    "A": "Invasive lobular carcinoma",
+    "B": "Invasive ductal carcinoma (NST)",
+    "C": "Medullary carcinoma",
+    "D": "Mucinous carcinoma"
+   },
+   "answer": "B",
+   "explanation": "Accounts for roughly 70-80% of invasive breast cancers."
+  },
+  {
+   "id": 45,
+   "subject": "Surgery",
+   "question": "Most common thyroid malignancy is:",
+   "options": {
+    "A": "Follicular carcinoma",
+    "B": "Medullary carcinoma",
+    "C": "Anaplastic carcinoma",
+    "D": "Papillary carcinoma"
+   },
+   "answer": "D",
+   "explanation": "Papillary carcinoma; Orphan Annie eye nuclei, psammoma bodies."
+  },
+  {
+   "id": 46,
+   "subject": "Surgery",
+   "question": "Immediate management of tension pneumothorax is:",
+   "options": {
+    "A": "Chest X-ray",
+    "B": "Needle decompression",
+    "C": "CT thorax",
+    "D": "Intubation first"
+   },
+   "answer": "B",
+   "explanation": "Clinical diagnosis; decompress immediately followed by chest drain (ATLS)."
+  },
+  {
+   "id": 47,
+   "subject": "Anaesthesia",
+   "question": "Drug used to treat malignant hyperthermia is:",
+   "options": {
+    "A": "Dantrolene",
+    "B": "Diazepam",
+    "C": "Propofol",
+    "D": "Neostigmine"
+   },
+   "answer": "A",
+   "explanation": "Ryanodine receptor antagonist; stop triggering agents (volatiles, succinylcholine)."
+  },
+  {
+   "id": 48,
+   "subject": "Health Law and Policy (Nepal)",
+   "question": "Right to basic health services free of cost is guaranteed under which Article of the Constitution of Nepal 2015?",
+   "options": {
+    "A": "Article 18",
+    "B": "Article 35",
+    "C": "Article 42",
+    "D": "Article 51"
+   },
+   "answer": "B",
+   "explanation": "Article 35 - Right to health."
+  },
+  {
+   "id": 49,
+   "subject": "Health Law and Policy (Nepal)",
+   "question": "Under Nepal's Safe Motherhood and Reproductive Health Rights Act 2075, abortion on a woman's consent is permitted up to:",
+   "options": {
+    "A": "8 weeks",
+    "B": "10 weeks",
+    "C": "12 weeks",
+    "D": "18 weeks"
+   },
+   "answer": "C",
+   "explanation": "Up to 12 weeks on consent; up to 28 weeks in specified conditions (rape/incest, risk to health, fetal anomaly) per the Act. Verify current text."
+  },
+  {
+   "id": 50,
+   "subject": "Ophthalmology",
+   "question": "Leading cause of treatable blindness in Nepal is:",
+   "options": {
+    "A": "Glaucoma",
+    "B": "Trachoma",
+    "C": "Diabetic retinopathy",
+    "D": "Cataract"
+   },
+   "answer": "D",
+   "explanation": "Cataract remains the leading cause of blindness and is surgically treatable."
+  },
+  {
+   "id": 51,
+   "subject": "Anatomy",
+   "question": "Nerve most commonly injured in fracture of the surgical neck of the humerus is:",
+   "options": {
+    "A": "Ulnar nerve",
+    "B": "Radial nerve",
+    "C": "Musculocutaneous nerve",
+    "D": "Axillary nerve"
+   },
+   "answer": "D",
+   "explanation": "Axillary nerve winds around the surgical neck; causes deltoid weakness and loss of sensation over the regimental-badge area."
+  },
+  {
+   "id": 52,
+   "subject": "Anatomy",
+   "question": "Nerve injured in fracture of the shaft of the humerus is:",
+   "options": {
+    "A": "Ulnar nerve",
+    "B": "Median nerve",
+    "C": "Radial nerve",
+    "D": "Axillary nerve"
+   },
+   "answer": "C",
+   "explanation": "Radial nerve lies in the spiral groove; injury causes wrist drop."
+  },
+  {
+   "id": 53,
+   "subject": "Anatomy",
+   "question": "Injury to the common peroneal nerve at the fibular neck causes:",
+   "options": {
+    "A": "Wrist drop",
+    "B": "Ape thumb",
+    "C": "Claw hand",
+    "D": "Foot drop"
+   },
+   "answer": "D",
+   "explanation": "Loss of dorsiflexion and eversion with high-stepping gait."
+  },
+  {
+   "id": 54,
+   "subject": "Physiology",
+   "question": "The natural pacemaker of the heart is:",
+   "options": {
+    "A": "Atrioventricular node",
+    "B": "Bundle of His",
+    "C": "Sinoatrial node",
+    "D": "Purkinje fibres"
+   },
+   "answer": "C",
+   "explanation": "SA node has the highest intrinsic rate of phase 4 depolarisation (Guyton)."
+  },
+  {
+   "id": 55,
+   "subject": "Physiology",
+   "question": "Most abundant plasma protein is:",
+   "options": {
+    "A": "Globulin",
+    "B": "Fibrinogen",
+    "C": "Transferrin",
+    "D": "Albumin"
+   },
+   "answer": "D",
+   "explanation": "Albumin (3.5-5 g/dL) contributes most to oncotic pressure."
+  },
+  {
+   "id": 56,
+   "subject": "Biochemistry",
+   "question": "Rate-limiting enzyme of glycolysis is:",
+   "options": {
+    "A": "Hexokinase",
+    "B": "Glucokinase",
+    "C": "Pyruvate kinase",
+    "D": "Phosphofructokinase-1"
+   },
+   "answer": "D",
+   "explanation": "PFK-1 is activated by AMP and fructose-2,6-bisphosphate and inhibited by ATP and citrate."
+  },
+  {
+   "id": 57,
+   "subject": "Biochemistry",
+   "question": "Deficiency of thiamine causes:",
+   "options": {
+    "A": "Scurvy",
+    "B": "Pellagra",
+    "C": "Beriberi and Wernicke encephalopathy",
+    "D": "Rickets"
+   },
+   "answer": "C",
+   "explanation": "Thiamine (B1) deficiency: dry/wet beriberi and Wernicke-Korsakoff syndrome."
+  },
+  {
+   "id": 58,
+   "subject": "Pathology",
+   "question": "Most common type of urinary calculus is:",
+   "options": {
+    "A": "Uric acid",
+    "B": "Cystine",
+    "C": "Calcium oxalate",
+    "D": "Struvite"
+   },
+   "answer": "C",
+   "explanation": "Calcium-containing stones account for about 80%."
+  },
+  {
+   "id": 59,
+   "subject": "Pathology",
+   "question": "Philadelphia chromosome t(9;22) is characteristic of:",
+   "options": {
+    "A": "Chronic myeloid leukaemia",
+    "B": "Burkitt lymphoma",
+    "C": "Acute promyelocytic leukaemia",
+    "D": "Chronic lymphocytic leukaemia"
+   },
+   "answer": "A",
+   "explanation": "BCR-ABL fusion; treated with imatinib."
+  },
+  {
+   "id": 60,
+   "subject": "Pathology",
+   "question": "Caseating granuloma is the hallmark of:",
+   "options": {
+    "A": "Crohn's disease",
+    "B": "Leprosy (tuberculoid) only",
+    "C": "Tuberculosis",
+    "D": "Sarcoidosis"
+   },
+   "answer": "C",
+   "explanation": "Central caseous necrosis with epithelioid cells and Langhans giant cells."
+  },
+  {
+   "id": 61,
+   "subject": "Microbiology",
+   "question": "Gram-negative diplococcus causing meningitis with petechial rash is:",
+   "options": {
+    "A": "Haemophilus influenzae",
+    "B": "Streptococcus pneumoniae",
+    "C": "Listeria monocytogenes",
+    "D": "Neisseria meningitidis"
+   },
+   "answer": "D",
+   "explanation": "Meningococcus; chemoprophylaxis for contacts with rifampicin/ciprofloxacin."
+  },
+  {
+   "id": 62,
+   "subject": "Microbiology",
+   "question": "Selective medium for Corynebacterium diphtheriae is:",
+   "options": {
+    "A": "Lowenstein-Jensen medium",
+    "B": "Thayer-Martin agar",
+    "C": "MacConkey agar",
+    "D": "Potassium tellurite agar"
+   },
+   "answer": "D",
+   "explanation": "Loeffler's serum slope is the enrichment medium; tellurite agar is selective."
+  },
+  {
+   "id": 63,
+   "subject": "Microbiology",
+   "question": "Negri bodies are found in:",
+   "options": {
+    "A": "Herpes simplex encephalitis",
+    "B": "Poliomyelitis",
+    "C": "Rabies",
+    "D": "Measles"
+   },
+   "answer": "C",
+   "explanation": "Eosinophilic cytoplasmic inclusions in neurons (Ammon's horn, Purkinje cells)."
+  },
+  {
+   "id": 64,
+   "subject": "Pharmacology",
+   "question": "Drug of choice for typical absence seizures is:",
+   "options": {
+    "A": "Phenytoin",
+    "B": "Vigabatrin",
+    "C": "Carbamazepine",
+    "D": "Ethosuximide"
+   },
+   "answer": "D",
+   "explanation": "Valproate if mixed seizure types (T-type calcium channel blockade by ethosuximide)."
+  },
+  {
+   "id": 65,
+   "subject": "Pharmacology",
+   "question": "Characteristic adverse effect of ACE inhibitors is:",
+   "options": {
+    "A": "Dry cough",
+    "B": "Hypokalaemia",
+    "C": "Gynaecomastia",
+    "D": "Reflex tachycardia"
+   },
+   "answer": "A",
+   "explanation": "Due to bradykinin accumulation; switch to ARB."
+  },
+  {
+   "id": 66,
+   "subject": "Pharmacology",
+   "question": "Non-selective beta-blockers are contraindicated in:",
+   "options": {
+    "A": "Post-MI state",
+    "B": "Bronchial asthma",
+    "C": "Angina",
+    "D": "Hypertension"
+   },
+   "answer": "B",
+   "explanation": "Beta-2 blockade causes bronchospasm."
+  },
+  {
+   "id": 67,
+   "subject": "Pharmacology",
+   "question": "Principal mechanism of action of metformin is:",
+   "options": {
+    "A": "Increased insulin secretion",
+    "B": "Inhibition of DPP-4",
+    "C": "SGLT2 inhibition",
+    "D": "Decreased hepatic gluconeogenesis"
+   },
+   "answer": "D",
+   "explanation": "Activates AMPK; improves insulin sensitivity; risk of lactic acidosis."
+  },
+  {
+   "id": 68,
+   "subject": "Medicine",
+   "question": "Nephrotic-range proteinuria in adults is defined as more than:",
+   "options": {
+    "A": "1 g/24 h",
+    "B": "150 mg/24 h",
+    "C": "3.5 g/24 h",
+    "D": "0.5 g/24 h"
+   },
+   "answer": "C",
+   "explanation": "Plus hypoalbuminaemia, oedema and hyperlipidaemia."
+  },
+  {
+   "id": 69,
+   "subject": "Medicine",
+   "question": "Most common cause of nephrotic syndrome in children is:",
+   "options": {
+    "A": "IgA nephropathy",
+    "B": "FSGS",
+    "C": "Membranous nephropathy",
+    "D": "Minimal change disease"
+   },
+   "answer": "D",
+   "explanation": "Responds to corticosteroids."
+  },
+  {
+   "id": 70,
+   "subject": "Medicine",
+   "question": "First-line bronchodilator in acute asthma exacerbation is:",
+   "options": {
+    "A": "Inhaled short-acting beta-2 agonist",
+    "B": "Oral theophylline",
+    "C": "IV aminophylline",
+    "D": "Inhaled tiotropium"
+   },
+   "answer": "A",
+   "explanation": "With oxygen and systemic corticosteroids; add ipratropium in severe attacks."
+  },
+  {
+   "id": 71,
+   "subject": "Medicine",
+   "question": "COPD is diagnosed by post-bronchodilator spirometry showing:",
+   "options": {
+    "A": "FEV1/FVC < 0.70",
+    "B": "FVC < 80% with normal ratio",
+    "C": "FEV1 > 80% predicted",
+    "D": "FEV1/FVC > 0.70"
+   },
+   "answer": "A",
+   "explanation": "GOLD criterion for persistent airflow limitation."
+  },
+  {
+   "id": 72,
+   "subject": "Medicine",
+   "question": "First-line treatment of hepatic encephalopathy is:",
+   "options": {
+    "A": "Lactulose",
+    "B": "Sedatives",
+    "C": "Protein restriction only",
+    "D": "Neomycin alone"
+   },
+   "answer": "A",
+   "explanation": "Rifaximin is added to prevent recurrence."
+  },
+  {
+   "id": 73,
+   "subject": "Medicine",
+   "question": "Ascitic fluid polymorphonuclear count diagnostic of spontaneous bacterial peritonitis is:",
+   "options": {
+    "A": "> 50 cells/mm3",
+    "B": "> 1000 cells/mm3",
+    "C": ">= 100 cells/mm3",
+    "D": ">= 250 cells/mm3"
+   },
+   "answer": "D",
+   "explanation": "Treat with third-generation cephalosporin and IV albumin."
+  },
+  {
+   "id": 74,
+   "subject": "Medicine",
+   "question": "Score used to estimate stroke risk in non-valvular atrial fibrillation is:",
+   "options": {
+    "A": "GRACE",
+    "B": "Wells",
+    "C": "CHA2DS2-VASc",
+    "D": "APACHE II"
+   },
+   "answer": "C",
+   "explanation": "Guides anticoagulation decision."
+  },
+  {
+   "id": 75,
+   "subject": "Medicine",
+   "question": "Acute cardiogenic pulmonary oedema is treated initially with oxygen, nitrates and:",
+   "options": {
+    "A": "IV propranolol",
+    "B": "IV furosemide",
+    "C": "IV verapamil",
+    "D": "IV fluids bolus"
+   },
+   "answer": "B",
+   "explanation": "Loop diuretic reduces preload and congestion."
+  },
+  {
+   "id": 76,
+   "subject": "Medicine",
+   "question": "Primary hypothyroidism shows:",
+   "options": {
+    "A": "Low TSH, low free T4",
+    "B": "High TSH, high free T4",
+    "C": "High TSH, low free T4",
+    "D": "Low TSH, high free T4"
+   },
+   "answer": "C",
+   "explanation": "Hashimoto thyroiditis is the commonest cause in iodine-sufficient areas."
+  },
+  {
+   "id": 77,
+   "subject": "Medicine",
+   "question": "Graves' disease is caused by antibodies against:",
+   "options": {
+    "A": "Sodium-iodide symporter",
+    "B": "Thyroglobulin only",
+    "C": "Thyroid peroxidase only",
+    "D": "TSH receptor"
+   },
+   "answer": "D",
+   "explanation": "Stimulating TSH-receptor antibodies."
+  },
+  {
+   "id": 78,
+   "subject": "Medicine",
+   "question": "Iron deficiency anaemia typically shows:",
+   "options": {
+    "A": "Macrocytic cells with high ferritin",
+    "B": "Spherocytes with reticulocytosis",
+    "C": "Microcytic hypochromic cells with low ferritin",
+    "D": "Normocytic cells with high MCHC"
+   },
+   "answer": "C",
+   "explanation": "Low MCV, low ferritin, high TIBC."
+  },
+  {
+   "id": 79,
+   "subject": "Medicine",
+   "question": "Hypersegmented neutrophils are characteristic of:",
+   "options": {
+    "A": "Thalassaemia trait",
+    "B": "Iron deficiency anaemia",
+    "C": "Megaloblastic anaemia",
+    "D": "Aplastic anaemia"
+   },
+   "answer": "C",
+   "explanation": "Vitamin B12 or folate deficiency."
+  },
+  {
+   "id": 80,
+   "subject": "Medicine",
+   "question": "Haemophilia A results from deficiency of:",
+   "options": {
+    "A": "Factor VIII",
+    "B": "Factor IX",
+    "C": "Factor XI",
+    "D": "von Willebrand factor"
+   },
+   "answer": "A",
+   "explanation": "X-linked recessive; prolonged aPTT with normal PT."
+  },
+  {
+   "id": 81,
+   "subject": "Surgery",
+   "question": "Most common site of perforated peptic ulcer is:",
+   "options": {
+    "A": "Lesser curvature of stomach",
+    "B": "Anterior wall of first part of duodenum",
+    "C": "Greater curvature of stomach",
+    "D": "Posterior wall of duodenum"
+   },
+   "answer": "B",
+   "explanation": "Presents with sudden severe pain and free gas under the diaphragm."
+  },
+  {
+   "id": 82,
+   "subject": "Surgery",
+   "question": "Hernia with the highest risk of strangulation is:",
+   "options": {
+    "A": "Femoral hernia",
+    "B": "Umbilical hernia in infants",
+    "C": "Direct inguinal hernia",
+    "D": "Indirect inguinal hernia"
+   },
+   "answer": "A",
+   "explanation": "Narrow, rigid femoral ring (Bailey & Love)."
+  },
+  {
+   "id": 83,
+   "subject": "Surgery",
+   "question": "Virchow's triad includes stasis, endothelial injury and:",
+   "options": {
+    "A": "Hypercoagulability",
+    "B": "Hypovolaemia",
+    "C": "Hyperlipidaemia",
+    "D": "Hypoxia"
+   },
+   "answer": "A",
+   "explanation": "Pathogenesis of venous thrombosis."
+  },
+  {
+   "id": 84,
+   "subject": "Surgery",
+   "question": "Cullen's sign (periumbilical bruising) is associated with:",
+   "options": {
+    "A": "Appendicitis",
+    "B": "Peptic ulcer perforation",
+    "C": "Haemorrhagic pancreatitis",
+    "D": "Cholecystitis"
+   },
+   "answer": "C",
+   "explanation": "Grey Turner's sign is flank bruising."
+  },
+  {
+   "id": 85,
+   "subject": "Surgery",
+   "question": "Most common cause of acute upper gastrointestinal bleeding is:",
+   "options": {
+    "A": "Oesophageal varices",
+    "B": "Mallory-Weiss tear",
+    "C": "Peptic ulcer disease",
+    "D": "Gastric carcinoma"
+   },
+   "answer": "C",
+   "explanation": "Varices carry higher mortality but are less common overall."
+  },
+  {
+   "id": 86,
+   "subject": "Orthopaedics",
+   "question": "Colles' fracture involves:",
+   "options": {
+    "A": "Distal radius with volar displacement",
+    "B": "Scaphoid waist",
+    "C": "Neck of femur",
+    "D": "Distal radius with dorsal displacement"
+   },
+   "answer": "D",
+   "explanation": "Dinner-fork deformity."
+  },
+  {
+   "id": 87,
+   "subject": "Orthopaedics",
+   "question": "Supracondylar fracture of the humerus in children may lead to:",
+   "options": {
+    "A": "Foot drop",
+    "B": "Volkmann's ischaemic contracture",
+    "C": "Avascular necrosis of femoral head",
+    "D": "Genu varum"
+   },
+   "answer": "B",
+   "explanation": "Brachial artery compromise causing forearm compartment ischaemia."
+  },
+  {
+   "id": 88,
+   "subject": "Orthopaedics",
+   "question": "Most common primary malignant bone tumour (excluding myeloma) is:",
+   "options": {
+    "A": "Osteosarcoma",
+    "B": "Chondrosarcoma",
+    "C": "Ewing sarcoma",
+    "D": "Giant cell tumour"
+   },
+   "answer": "A",
+   "explanation": "Peak in adolescents; metaphysis of long bones; sunburst appearance."
+  },
+  {
+   "id": 89,
+   "subject": "OBG",
+   "question": "Most common site of ectopic pregnancy is:",
+   "options": {
+    "A": "Isthmus",
+    "B": "Ampulla of fallopian tube",
+    "C": "Ovary",
+    "D": "Interstitial portion"
+   },
+   "answer": "B",
+   "explanation": "About 70% occur in the ampulla."
+  },
+  {
+   "id": 90,
+   "subject": "OBG",
+   "question": "Placenta praevia classically presents with:",
+   "options": {
+    "A": "Watery leakage",
+    "B": "Painful bleeding with tense uterus",
+    "C": "Brownish discharge",
+    "D": "Painless fresh vaginal bleeding"
+   },
+   "answer": "D",
+   "explanation": "No digital vaginal examination; ultrasound confirms."
+  },
+  {
+   "id": 91,
+   "subject": "OBG",
+   "question": "Abruptio placentae classically presents with:",
+   "options": {
+    "A": "Polyhydramnios",
+    "B": "Painless bleeding",
+    "C": "Painful bleeding with hard tender uterus",
+    "D": "Fetal bradycardia only"
+   },
+   "answer": "C",
+   "explanation": "Concealed haemorrhage may cause DIC."
+  },
+  {
+   "id": 92,
+   "subject": "OBG",
+   "question": "Recommended screening test for gestational diabetes at 24-28 weeks (WHO/IADPSG) is:",
+   "options": {
+    "A": "Random glucose",
+    "B": "100 g OGTT only",
+    "C": "75 g OGTT",
+    "D": "HbA1c only"
+   },
+   "answer": "C",
+   "explanation": "Diagnosis at fasting >= 92, 1 h >= 180 or 2 h >= 153 mg/dL."
+  },
+  {
+   "id": 93,
+   "subject": "OBG",
+   "question": "Copper T 380A provides contraception for up to:",
+   "options": {
+    "A": "1 year",
+    "B": "3 years",
+    "C": "5 years only",
+    "D": "10 years"
+   },
+   "answer": "D",
+   "explanation": "Also usable as emergency contraception within 5 days."
+  },
+  {
+   "id": 94,
+   "subject": "Paediatrics",
+   "question": "Most common cyanotic congenital heart disease beyond the neonatal period is:",
+   "options": {
+    "A": "Truncus arteriosus",
+    "B": "Tetralogy of Fallot",
+    "C": "Tricuspid atresia",
+    "D": "Transposition of great arteries"
+   },
+   "answer": "B",
+   "explanation": "Boot-shaped heart; tet spells."
+  },
+  {
+   "id": 95,
+   "subject": "Paediatrics",
+   "question": "WHO-recommended zinc dose for a child with diarrhoea aged more than 6 months is:",
+   "options": {
+    "A": "10 mg/day for 3 days",
+    "B": "20 mg/day for 10-14 days",
+    "C": "5 mg/day for 14 days",
+    "D": "40 mg/day for 5 days"
+   },
+   "answer": "B",
+   "explanation": "10 mg/day for infants under 6 months."
+  },
+  {
+   "id": 96,
+   "subject": "Psychiatry",
+   "question": "First-line pharmacotherapy for obsessive-compulsive disorder is:",
+   "options": {
+    "A": "Typical antipsychotic",
+    "B": "SSRI",
+    "C": "Lithium",
+    "D": "Benzodiazepine"
+   },
+   "answer": "B",
+   "explanation": "Plus exposure and response prevention."
+  },
+  {
+   "id": 97,
+   "subject": "Psychiatry",
+   "question": "Schneiderian first-rank symptoms are characteristic of:",
+   "options": {
+    "A": "Panic disorder",
+    "B": "Bipolar disorder",
+    "C": "Major depression",
+    "D": "Schizophrenia"
+   },
+   "answer": "D",
+   "explanation": "E.g. thought insertion, third-person auditory hallucinations."
+  },
+  {
+   "id": 98,
+   "subject": "ENT",
+   "question": "Most common cause of conductive hearing loss in children is:",
+   "options": {
+    "A": "Otosclerosis",
+    "B": "Presbycusis",
+    "C": "Otitis media with effusion",
+    "D": "Ototoxicity"
+   },
+   "answer": "C",
+   "explanation": "Treat with watchful waiting; grommets if persistent."
+  },
+  {
+   "id": 99,
+   "subject": "Dermatology",
+   "question": "WHO multidrug therapy for multibacillary leprosy comprises:",
+   "options": {
+    "A": "Rifampicin and clofazimine for 3 months",
+    "B": "Rifampicin, dapsone and clofazimine for 12 months",
+    "C": "Rifampicin and dapsone for 6 months",
+    "D": "Dapsone alone for 2 years"
+   },
+   "answer": "B",
+   "explanation": "Paucibacillary: rifampicin + dapsone for 6 months."
+  },
+  {
+   "id": 100,
+   "subject": "Community Medicine",
+   "question": "Which vitamin A supplementation schedule is given to children aged 6-59 months under Nepal's national programme?",
+   "options": {
+    "A": "Every 6 months",
+    "B": "Every month",
+    "C": "Once a year",
+    "D": "Only at birth"
+   },
+   "answer": "A",
+   "explanation": "Biannual high-dose vitamin A capsules (100,000 IU at 6-11 months; 200,000 IU at 12-59 months). Verify against current MoHP guidance."
+  }
+ ]
+}

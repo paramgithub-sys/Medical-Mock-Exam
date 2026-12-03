@@ -1,0 +1,775 @@
+{
+  "title": "USMLE Step 2 CK Practice paper",
+  "questions": [
+    {
+      "q": "A 64-year-old man presents with sudden-onset chest pain radiating to his back. Blood pressure is 190/105 mmHg in the right arm and 155/90 mmHg in the left arm. A chest radiograph demonstrates widening of the mediastinum. CT angiography shows an intimal flap involving the ascending aorta. What is the most appropriate initial management?",
+      "options": [
+        "Intravenous nitroprusside alone",
+        "Intravenous esmolol",
+        "Immediate thrombolytic therapy",
+        "Oral amlodipine",
+        "Intravenous heparin"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "This is Stanford type A aortic dissection. Immediate heart rate and blood pressure control with IV beta-blockade, such as esmolol, reduces aortic shear stress, followed by urgent surgical repair. Davidson's Principles and Practice of Medicine; 2022 ACC/AHA Aortic Disease Guideline.",
+      "_note": "Add chest radiograph showing widened mediastinum and CT angiography demonstrating an intimal flap in the ascending aorta."
+    },
+    {
+      "q": "A 58-year-old woman presents with progressive dyspnea, orthopnea, and bilateral leg edema. Examination reveals an S3 gallop and bibasilar crackles. Echocardiography demonstrates an ejection fraction of 25% with a dilated left ventricle. She is hemodynamically stable. Which medication combination has demonstrated mortality benefit in this condition?",
+      "options": [
+        "Furosemide and digoxin",
+        "Amlodipine and hydrochlorothiazide",
+        "Sacubitril-valsartan, carvedilol, and spironolactone",
+        "Verapamil and nitrates",
+        "Diltiazem and digoxin"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "This patient has heart failure with reduced ejection fraction. ARNI or ACE inhibitor/ARB, evidence-based beta-blocker, mineralocorticoid receptor antagonist, and SGLT2 inhibitor form the four foundational therapies. Davidson's; 2022 AHA/ACC/HFSA Heart Failure Guideline.",
+      "_note": "Add echocardiographic image showing dilated left ventricle and reduced systolic function."
+    },
+    {
+      "q": "A 25-year-old woman presents with palpitations and dizziness. ECG demonstrates a regular narrow-complex tachycardia at 190/min with absent clearly visible P waves. Blood pressure is 115/75 mmHg. Vagal maneuvers have failed. What is the next best step?",
+      "options": [
+        "Intravenous adenosine",
+        "Intravenous amiodarone",
+        "Immediate synchronized cardioversion",
+        "Intravenous lidocaine",
+        "Oral metoprolol"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "This is a stable paroxysmal supraventricular tachycardia, most commonly AV nodal reentrant tachycardia. IV adenosine is recommended after unsuccessful vagal maneuvers. Unstable patients require synchronized cardioversion. Davidson's; 2015 ACC/AHA/HRS SVT Guideline.",
+      "_note": "Add a 12-lead ECG showing regular narrow-complex tachycardia with a rate around 190/min."
+    },
+    {
+      "q": "A 67-year-old man with a 40-pack-year smoking history presents with painless gross hematuria. CT urography reveals a bladder mass. Cystoscopy demonstrates a papillary lesion. Biopsy shows malignant urothelial cells invading the lamina propria but not the muscularis propria. Which is the most appropriate treatment?",
+      "options": [
+        "Radical cystectomy immediately",
+        "Systemic cisplatin-based chemotherapy alone",
+        "Pelvic radiotherapy alone",
+        "Transurethral resection followed by intravesical therapy according to risk",
+        "Observation with annual ultrasound"
+      ],
+      "answer": "D",
+      "subject": "Surgery",
+      "explanation": "This is non-muscle-invasive bladder cancer, specifically T1 disease. Complete TURBT with appropriate repeat resection and risk-stratified intravesical therapy, often BCG for high-risk disease, is indicated. Bailey & Love; AUA/SUO Non-Muscle Invasive Bladder Cancer Guideline.",
+      "_note": "Add cystoscopic photograph showing a papillary bladder tumor."
+    },
+    {
+      "q": "A 32-year-old woman presents with sudden severe right lower abdominal pain and vomiting. Pregnancy test is negative. Ultrasound demonstrates an enlarged right ovary with peripheral follicles and absent venous flow on Doppler. What is the next best step?",
+      "options": [
+        "Repeat ultrasound after 48 hours",
+        "Immediate diagnostic laparoscopy with detorsion",
+        "Methotrexate administration",
+        "Oral contraceptive therapy",
+        "Elective oophorectomy after 6 weeks"
+      ],
+      "answer": "B",
+      "subject": "Gynaecology",
+      "explanation": "The presentation strongly suggests ovarian torsion. This is a surgical emergency requiring urgent laparoscopy and ovarian detorsion, with ovarian preservation whenever possible. Williams Gynecology; ACOG Committee Opinion on Adnexal Torsion.",
+      "_note": "Add pelvic ultrasound showing an enlarged ovary with peripheral follicles and Doppler vascular abnormalities."
+    },
+    {
+      "q": "A 29-year-old primigravida at 34 weeks of gestation presents with headache, visual disturbances, and epigastric pain. Blood pressure is 170/115 mmHg. Urine protein is 3+. Platelet count is 85,000/mm3. What is the most appropriate management?",
+      "options": [
+        "Expectant management until 37 weeks",
+        "Oral methyldopa and outpatient follow-up",
+        "Immediate cesarean delivery without stabilization",
+        "Intravenous magnesium sulfate, antihypertensive therapy, and delivery after maternal stabilization",
+        "Administration of low-dose aspirin"
+      ],
+      "answer": "D",
+      "subject": "Obstetrics",
+      "explanation": "This is preeclampsia with severe features, with thrombocytopenia suggesting HELLP-spectrum disease. Stabilize the mother, administer magnesium sulfate for seizure prophylaxis, control severe hypertension, and proceed with delivery. Williams Obstetrics; ACOG Practice Bulletin on Gestational Hypertension and Preeclampsia.",
+      "_note": "Add peripheral blood smear showing thrombocytopenia and fragmented erythrocytes, with a clinical photograph or blood pressure monitor image if desired."
+    },
+    {
+      "q": "A 3-year-old child presents with fever, drooling, dysphagia, and respiratory distress. The child is sitting forward with the neck extended. A lateral neck radiograph shows enlargement of the epiglottis. What is the most appropriate next step?",
+      "options": [
+        "Examine the throat with a tongue depressor",
+        "Administer oral amoxicillin",
+        "Secure the airway in a controlled setting with experienced personnel",
+        "Send the child home with antipyretics",
+        "Perform immediate blind nasotracheal intubation"
+      ],
+      "answer": "C",
+      "subject": "Paediatrics",
+      "explanation": "This is acute epiglottitis. Airway protection is the priority; avoid agitating the child or performing an unnecessary pharyngeal examination. Treat with IV ceftriaxone or an appropriate equivalent. Nelson Textbook of Pediatrics; current pediatric airway and infectious disease guidance.",
+      "_note": "Add lateral neck radiograph showing the thumb sign."
+    },
+    {
+      "q": "A 45-year-old man presents with fever, productive cough, and pleuritic chest pain. Chest radiograph demonstrates right lower lobe consolidation. Blood cultures are positive for gram-positive lancet-shaped diplococci. Which virulence factor is most important for this organism?",
+      "options": [
+        "Protein A",
+        "Polysaccharide capsule",
+        "M protein",
+        "Exotoxin A",
+        "Lipopolysaccharide"
+      ],
+      "answer": "B",
+      "subject": "Microbiology",
+      "explanation": "Streptococcus pneumoniae is an encapsulated gram-positive diplococcus. Its polysaccharide capsule prevents phagocytosis and is its major virulence factor. Jawetz, Melnick & Adelberg's Medical Microbiology; Davidson's.",
+      "_note": "Add Gram-stained sputum microscopy showing gram-positive lancet-shaped diplococci."
+    },
+    {
+      "q": "A 62-year-old woman with diabetes presents with fever, hypotension, and confusion. Blood cultures are pending. Lactate is 5.2 mmol/L. Despite initial crystalloid resuscitation, her mean arterial pressure remains 55 mmHg. Which vasopressor should be started first?",
+      "options": [
+        "Dopamine",
+        "Dobutamine",
+        "Phenylephrine",
+        "Norepinephrine",
+        "Vasopressin as monotherapy"
+      ],
+      "answer": "D",
+      "subject": "Medicine",
+      "explanation": "This is septic shock. Norepinephrine is the first-line vasopressor, targeting an initial MAP of at least 65 mmHg. Surviving Sepsis Campaign Guidelines 2021; Davidson's Principles and Practice of Medicine.",
+      "_note": "Add an arterial pressure waveform or ICU monitor image showing persistent hypotension."
+    },
+    {
+      "q": "A 56-year-old man presents with progressive dysphagia, initially to solids and subsequently to liquids, and significant weight loss. Barium swallow shows an irregular shouldered narrowing in the distal esophagus. What is the most likely diagnosis?",
+      "options": [
+        "Achalasia",
+        "Diffuse esophageal spasm",
+        "Esophageal adenocarcinoma",
+        "Esophageal web",
+        "Zenker diverticulum"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "Progressive dysphagia from solids to liquids with weight loss and an irregular shouldered narrowing suggests esophageal malignancy. Upper GI endoscopy with biopsy is required for diagnosis. Bailey & Love; NCCN Esophageal and Esophagogastric Junction Cancers Guideline.",
+      "_note": "Add barium esophagogram demonstrating irregular shouldered narrowing of the distal esophagus."
+    },
+    {
+      "q": "A 24-year-old woman presents with amenorrhea, galactorrhea, and headaches. MRI demonstrates a 12-mm pituitary adenoma. Serum prolactin is markedly elevated. Visual field testing reveals bitemporal hemianopia. What is the preferred initial treatment?",
+      "options": [
+        "Transsphenoidal surgery in every case",
+        "Cabergoline",
+        "Radiotherapy",
+        "Octreotide",
+        "Estrogen replacement alone"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "This is a macroprolactinoma. Dopamine agonists, particularly cabergoline, are first-line therapy because they reduce prolactin secretion and tumor size; surgery is considered for resistance, intolerance, or selected complications. Davidson's; Endocrine Society Hyperprolactinemia Guideline.",
+      "_note": "Add pituitary MRI demonstrating a macroadenoma with suprasellar extension."
+    },
+    {
+      "q": "A 70-year-old man presents with sudden painless loss of vision in his left eye. Fundoscopy shows a pale retina with a cherry-red spot at the macula. What is the most likely diagnosis?",
+      "options": [
+        "Central retinal artery occlusion",
+        "Central retinal vein occlusion",
+        "Retinal detachment",
+        "Optic neuritis",
+        "Acute angle-closure glaucoma"
+      ],
+      "answer": "A",
+      "subject": "Ophthalmology",
+      "explanation": "A cherry-red spot against a pale retina is characteristic of central retinal artery occlusion. This is an ophthalmic and vascular emergency requiring immediate evaluation for stroke and associated vascular disease. Kanski's Clinical Ophthalmology; AHA guidance on acute retinal ischemia.",
+      "_note": "Add fundus photograph showing a pale retina and cherry-red macula."
+    },
+    {
+      "q": "A 35-year-old woman presents with fatigue and jaundice. Peripheral smear shows macro-ovalocytes and hypersegmented neutrophils. Serum vitamin B12 is low. Which additional neurological finding is most characteristic?",
+      "options": [
+        "Resting tremor",
+        "Flaccid paralysis with preserved vibration",
+        "Loss of vibration and proprioception",
+        "Isolated lower motor neuron facial palsy",
+        "Hemiballismus"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Vitamin B12 deficiency causes subacute combined degeneration, affecting the dorsal columns and lateral corticospinal tracts. Loss of proprioception and vibration with possible spasticity is characteristic. Davidson's; Harrison's Principles of Internal Medicine.",
+      "_note": "Add peripheral smear showing macro-ovalocytes and hypersegmented neutrophils."
+    },
+    {
+      "q": "A 19-year-old man is brought to the emergency department after a road traffic accident. He is unconscious and has a Glasgow Coma Scale score of 7. CT head demonstrates a biconvex hyperdense extra-axial collection that does not cross suture lines. What is the most likely diagnosis?",
+      "options": [
+        "Subdural hematoma",
+        "Epidural hematoma",
+        "Subarachnoid hemorrhage",
+        "Diffuse axonal injury",
+        "Intracerebral hemorrhage"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "A biconvex or lentiform hyperdense collection that does not cross sutures is characteristic of an epidural hematoma, commonly associated with middle meningeal artery injury. Urgent neurosurgical evaluation and evacuation may be necessary. Bailey & Love; ATLS 11th edition.",
+      "_note": "Add noncontrast CT brain showing a biconvex epidural hematoma."
+    },
+    {
+      "q": "A 41-year-old woman presents with fever, right upper quadrant pain, and jaundice. Ultrasound demonstrates dilated common bile duct with a distal obstructing stone. Blood pressure is 85/55 mmHg and she is confused. What is the next definitive intervention after initial resuscitation and antibiotics?",
+      "options": [
+        "Elective laparoscopic cholecystectomy after 6 months",
+        "Percutaneous liver biopsy",
+        "Urgent ERCP with biliary drainage",
+        "Oral ursodeoxycholic acid",
+        "Immediate colonoscopy"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "This is severe acute ascending cholangitis with septic shock. Urgent biliary decompression, usually by ERCP, is required after resuscitation and broad-spectrum antibiotics. Bailey & Love; Tokyo Guidelines 2018.",
+      "_note": "Add ultrasound image showing dilated common bile duct with an echogenic obstructing calculus."
+    },
+    {
+      "q": "A 30-year-old pregnant woman at 28 weeks presents with painless vaginal bleeding. Ultrasound shows a placenta covering the internal cervical os. What is the most appropriate management if she is hemodynamically stable and bleeding has stopped?",
+      "options": [
+        "Immediate digital vaginal examination",
+        "Induce labor immediately",
+        "Expectant management with maternal-fetal monitoring and avoidance of digital examination",
+        "Routine amniotomy",
+        "Cervical cerclage"
+      ],
+      "answer": "C",
+      "subject": "Obstetrics",
+      "explanation": "This is placenta previa. Digital vaginal examination is contraindicated because it can provoke severe hemorrhage. Stable patients may undergo expectant management with planned cesarean delivery, generally around 36-37 weeks depending on clinical circumstances. Williams Obstetrics; ACOG Placenta Previa guidance.",
+      "_note": "Add obstetric ultrasound showing placenta covering the internal cervical os."
+    },
+    {
+      "q": "A 4-year-old boy presents with periorbital edema, abdominal distension, and frothy urine. Urinalysis reveals heavy proteinuria without hematuria. Serum albumin is 1.8 g/dL. Renal biopsy is not initially indicated. What is the most likely diagnosis?",
+      "options": [
+        "Minimal change disease",
+        "IgA nephropathy",
+        "Membranoproliferative glomerulonephritis",
+        "Poststreptococcal glomerulonephritis",
+        "Alport syndrome"
+      ],
+      "answer": "A",
+      "subject": "Paediatrics",
+      "explanation": "Minimal change disease is the most common cause of nephrotic syndrome in children and typically presents with edema, hypoalbuminemia, and selective proteinuria. Initial corticosteroid treatment is standard in typical cases. Nelson Textbook of Pediatrics; KDIGO 2025 Nephrotic Syndrome Guideline.",
+      "_note": "Add renal electron microscopy showing diffuse podocyte foot-process effacement."
+    },
+    {
+      "q": "A 52-year-old woman presents with fatigue, weight loss, and generalized lymphadenopathy. Lymph node biopsy shows large binucleated cells with prominent eosinophilic nucleoli in an inflammatory background. Which immunohistochemical profile is most characteristic?",
+      "options": [
+        "CD3 positive, CD5 positive",
+        "CD20 strongly positive, CD45 positive",
+        "CD15 positive and CD30 positive",
+        "CD10 positive and BCL6 positive only",
+        "CD138 positive and CD38 positive"
+      ],
+      "answer": "C",
+      "subject": "Pathology",
+      "explanation": "The characteristic Reed-Sternberg cells of classical Hodgkin lymphoma typically express CD15 and CD30 and are usually weakly positive for PAX5. Robbins & Cotran Pathologic Basis of Disease.",
+      "_note": "Add histopathology image showing Reed-Sternberg cells in a mixed inflammatory background."
+    },
+    {
+      "q": "A 66-year-old man presents with a painful swollen left calf. Doppler ultrasound demonstrates a noncompressible popliteal vein with absent normal venous flow. He has no active bleeding or contraindications to anticoagulation. Which treatment is most appropriate?",
+      "options": [
+        "Immediate thrombolysis for every patient",
+        "Therapeutic anticoagulation with an appropriate direct oral anticoagulant",
+        "Aspirin monotherapy",
+        "Routine inferior vena cava filter placement",
+        "Observation with repeat ultrasound in 6 months"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "The ultrasound confirms proximal deep vein thrombosis. Therapeutic anticoagulation is indicated, commonly with a DOAC in eligible patients. Filters are reserved for selected patients with contraindications to anticoagulation. Davidson's; CHEST VTE Guidelines.",
+      "_note": "Add venous Doppler ultrasound showing a noncompressible popliteal vein."
+    },
+    {
+      "q": "A 38-year-old man presents with severe epigastric pain radiating to the back. Serum lipase is markedly elevated. CT abdomen demonstrates pancreatic enlargement and peripancreatic fat stranding without necrosis. He is hemodynamically stable. What is the most appropriate initial management?",
+      "options": [
+        "Routine prophylactic antibiotics",
+        "Immediate surgical necrosectomy",
+        "Aggressive but reassessed IV crystalloid resuscitation, analgesia, and early oral or enteral feeding as tolerated",
+        "Total parenteral nutrition in every patient",
+        "Routine emergency ERCP"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "This is acute interstitial pancreatitis. Management includes appropriately monitored IV fluids, analgesia, and early enteral/oral nutrition. Antibiotics are not indicated for uncomplicated sterile pancreatitis. Davidson's; ACG Acute Pancreatitis Guideline 2024.",
+      "_note": "Add contrast-enhanced CT showing pancreatic enlargement and peripancreatic inflammatory stranding."
+    },
+    {
+      "q": "A 28-year-old woman presents with amenorrhea, abdominal pain, and vaginal spotting. Serum beta-hCG is positive. Transvaginal ultrasound demonstrates an empty uterus and a right adnexal mass with a gestational sac. She is hypotensive and has abdominal guarding. What is the next step?",
+      "options": [
+        "Methotrexate",
+        "Repeat beta-hCG after 48 hours",
+        "Expectant management",
+        "Emergency operative management for ruptured ectopic pregnancy",
+        "Progesterone supplementation"
+      ],
+      "answer": "D",
+      "subject": "Gynaecology",
+      "explanation": "This is a ruptured ectopic pregnancy with hemodynamic instability. Immediate resuscitation and emergency surgical management are required; methotrexate is contraindicated in unstable patients. Williams Obstetrics; ACOG Tubal Ectopic Pregnancy Guideline.",
+      "_note": "Add transvaginal ultrasound showing an extrauterine gestational sac and free intraperitoneal fluid."
+    },
+    {
+      "q": "A 60-year-old man presents with progressive weakness and difficulty climbing stairs. Examination shows proximal muscle weakness. Serum potassium is 2.4 mmol/L, bicarbonate is 34 mmol/L, and blood pressure is 175/100 mmHg. CT demonstrates a unilateral adrenal mass. Which laboratory finding is most likely?",
+      "options": [
+        "Elevated aldosterone with suppressed renin",
+        "Low aldosterone with elevated renin",
+        "Elevated cortisol with elevated ACTH",
+        "Low aldosterone with suppressed renin",
+        "Elevated catecholamines with elevated metanephrines"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "This is primary hyperaldosteronism, producing hypertension, hypokalemia, and metabolic alkalosis. Aldosterone is elevated while renin is suppressed. Davidson's; Endocrine Society Primary Aldosteronism Guideline.",
+      "_note": "Add CT abdomen showing a unilateral adrenal cortical adenoma."
+    },
+    {
+      "q": "A 72-year-old woman presents with severe knee pain and swelling. Radiograph demonstrates joint-space narrowing, osteophytes, and subchondral sclerosis, predominantly affecting the medial compartment. What is the most appropriate initial pharmacological treatment?",
+      "options": [
+        "Long-term oral prednisolone",
+        "Methotrexate",
+        "Oral NSAID after assessing gastrointestinal, renal, and cardiovascular risks",
+        "Allopurinol",
+        "Long-term colchicine"
+      ],
+      "answer": "C",
+      "subject": "Orthopaedics",
+      "explanation": "The findings indicate knee osteoarthritis. Exercise and weight management are foundational, and an NSAID may be used after assessing contraindications and individual risk. NICE Osteoarthritis Guideline NG226; Bailey & Love.",
+      "_note": "Add AP knee radiograph demonstrating medial compartment narrowing, osteophytes, and subchondral sclerosis."
+    },
+    {
+      "q": "A 46-year-old woman presents with a pruritic rash involving the flexural surfaces of both elbows and knees. Skin biopsy demonstrates spongiosis and a superficial perivascular inflammatory infiltrate. Which diagnosis is most likely?",
+      "options": [
+        "Psoriasis",
+        "Atopic dermatitis",
+        "Lichen planus",
+        "Bullous pemphigoid",
+        "Dermatitis herpetiformis"
+      ],
+      "answer": "B",
+      "subject": "Dermatology",
+      "explanation": "Flexural distribution and spongiotic histology are characteristic of atopic dermatitis. Psoriasis more typically demonstrates regular acanthosis and parakeratosis. Rook's Textbook of Dermatology; AAD Atopic Dermatitis Guidelines.",
+      "_note": "Add clinical photograph of bilateral flexural eczematous plaques and skin histology demonstrating spongiosis."
+    },
+    {
+      "q": "A 35-year-old man presents with fever, confusion, and agitation. He develops generalized seizures. MRI brain demonstrates hyperintensity involving the medial temporal lobes on T2/FLAIR sequences. Which treatment should be initiated immediately?",
+      "options": [
+        "IV acyclovir",
+        "IV cefazolin",
+        "Oral oseltamivir",
+        "IV amphotericin B",
+        "Oral valacyclovir only"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "Temporal lobe involvement strongly suggests herpes simplex encephalitis. Empirical IV acyclovir should begin immediately while diagnostic CSF testing is arranged. Harrison's; IDSA Encephalitis Guidelines.",
+      "_note": "Add axial MRI brain showing bilateral or asymmetric medial temporal lobe T2/FLAIR hyperintensity."
+    },
+    {
+      "q": "A 58-year-old man with chronic alcohol use presents with abdominal distension and confusion. Examination reveals shifting dullness and asterixis. Diagnostic paracentesis demonstrates a serum-ascites albumin gradient of 1.5 g/dL and ascitic neutrophil count of 480 cells/mm3. What is the most appropriate treatment?",
+      "options": [
+        "Oral diuretics alone",
+        "Therapeutic paracentesis without antibiotics",
+        "IV cefotaxime or ceftriaxone and IV albumin when indicated",
+        "Immediate liver transplantation",
+        "Oral lactulose alone"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "An ascitic neutrophil count of at least 250 cells/mm3 establishes spontaneous bacterial peritonitis. Start a third-generation cephalosporin and administer albumin in appropriate high-risk patients. Davidson's; AASLD Ascites and SBP Practice Guidance.",
+      "_note": "Add ascitic fluid microscopy or laboratory report demonstrating neutrophilic predominance."
+    },
+    {
+      "q": "A 23-year-old woman presents with fever, sore throat, and fatigue. Peripheral smear shows atypical lymphocytes with abundant basophilic cytoplasm surrounding erythrocytes. Heterophile antibody testing is positive. Which organism is responsible?",
+      "options": [
+        "Cytomegalovirus",
+        "Epstein-Barr virus",
+        "Human herpesvirus 6",
+        "Parvovirus B19",
+        "Adenovirus"
+      ],
+      "answer": "B",
+      "subject": "Microbiology",
+      "explanation": "This is infectious mononucleosis caused by EBV, characterized by atypical reactive CD8-positive lymphocytes and a positive heterophile antibody test. Jawetz Medical Microbiology; Harrison's.",
+      "_note": "Add peripheral blood smear showing atypical lymphocytes with abundant basophilic cytoplasm."
+    },
+    {
+      "q": "A 64-year-old man presents with sudden severe abdominal pain disproportionate to physical examination findings. He has atrial fibrillation. CT angiography demonstrates an embolus in the superior mesenteric artery. What is the most appropriate management?",
+      "options": [
+        "Oral antibiotics and discharge",
+        "High-fiber diet",
+        "Immediate laparotomy or endovascular revascularization with assessment of bowel viability",
+        "Elective colonoscopy",
+        "Observation for 48 hours"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "Acute mesenteric ischemia due to arterial embolism is a surgical emergency. Initiate resuscitation, IV broad-spectrum antibiotics and anticoagulation when appropriate, followed by urgent revascularization and bowel viability assessment. Bailey & Love; World Society of Emergency Surgery Guidelines 2022.",
+      "_note": "Add CT angiography showing an acute filling defect in the superior mesenteric artery."
+    },
+    {
+      "q": "A 7-year-old child presents with fever and painful swelling around the knee. Radiograph demonstrates a lytic lesion with a laminated onion-skin periosteal reaction in the distal femoral shaft. Which is the most likely diagnosis?",
+      "options": [
+        "Osteosarcoma",
+        "Ewing sarcoma",
+        "Osteoid osteoma",
+        "Chondrosarcoma",
+        "Giant cell tumor"
+      ],
+      "answer": "B",
+      "subject": "Orthopaedics",
+      "explanation": "Ewing sarcoma commonly affects the diaphysis of long bones and produces an onion-skin periosteal reaction. Histology shows small round blue cells. Campbell's Operative Orthopaedics; Robbins & Cotran.",
+      "_note": "Add femoral radiograph demonstrating a permeative diaphyseal lesion with laminated onion-skin periosteal reaction."
+    },
+    {
+      "q": "A 31-year-old woman presents with fever, dysuria, and flank pain. She is pregnant at 24 weeks. Urine microscopy shows numerous leukocytes and bacteria. Which antibiotic is most appropriate for initial inpatient treatment?",
+      "options": [
+        "Oral nitrofurantoin alone",
+        "IV ceftriaxone",
+        "Oral doxycycline",
+        "Oral ciprofloxacin",
+        "Oral trimethoprim-sulfamethoxazole as first-line therapy throughout pregnancy"
+      ],
+      "answer": "B",
+      "subject": "Obstetrics",
+      "explanation": "This is acute pyelonephritis during pregnancy, which generally requires inpatient IV antibiotics such as ceftriaxone, followed by culture-directed therapy. ACOG Urinary Tract Infections in Pregnant Individuals Clinical Consensus 2023; Williams Obstetrics.",
+      "_note": "Add renal ultrasound showing possible collecting-system changes, alongside a urine microscopy image with pyuria and bacteria."
+    },
+    {
+      "q": "A 52-year-old man presents with hoarseness and progressive dysphagia. Laryngoscopy shows an irregular ulceroproliferative lesion on the true vocal cord. Biopsy demonstrates keratin pearls and intercellular bridges. What is the most likely diagnosis?",
+      "options": [
+        "Adenocarcinoma",
+        "Small-cell carcinoma",
+        "Squamous cell carcinoma",
+        "Lymphoma",
+        "Basal cell carcinoma"
+      ],
+      "answer": "C",
+      "subject": "ENT",
+      "explanation": "Keratin pearls and intercellular bridges indicate squamous cell carcinoma. Tobacco and alcohol are important risk factors for laryngeal cancer. Scott-Brown's Otorhinolaryngology; Robbins & Cotran.",
+      "_note": "Add laryngoscopic photograph showing an ulceroproliferative true vocal cord lesion and histology with keratin pearls."
+    },
+    {
+      "q": "A 48-year-old man presents with fever, severe headache, neck stiffness, and photophobia. CSF examination demonstrates increased opening pressure, neutrophilic pleocytosis, low glucose, and elevated protein. Gram stain reveals gram-positive diplococci. What is the most appropriate empirical treatment?",
+      "options": [
+        "IV ceftriaxone plus vancomycin, with dexamethasone as indicated",
+        "Oral amoxicillin",
+        "IV acyclovir alone",
+        "IV metronidazole alone",
+        "Oral azithromycin"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "This is acute bacterial meningitis, likely pneumococcal. Empirical IV ceftriaxone plus vancomycin provides coverage for resistant pneumococci; dexamethasone should be administered before or with the first antibiotic dose when indicated. Davidson's; IDSA Bacterial Meningitis Guidelines.",
+      "_note": "Add CSF Gram stain showing gram-positive diplococci and a CSF laboratory report demonstrating neutrophilic pleocytosis and low glucose."
+    },
+    {
+      "q": "A 42-year-old woman presents with progressive weakness, fatigability, and ptosis that worsens toward the evening. CT chest reveals an anterior mediastinal mass. Which antibody is most commonly associated with the underlying condition?",
+      "options": [
+        "Anti-centromere antibody",
+        "Anti-acetylcholine receptor antibody",
+        "Anti-mitochondrial antibody",
+        "Anti-dsDNA antibody",
+        "Anti-Jo-1 antibody"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "This is myasthenia gravis associated with thymic pathology. Anti-acetylcholine receptor antibodies are the most common antibodies in generalized disease. Harrison's; International Consensus Guidance for Management of Myasthenia Gravis.",
+      "_note": "Add CT chest demonstrating an anterior mediastinal thymoma and a clinical photograph showing fatigable ptosis."
+    },
+    {
+      "q": "A 27-year-old man is brought to the emergency department after a high-speed collision. He has hypotension, distended neck veins, and absent breath sounds on the right. Trachea is deviated to the left. What is the immediate intervention?",
+      "options": [
+        "Chest radiography before treatment",
+        "Immediate needle or finger thoracostomy followed by chest tube placement",
+        "Pericardiocentesis",
+        "Bronchoscopy",
+        "Endotracheal intubation without decompression"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "These findings indicate tension pneumothorax. Immediate decompression must not be delayed for imaging, followed by tube thoracostomy. Bailey & Love; ATLS 11th edition.",
+      "_note": "Add portable chest radiograph showing right-sided tension pneumothorax with mediastinal shift to the left."
+    },
+    {
+      "q": "A 33-year-old woman presents with a painful vesicular eruption involving the forehead and tip of the nose. Ophthalmological examination shows conjunctival inflammation. Which nerve distribution is involved?",
+      "options": [
+        "Maxillary division of trigeminal nerve",
+        "Mandibular division of trigeminal nerve",
+        "Ophthalmic division of trigeminal nerve",
+        "Facial nerve",
+        "Glossopharyngeal nerve"
+      ],
+      "answer": "C",
+      "subject": "Ophthalmology",
+      "explanation": "Herpes zoster involving the ophthalmic division of CN V is herpes zoster ophthalmicus. Nasal tip involvement (Hutchinson sign) indicates nasociliary involvement and increased ocular risk. Kanski's Clinical Ophthalmology.",
+      "_note": "Add clinical photograph showing unilateral vesicular rash over the forehead and nasal tip."
+    },
+    {
+      "q": "A 55-year-old woman presents with episodic palpitations, sweating, headache, and severe hypertension. CT abdomen demonstrates a right adrenal mass. Plasma free metanephrines are markedly elevated. Which preoperative medication strategy is correct?",
+      "options": [
+        "Beta-blocker before alpha-blocker",
+        "Alpha-blockade followed by beta-blockade if needed",
+        "ACE inhibitor alone",
+        "Immediate surgery without preparation",
+        "Calcium supplementation alone"
+      ],
+      "answer": "B",
+      "subject": "Pharmacology",
+      "explanation": "Pheochromocytoma requires preoperative alpha-adrenergic blockade before beta-blockade to prevent unopposed alpha stimulation and hypertensive crisis. Davidson's; Endocrine Society Pheochromocytoma Guideline.",
+      "_note": "Add CT adrenal image demonstrating a well-defined adrenal mass and an adrenal histology image showing Zellballen architecture."
+    },
+    {
+      "q": "A 68-year-old woman presents with progressive memory loss, difficulty performing daily activities, and impaired recent memory over several years. MRI brain demonstrates hippocampal and medial temporal lobe atrophy. Which pathological protein accumulation is most characteristic?",
+      "options": [
+        "Alpha-synuclein only",
+        "Tau and beta-amyloid",
+        "TDP-43 only",
+        "Prion protein",
+        "Huntingtin protein"
+      ],
+      "answer": "B",
+      "subject": "Psychiatry",
+      "explanation": "Alzheimer disease is characterized by extracellular beta-amyloid plaques and intracellular hyperphosphorylated tau neurofibrillary tangles. Hippocampal atrophy correlates with progressive memory impairment. Kaplan & Sadock's Synopsis of Psychiatry; Robbins & Cotran.",
+      "_note": "Add MRI coronal image demonstrating hippocampal atrophy and histopathology showing amyloid plaques and neurofibrillary tangles."
+    },
+    {
+      "q": "A 26-year-old woman presents with recurrent episodes of severe abdominal pain, vomiting, and constipation. During an attack she develops confusion and seizures. Urine becomes reddish-brown on standing. Which biochemical abnormality is most likely?",
+      "options": [
+        "Increased urinary porphobilinogen",
+        "Decreased urinary porphobilinogen",
+        "Increased urinary homogentisic acid",
+        "Increased urinary methylmalonic acid",
+        "Decreased urinary 5-HIAA"
+      ],
+      "answer": "A",
+      "subject": "Biochemistry",
+      "explanation": "Acute intermittent porphyria causes neurovisceral attacks with abdominal pain, autonomic symptoms, neuropathy, and psychiatric manifestations. Urinary porphobilinogen and ALA are elevated during attacks. Harper's Illustrated Biochemistry; GeneReviews Acute Intermittent Porphyria.",
+      "_note": "Add a photograph of urine darkening after exposure to light and a biochemical laboratory report showing elevated urinary porphobilinogen."
+    },
+    {
+      "q": "A 36-year-old man presents with fever, cough, and hemoptysis. Chest CT shows multiple cavitating pulmonary nodules. Urinalysis reveals hematuria and red-cell casts. Serum testing demonstrates c-ANCA positivity against proteinase 3. What is the most likely diagnosis?",
+      "options": [
+        "Goodpasture syndrome",
+        "Microscopic polyangiitis",
+        "Granulomatosis with polyangiitis",
+        "Polyarteritis nodosa",
+        "IgA vasculitis"
+      ],
+      "answer": "C",
+      "subject": "Medicine",
+      "explanation": "Granulomatosis with polyangiitis commonly causes upper and lower respiratory tract disease, pauci-immune glomerulonephritis, and PR3-ANCA positivity. Davidson's; EULAR recommendations for ANCA-associated vasculitis.",
+      "_note": "Add CT chest showing multiple cavitating pulmonary nodules and renal biopsy demonstrating pauci-immune crescentic glomerulonephritis."
+    },
+    {
+      "q": "A 5-year-old boy presents with recurrent infections, eczema, and bleeding episodes. Platelet count is 35,000/mm3. Peripheral smear shows unusually small platelets. Which protein is defective?",
+      "options": [
+        "Dystrophin",
+        "Wiskott-Aldrich syndrome protein",
+        "CD40 ligand",
+        "Bruton tyrosine kinase",
+        "NADPH oxidase"
+      ],
+      "answer": "B",
+      "subject": "Paediatrics",
+      "explanation": "Wiskott-Aldrich syndrome is an X-linked disorder characterized by eczema, recurrent infections, and thrombocytopenia with small platelets due to WAS protein deficiency. Nelson Textbook of Pediatrics; Robbins & Cotran.",
+      "_note": "Add peripheral blood smear demonstrating microthrombocytes and a clinical photograph of eczema."
+    },
+    {
+      "q": "A 44-year-old woman presents with fatigue and a painless thyroid enlargement. Thyroid function tests show elevated TSH and low free T4. Anti-thyroid peroxidase antibodies are positive. Histology shows lymphocytic infiltration with germinal centers and Hürthle cells. What is the most likely diagnosis?",
+      "options": [
+        "Graves disease",
+        "Subacute granulomatous thyroiditis",
+        "Hashimoto thyroiditis",
+        "Medullary thyroid carcinoma",
+        "Riedel thyroiditis"
+      ],
+      "answer": "C",
+      "subject": "Pathology",
+      "explanation": "Hashimoto thyroiditis is an autoimmune cause of primary hypothyroidism characterized by anti-TPO antibodies, lymphoid follicles, and Hürthle cell change. Robbins & Cotran; Davidson's Principles and Practice of Medicine.",
+      "_note": "Add thyroid histology demonstrating lymphoid follicles with germinal centers and Hürthle cells."
+    },
+    {
+      "q": "A 61-year-old man presents with acute severe pain, pallor, paresthesia, and absent distal pulses in his right leg. Doppler examination confirms an acute arterial occlusion. He has no contraindication to anticoagulation. What should be administered immediately while arranging revascularization?",
+      "options": [
+        "IV unfractionated heparin",
+        "Oral aspirin alone",
+        "Warfarin without bridging",
+        "Subcutaneous prophylactic-dose heparin",
+        "IV vitamin K"
+      ],
+      "answer": "A",
+      "subject": "Surgery",
+      "explanation": "Acute limb ischemia requires immediate IV unfractionated heparin unless contraindicated, alongside urgent vascular specialist assessment and revascularization planning. Bailey & Love; ESVS Acute Limb Ischaemia Guidelines 2020.",
+      "_note": "Add clinical photograph showing a pale ischemic lower limb and arterial Doppler image demonstrating absent distal flow."
+    },
+    {
+      "q": "A 29-year-old woman presents with severe pelvic pain, fever, and purulent cervical discharge. Examination reveals cervical motion tenderness. Ultrasound demonstrates a complex tubo-ovarian mass. She is hemodynamically stable. What is the most appropriate management?",
+      "options": [
+        "Oral fluconazole",
+        "Inpatient broad-spectrum IV antibiotics covering gonorrhea, chlamydia, and anaerobes",
+        "Immediate hysterectomy",
+        "Methotrexate",
+        "Observation without antibiotics"
+      ],
+      "answer": "B",
+      "subject": "Gynaecology",
+      "explanation": "A tubo-ovarian abscess is a severe complication of pelvic inflammatory disease and requires inpatient broad-spectrum IV antibiotics. Drainage or surgery is considered if there is rupture or failure to respond. Berek & Novak's Gynecology; CDC STI Treatment Guidelines 2021.",
+      "_note": "Add transvaginal ultrasound showing a complex tubo-ovarian abscess."
+    },
+    {
+      "q": "A 72-year-old man presents with sudden painless loss of vision in the right eye. Fundoscopy reveals widespread retinal hemorrhages, dilated tortuous veins, and optic disc edema. What is the most likely diagnosis?",
+      "options": [
+        "Central retinal artery occlusion",
+        "Central retinal vein occlusion",
+        "Optic neuritis",
+        "Retinitis pigmentosa",
+        "Hypertensive retinopathy grade I"
+      ],
+      "answer": "B",
+      "subject": "Ophthalmology",
+      "explanation": "Central retinal vein occlusion produces the characteristic blood-and-thunder fundus appearance with widespread retinal hemorrhages and venous tortuosity. Kanski's Clinical Ophthalmology.",
+      "_note": "Add fundus photograph showing widespread flame-shaped and dot-blot hemorrhages with dilated tortuous retinal veins."
+    },
+    {
+      "q": "A 22-year-old man presents with a painful swollen testicle, fever, and nausea. Examination reveals a high-riding testis with an absent cremasteric reflex. Doppler ultrasound shows absent testicular blood flow. What is the next best step?",
+      "options": [
+        "Oral antibiotics",
+        "Scrotal support and observation",
+        "Immediate surgical exploration and detorsion with bilateral orchiopexy",
+        "Needle aspiration",
+        "Elective hydrocele repair"
+      ],
+      "answer": "C",
+      "subject": "Surgery",
+      "explanation": "This is testicular torsion, a time-critical surgical emergency. Immediate exploration, detorsion, and bilateral orchiopexy are required; imaging must not delay treatment when clinical suspicion is high. Bailey & Love; AUA Acute Scrotum guidance.",
+      "_note": "Add color Doppler ultrasound showing absent blood flow in the affected testis."
+    },
+    {
+      "q": "A 40-year-old woman presents with fatigue, constipation, weight gain, and cold intolerance. Examination reveals delayed relaxation of ankle reflexes. ECG demonstrates sinus bradycardia with low-voltage complexes. Which biochemical finding is expected?",
+      "options": [
+        "Low TSH and high free T4",
+        "High TSH and low free T4",
+        "High TSH and high free T4",
+        "Low TSH and low free T4",
+        "Normal TSH and high free T3"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "These findings indicate primary hypothyroidism, characterized by elevated TSH and reduced free T4. Delayed relaxation of deep tendon reflexes is a classic clinical sign. Davidson's; NICE Thyroid Disease Assessment and Management Guideline NG145.",
+      "_note": "Add ECG showing sinus bradycardia and low-voltage complexes, with an image of delayed ankle reflex relaxation."
+    },
+    {
+      "q": "A 45-year-old man with long-standing diabetes presents with burning pain and numbness in both feet. Examination shows reduced vibration and absent ankle reflexes. Nerve conduction studies demonstrate reduced amplitude of sensory responses with relatively preserved conduction velocity. What type of neuropathy is most likely?",
+      "options": [
+        "Demyelinating neuropathy",
+        "Axonal polyneuropathy",
+        "Neuromuscular junction disorder",
+        "Motor neuron disease",
+        "Radiculopathy"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Reduced sensory response amplitudes with relatively preserved conduction velocity indicate axonal neuropathy, typical of diabetic distal symmetric polyneuropathy. Davidson's; American Diabetes Association Standards of Care.",
+      "_note": "Add nerve conduction study graph showing reduced sensory nerve action potential amplitude with relatively preserved conduction velocity."
+    },
+    {
+      "q": "A 30-year-old woman presents with recurrent episodes of wheezing, cough, and chest tightness, particularly at night. Spirometry demonstrates an obstructive pattern with a significant improvement in FEV1 after bronchodilator administration. What does this finding indicate?",
+      "options": [
+        "Fixed airway obstruction",
+        "Reversible airflow limitation consistent with asthma",
+        "Restrictive lung disease",
+        "Pulmonary fibrosis",
+        "Neuromuscular respiratory weakness"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Variable respiratory symptoms with significant bronchodilator reversibility support asthma. Adult diagnosis generally uses compatible symptoms and objective evidence of variable expiratory airflow limitation. Davidson's; GINA 2025 Strategy Report.",
+      "_note": "Add spirometry flow-volume loops and pre- and post-bronchodilator FEV1 measurements demonstrating reversibility."
+    },
+    {
+      "q": "A 65-year-old man presents with progressive back pain and generalized weakness. MRI spine shows vertebral compression fractures. Laboratory results show anemia, hypercalcemia, renal impairment, and an increased serum protein concentration. Bone marrow biopsy demonstrates plasma cells expressing CD138. Which additional finding is most likely?",
+      "options": [
+        "Monoclonal immunoglobulin spike on serum protein electrophoresis",
+        "Reduced serum beta-2 microglobulin",
+        "Increased serum albumin",
+        "Positive anti-CCP antibody",
+        "Markedly elevated alkaline phosphatase in every case"
+      ],
+      "answer": "A",
+      "subject": "Medicine",
+      "explanation": "The CRAB features and clonal plasma cells indicate multiple myeloma. Serum protein electrophoresis and immunofixation commonly demonstrate a monoclonal protein. Davidson's; International Myeloma Working Group diagnostic criteria.",
+      "_note": "Add spine radiograph showing compression fractures, bone marrow biopsy with CD138-positive plasma cells, and serum electrophoresis showing an M spike."
+    },
+    {
+      "q": "A 50-year-old woman presents with sudden onset severe headache described as the worst headache of her life. Noncontrast CT brain demonstrates blood in the basal cisterns. She is neurologically intact. What is the most appropriate next step in management after stabilization?",
+      "options": [
+        "Discharge with analgesics",
+        "Urgent neurosurgical and neurovascular assessment with aneurysm identification and securing",
+        "Start anticoagulation",
+        "Administer thrombolysis",
+        "Begin oral corticosteroids"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "This is aneurysmal subarachnoid hemorrhage until proven otherwise. Urgent vascular imaging and securing of the aneurysm by coiling or clipping are required; nimodipine reduces delayed cerebral ischemia. Bailey & Love; AHA/ASA 2023 Aneurysmal SAH Guideline.",
+      "_note": "Add noncontrast CT brain demonstrating hyperdensity in the basal cisterns and Sylvian fissures."
+    },
+    {
+      "q": "A 34-year-old man presents with fever, abdominal pain, and diarrhea. Colonoscopy demonstrates continuous mucosal inflammation beginning in the rectum and extending proximally. Biopsy shows crypt abscesses and mucosal inflammation without granulomas. What is the most likely diagnosis?",
+      "options": [
+        "Crohn disease",
+        "Ulcerative colitis",
+        "Intestinal tuberculosis",
+        "Celiac disease",
+        "Ischemic colitis"
+      ],
+      "answer": "B",
+      "subject": "Medicine",
+      "explanation": "Continuous inflammation beginning in the rectum with crypt abscesses and no granulomas is typical of ulcerative colitis. Davidson's; ACG Ulcerative Colitis Guidelines 2025.",
+      "_note": "Add colonoscopy image demonstrating continuous friable mucosa and histology showing crypt abscesses."
+    },
+    {
+      "q": "A 16-year-old boy presents with recurrent episodes of epistaxis, nasal obstruction, and facial swelling. CT shows a highly vascular mass in the nasopharynx extending into the pterygopalatine fossa. What is the most appropriate next step?",
+      "options": [
+        "Incisional biopsy in the outpatient department",
+        "Endoscopic examination followed by routine punch biopsy",
+        "Angiographic assessment and preoperative embolization followed by surgical excision",
+        "Immediate radiotherapy in every patient",
+        "Oral antihistamines"
+      ],
+      "answer": "C",
+      "subject": "ENT",
+      "explanation": "Juvenile nasopharyngeal angiofibroma is a highly vascular tumor typically affecting adolescent males. Biopsy is avoided because of severe hemorrhage risk; angiographic assessment and embolization may precede excision. Scott-Brown's Otorhinolaryngology.",
+      "_note": "Add contrast-enhanced CT showing a nasopharyngeal mass extending into the pterygopalatine fossa and an angiographic image demonstrating tumor vascularity."
+    },
+    {
+      "q": "A 39-year-old woman undergoing general anesthesia develops sudden hypotension, bronchospasm, and generalized erythema shortly after administration of an intravenous antibiotic. What is the most appropriate immediate treatment?",
+      "options": [
+        "IV hydrocortisone alone",
+        "IV antihistamine alone",
+        "IM epinephrine and appropriate resuscitation",
+        "IV furosemide",
+        "Oral cetirizine"
+      ],
+      "answer": "C",
+      "subject": "Anaesthesia",
+      "explanation": "This is perioperative anaphylaxis. Immediate epinephrine, oxygen, IV fluid resuscitation, and airway support are essential; antihistamines and corticosteroids are adjuncts, not substitutes. Miller's Anesthesia; Resuscitation Council UK Anaphylaxis Guidelines 2021.",
+      "_note": "Add an anesthesia monitor image showing abrupt hypotension and a clinical illustration of perioperative anaphylaxis with bronchospasm and erythema."
+    },
+    {
+      "q": "A 54-year-old man presents with fever, severe pain in the right upper quadrant, and jaundice. Ultrasound shows a thickened gallbladder wall with pericholecystic fluid and an impacted stone at the gallbladder neck. Murphy sign is positive. What is the most appropriate definitive treatment in an otherwise fit patient?",
+      "options": [
+        "Elective cholecystectomy after one year",
+        "Early laparoscopic cholecystectomy during the index admission",
+        "Long-term antibiotics alone",
+        "ERCP in every patient",
+        "Percutaneous liver biopsy"
+      ],
+      "answer": "B",
+      "subject": "Surgery",
+      "explanation": "This is acute calculous cholecystitis. Early laparoscopic cholecystectomy during the index admission is preferred in suitable patients. Bailey & Love; Tokyo Guidelines 2018 and current surgical guidance.",
+      "_note": "Add abdominal ultrasound demonstrating gallbladder wall thickening, pericholecystic fluid, and an impacted gallstone."
+    },
+    {
+      "q": "A 26-year-old man presents with fever, cough, and weight loss. Chest radiograph shows an upper lobe cavitary lesion. Sputum microscopy demonstrates acid-fast bacilli. Which test is preferred for rapid molecular confirmation and simultaneous detection of rifampicin resistance?",
+      "options": [
+        "Widal test",
+        "GeneXpert MTB/RIF or an equivalent WHO-recommended molecular rapid diagnostic test",
+        "Weil-Felix test",
+        "Mantoux test alone",
+        "Serum IgM for tuberculosis"
+      ],
+      "answer": "B",
+      "subject": "Microbiology",
+      "explanation": "A WHO-recommended molecular rapid diagnostic test such as Xpert MTB/RIF detects Mycobacterium tuberculosis and rifampicin resistance rapidly. Smear microscopy alone cannot identify drug resistance. WHO Consolidated Guidelines on Tuberculosis.",
+      "_note": "Add chest radiograph showing upper-lobe cavitation and Ziehl-Neelsen sputum microscopy showing acid-fast bacilli."
+    }
+  ]
+}
