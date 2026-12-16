@@ -244,61 +244,16 @@ function mdx(t){t=mdRepair(t);if(!/^\s*##\s/m.test(t))return md(t);const parts=t
 for(const p of parts){const nl=p.indexOf('\n'),title=(nl<0?p:p.slice(0,nl)).trim(),body=nl<0?'':p.slice(nl+1),m=SECM.find(s=>new RegExp(s[0],'i').test(title))||['','k-other','\ud83d\udcd8'];
 o+='<details class="xs '+m[1]+'" data-t="'+esc(title)+'" open><summary><span>'+m[2]+'</span> '+esc(title)+'<button class=sp title="Read this section aloud" onclick="ttsSec(event,this)">\ud83d\udd0a</button></summary><div class=xb>'+(m[1]==='k-quick'?mdQuick(body):md(body))+'</div></details>'}return o}
 const TTS=(()=>{const o={rate:'normal',style:'clear',voice:''};try{Object.assign(o,JSON.parse(localStorage.getItem('mexTTS')||'{}'))}catch(e){}return Object.assign(o,{q:[],i:0,on:false,tok:0})})();
-const TSTY={clear:[1,1.02,1],fresh:[1.08,1.15,1],soft:[.87,.89,.86]},TSPD={slow:.8,normal:1,fast:1.28};
-const MED_RULES=[
-[/\bmm\s*Hg\b/gi,'millimeters of mercury'],
-[/\bmg\s*\/\s*dL\b/gi,'milligrams per deciliter'],
-[/\bg\s*\/\s*dL\b/gi,'grams per deciliter'],
-[/\bmEq\s*\/\s*L\b/gi,'milliequivalents per liter'],
-[/\bmmol\s*\/\s*L\b/gi,'millimoles per liter'],
-[/\bIU\s*\/\s*L\b/gi,'international units per liter'],
-[/\bmIU\s*\/\s*L\b/gi,'milli-international units per liter'],
-[/\bµg\s*\/\s*mL\b|\bug\s*\/\s*mL\b/gi,'micrograms per milliliter'],
-[/\bng\s*\/\s*mL\b/gi,'nanograms per milliliter'],
-[/\bpg\s*\/\s*mL\b/gi,'picograms per milliliter'],
-[/\bmL\s*\/\s*min\b/gi,'milliliters per minute'],
-[/\bcm\s*H2O\b/gi,'centimeters of water'],
-[/\bkPa\b/g,'kilopascals'],
-[/\bbpm\b/gi,'beats per minute'],
-[/\bµm\b|\bum\b/g,'micrometers'],
-[/\bmm\b/g,'millimeters'],
-[/\bcm\b/g,'centimeters'],
-[/\bmL\b/g,'milliliters'],
-[/\b°\s*C\b/g,'degrees Celsius'],
-[/\b°\s*F\b/g,'degrees Fahrenheit'],
-[/\bs\/p\b/gi,'status post'],
-[/\br\/o\b/gi,'rule out'],
-[/\bc\/o\b/gi,'complaining of'],
-[/\bh\/o\b|\bhx\b/gi,'history of'],
-[/\bf\/u\b/gi,'follow up'],
-[/\bb\/l\b/gi,'bilateral'],
-[/\bvs\.?\b/gi,'versus'],
-[/\bSTAT\b/g,'stat'],
-[/\bPRN\b/gi,'as needed'],
-[/↑/g,' increased '],
-[/↓/g,' decreased '],
-[/→/g,' leading to '],
-[/±/g,' plus or minus '],
-[/≥/g,' greater than or equal to '],
-[/≤/g,' less than or equal to '],
-[/[#*`_~]/g,'']
-];
-function ttsNorm(t){let s=String(t||'').replace(/\s+/g,' ').trim();for(const[re,rep]of MED_RULES)s=s.replace(re,rep);return s.replace(/\s+/g,' ').trim()}
-function ttsSectionIntro(title,kind){const k=String(kind||'');if(/basic/i.test(k)||/basic/i.test(title))return'First, let us start from the basics: '+ttsNorm(title)+'.';if(/term/i.test(k)||/term/i.test(title))return'Let us break down the key terms: '+ttsNorm(title)+'.';if(/give/i.test(k)||/given/i.test(title))return'Now let us look at what the question gives us.';if(/together/i.test(k)||/together/i.test(title))return'Let us put the clues together step by step.';if(/wrong|other/i.test(k)||/wrong/i.test(title))return'Let us see why the other options do not fit.';if(/remember/i.test(k)||/remember/i.test(title))return'Here is the key takeaway to remember.';if(/quick/i.test(k)||/quick/i.test(title))return'Quick check time. Think through each question before the answer.';return ttsNorm(title)+'.'}
-function ttsTableLines(tbl){const out=[],ths=[...tbl.querySelectorAll('thead th, tr:first-child th')].map(th=>ttsNorm(th.textContent));const trs=[...tbl.querySelectorAll('tbody tr')];const rows=trs.length?trs:[...tbl.querySelectorAll('tr')].slice(ths.length?1:0);if(!rows.length)return out;out.push('Let us read through this table carefully.');rows.forEach((tr,idx)=>{const tds=[...tr.children].filter(el=>/^(TD|TH)$/i.test(el.tagName)).map(el=>ttsNorm(el.textContent)).filter(Boolean);if(!tds.length)return;if(tds.length===1){out.push('Row '+(idx+1)+': '+tds[0]+'.');return}const lead=tds[0],parts=[];for(let i=1;i<tds.length;i++){const col=ths[i]?ths[i]+' is ':'';parts.push(col+tds[i])}out.push((ths[0]?ths[0]+' ':'')+lead+': '+parts.join(', ')+'.')});return out}
-function ttsListLines(listEl,ordered){const items=[...listEl.children].filter(el=>/^LI$/i.test(el.tagName));const out=[];if(!items.length)return out;out.push(ordered?'Let us go through these steps in order.':'Here are the important points to note.');items.forEach((li,idx)=>{const clone=li.cloneNode(true);clone.querySelectorAll('[hidden]').forEach(h=>h.remove());clone.querySelectorAll('button.rv').forEach(btn=>btn.remove());const txt=ttsNorm(clone.textContent);if(!txt)return;out.push(ordered?'Step '+(idx+1)+': '+txt+'.':txt+'.')});return out}
-function ttsNodeLines(el){if(!el)return[];const out=[];const walk=n=>{if(n.nodeType!==1)return;if(n.hasAttribute('hidden')||n.classList.contains('tts'))return;const st=getComputedStyle(n);if(st.display==='none'||st.visibility==='hidden')return;const tag=n.tagName.toLowerCase();if(tag==='table'){out.push(...ttsTableLines(n));return}if(tag==='ul'||tag==='ol'){out.push(...ttsListLines(n,tag==='ol'));return}if(/^h[1-6]$/.test(tag)){const h=ttsNorm(n.textContent);if(h)out.push(h+'.');return}if(tag==='p'||tag==='blockquote'){const p=ttsNorm(n.textContent);if(p)out.push(p);return}if(tag==='details'&&!n.open)return;[...n.children].forEach(walk)};walk(el);return out}
+const TSTY={clear:[1,1,1],fresh:[1.08,1.15,1],soft:[.88,.9,.85]},TSPD={slow:.8,normal:1,fast:1.3};
 function ttsSet(k,v){TTS[k]=v;try{localStorage.setItem('mexTTS',JSON.stringify({rate:TTS.rate,style:TTS.style,voice:TTS.voice}))}catch(e){}if(TTS.on&&'speechSynthesis' in window){TTS.tok++;speechSynthesis.cancel();setTimeout(ttsNext,80)}}
-function ttsChunks(lines){const raw=Array.isArray(lines)?lines:[lines],out=[];for(let line of raw){line=ttsNorm(line);if(!line)continue;const s=line.match(/[^.!?;:]+[.!?;:]?\s*/g)||[line];let c='';for(const x of s){if((c+x).length>210){if(c)out.push(c.trim());c=x}else c+=x}if(c.trim())out.push(c.trim())}return out}
+function ttsChunks(t){t=t.replace(/\s+/g,' ').trim();const s=t.match(/[^.!?;:]+[.!?;:]?\s*/g)||[t],out=[];let c='';for(const x of s){if((c+x).length>200){if(c)out.push(c);c=x}else c+=x}if(c)out.push(c);return out}
 function ttsVoice(){const vs=speechSynthesis.getVoices();if(!vs.length)return null;if(TTS.voice){const v=vs.find(x=>x.voiceURI===TTS.voice||x.name===TTS.voice);if(v)return v}const en=vs.filter(v=>/^en/i.test(v.lang)),pref=['Samantha','Ava','Allison','Susan','Karen','Moira','Tessa','Serena','Fiona','Zoe','Jenny','Aria','Zira','Google UK English Female','Google US English','Female'];let best=null,bs=-1;for(const v of en){let sc=0;const i=pref.findIndex(p=>v.name.includes(p));if(i>=0)sc+=100-i;if(/premium|enhanced/i.test(v.name))sc+=30;if(v.localService)sc+=5;if(sc>bs){bs=sc;best=v}}return best||en[0]||vs[0]}
-function ttsPauseMs(){return TTS.rate==='slow'?190:TTS.rate==='fast'?65:120}
-function ttsNext(){const tok=TTS.tok;if(TTS.i>=TTS.q.length){TTS.on=false;return}const u=new SpeechSynthesisUtterance(TTS.q[TTS.i]),v=ttsVoice(),st=TSTY[TTS.style]||TSTY.clear,sp=TSPD[TTS.rate]||1;if(v){u.voice=v;u.lang=v.lang}u.rate=Math.max(.5,Math.min(2,sp*st[0]));u.pitch=st[1];u.volume=st[2];u.onend=()=>{if(tok!==TTS.tok)return;TTS.i++;setTimeout(ttsNext,ttsPauseMs())};u.onerror=()=>{if(tok===TTS.tok)TTS.on=false};speechSynthesis.speak(u)}
-function ttsPlayLines(lines){if(!('speechSynthesis' in window))return;TTS.tok++;speechSynthesis.cancel();TTS.q=ttsChunks(lines);TTS.i=0;TTS.on=true;setTimeout(ttsNext,60)}
-function ttsPlay(text){ttsPlayLines([text])}
+function ttsNext(){const tok=TTS.tok;if(TTS.i>=TTS.q.length){TTS.on=false;return}const u=new SpeechSynthesisUtterance(TTS.q[TTS.i]),v=ttsVoice(),st=TSTY[TTS.style]||TSTY.clear,sp=TSPD[TTS.rate]||1;if(v){u.voice=v;u.lang=v.lang}u.rate=Math.max(.5,Math.min(2,sp*st[0]));u.pitch=st[1];u.volume=st[2];u.onend=()=>{if(tok!==TTS.tok)return;TTS.i++;ttsNext()};u.onerror=()=>{if(tok===TTS.tok)TTS.on=false};speechSynthesis.speak(u)}
+function ttsPlay(text){if(!('speechSynthesis' in window))return;TTS.tok++;speechSynthesis.cancel();TTS.q=ttsChunks(text);TTS.i=0;TTS.on=true;setTimeout(ttsNext,60)}
 function ttsStop(){TTS.tok++;TTS.on=false;try{speechSynthesis.cancel()}catch(e){}}
-function ttsSectionLines(d){const title=d.dataset.t||'Section';const kind=[...d.classList].find(c=>c.startsWith('k-'))||'';return[ttsSectionIntro(title,kind),...ttsNodeLines(d.querySelector('.xb'))]}
-function ttsAll(b){const x=b.closest('.xp'),secs=x.querySelectorAll('.xs');const lines=[];if(secs.length){lines.push('Let us walk through this explanation like a teacher.');secs.forEach(d=>lines.push(...ttsSectionLines(d)))}else{const c=x.cloneNode(true);c.querySelectorAll('.tts').forEach(e=>e.remove());lines.push(...ttsNodeLines(c))}ttsPlayLines(lines)}
-function ttsSec(ev,b){ev.preventDefault();ev.stopPropagation();const d=b.closest('details');ttsPlayLines(ttsSectionLines(d))}
+const ttsText=el=>(el.innerText||el.textContent||'').replace(/\t/g,', ').replace(/\n+/g,'. ');
+function ttsAll(b){const x=b.closest('.xp'),secs=x.querySelectorAll('.xs');let t='';if(secs.length)secs.forEach(d=>{t+=d.dataset.t+'. '+ttsText(d.querySelector('.xb'))+' '});else{const c=x.cloneNode(true);c.querySelectorAll('.tts').forEach(e=>e.remove());t=c.textContent}ttsPlay(t)}
+function ttsSec(ev,b){ev.preventDefault();ev.stopPropagation();const d=b.closest('details');ttsPlay(d.dataset.t+'. '+ttsText(d.querySelector('.xb')))}
 function ttsVoices(sel){if(sel.dataset.f)return;sel.dataset.f=1;const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));sel.innerHTML='<option value="">Auto (best female voice)</option>'+vs.map(v=>'<option value="'+esc(v.voiceURI)+'"'+(TTS.voice===v.voiceURI?' selected':'')+'>'+esc(v.name)+' ('+v.lang+')</option>').join('')}
 function ttsBar(){if(!('speechSynthesis' in window))return'';const op=(a,cur)=>a.map(([k,l])=>'<option value="'+k+'"'+(cur===k?' selected':'')+'>'+l+'</option>').join('');
 return'<div class=tts><button class=pri onclick="ttsAll(this)">\ud83d\udd0a Listen</button><button onclick=ttsStop()>\u23f9 Stop</button><select aria-label="Speed" onchange="ttsSet(\'rate\',this.value)">'+op([['slow','Slow'],['normal','Normal'],['fast','Fast']],TTS.rate)+'</select><select aria-label="Voice style" onchange="ttsSet(\'style\',this.value)">'+op([['clear','Clear'],['fresh','Fresh &amp; active'],['soft','Soft &amp; sultry']],TTS.style)+'</select><select aria-label="Voice" onfocus="ttsVoices(this)" onchange="ttsSet(\'voice\',this.value)"><option value="">'+(TTS.voice?'Chosen voice':'Auto (best female voice)')+'</option></select></div>'}
@@ -466,7 +421,7 @@ function navGo(k){if(k==='home')home();else if(k==='practice')practice();else if
 function navSync(){try{ttsStop()}catch(e){}const hide=!!($('#t')||$('#vw'));document.body.classList.toggle('nonav',hide);document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.k===NAVT))}
 function practice(){clearInterval(T);S=null;$('#app').innerHTML='<div class=one><div class=row style="justify-content:space-between"><h1 style="margin:0">Practice</h1><span>'+themeSel()+'</span></div>'+pracCard()+'<div class=card><h2>Start a paper</h2><p class=mut>Load a question paper and sit it as an exam.</p><button class=pri onclick=home()>Go to papers</button></div></div>'}
 function tools(){clearInterval(T);S=null;$('#app').innerHTML='<div class=one><div class=row style="justify-content:space-between"><h1 style="margin:0">More</h1><span>'+themeSel()+'</span></div><div class=card><h2>Prompt generator</h2><p class=mut>Build prompts for any AI to create papers.</p><button class=pri onclick=pg()>Open prompt generator</button></div><div class=card><h2>Google sync and backup</h2><p class=mut>Sync sittings and papers between devices, or save a data file.</p><button onclick="home();setTimeout(()=>{const g=document.getElementById(\'gs\');if(g)g.scrollIntoView()},80)">Open sync and backup</button></div><div class=card><p class=mut>App version '+APPV+'</p></div></div>'}
-const APPV='28';
+const APPV='27';
 const bn=u=>{try{return decodeURIComponent(String(u).split('?')[0].split('/').pop()).toLowerCase()}catch(e){return String(u).toLowerCase()}};
 const CACHED=new Set();
 const pend=()=>draft?draft.qs.flatMap(q=>[...q.img,...q.eimg]).filter(u=>/^https?:/i.test(u)&&!CACHED.has(u)):[];
